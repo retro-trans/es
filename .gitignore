@@ -33,3 +33,5 @@ tools/boot_test.py
 tools/inspect_state.py
 tools/voices.py
 tools/movies.py
+
+work/ui/screens.json

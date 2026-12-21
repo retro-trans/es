@@ -1,0 +1,46 @@
+# Changelog
+
+## 0.5.0 · 2026-12-21 · English translation for all three discs
+
+- Prepared the first full Dreamcast patches for the Japanese T45501M v1.001 CUE/BIN sets. The English build uses the game files tested in 0.2.3.
+- Included native movie and investigation subtitles, English interface graphics, the X guide indicator and Dive Tuning A prompt. The original audio and video are preserved.
+- Added English export validation and release checks against the original disc fingerprints, game files, boot code and CD audio. Full human proofreading, all routes, disc changes and real hardware remain unverified.
+
+## 0.2.3 · 2026-12-21 · Controls guide
+
+- Added a small yellow X in the upper right when the game accepts the guide button. Press Dreamcast X (Square on the project's PS4 mapping). The prompt hides while the guide is open and returns when it closes if help is still available.
+- Routed the game's 16 guide references through a native SH-4 routine. Controller input, guide pages, Dive Tuning timing and recording data are unchanged.
+- Added pixel tests for consecutive frames, both guide pages, pause, close and scene exit. Real Dreamcast performance remains untested.
+- Verified both guide pages in two views of Kiyotake's Room in muted Flycast. All 126 SFD and 251 ADX entries matched the originals. Verified the three 0.2.2 DCP backups against their previous builds.
+
+## 0.2.2 · 2026-12-21 · Dive Tuning prompt
+
+- Added a yellow A button with outlined white text during the Dive Tuning confirmation window. Tap Dreamcast A when it appears. Timing, controller input, scoring and the original recordings are unchanged.
+- Tested visibility across all 11 stages of the routine, three Dive Tuning handlers and an unrelated scene. The preview uses a captured frame with the confirmation state simulated in the host test. Live timing and real Dreamcast performance remain unverified.
+- Allowed builds in a fresh version directory while an older disc is mounted. Existing output directories retain the emulator guard.
+- Verified the original 126 SFD and 251 ADX entries across all discs. Reconstructed the three 0.2.1 executables and 18 changed archives from the local DCP backups. Retired the old images after Flycast exited.
+
+## 0.2.1 · 2026-12-21 · Outlined subtitles
+
+- Replaced the black bars on movie and investigation subtitles with antialiased white type and a two-pixel black outline. Transparent pixels preserve the underlying picture.
+- Moved the English date above the date embedded in the original film. Kept existing timing, text, line breaks and original audio and video.
+- Added reference-mask checks for all 3,822 host replay cases, including adjacent letters and partial pixel pairs. Real Dreamcast rendering and performance remain untested.
+- Verified that all 126 movie and 251 audio entries across the three discs match the retail data. Archived 0.2.0 as three local DCP patches and verified reconstruction of the executable on each disc and all 18 changed AFS archives.
+
+## 0.2.0 · 2026-12-20 · Native subtitles
+
+- Added an SH-4 renderer and embedded the English cue tables and proportional font in the game executable on all three discs. The renderer handles movies and investigation dialogue.
+- Switched to the original SFD and ADX data. Removed the Flycast subtitle dependency from playback and the movie encoding steps from the current build.
+- Added 1,489 timed display pages for 1,480 cues, a date backing for the opening, and disambiguation of recordings with identical sample counts.
+- Added native page maps, synthetic playback regression tests and whole-track validation. See [implementation and limitations](docs/native_subtitles.md).
+- Archived 0.1.0 as three local DCP patches. Reconstructed all 31 changed AFS archives from those patches and checked them against the prior images. No public release.
+
+## 0.1.0 · 2026-12-20 · Local English test build
+
+- Indexed the three Dreamcast discs and built local GDI images with in-place AFS replacements and per-disc manifests.
+- Added build-time variable-width rendering, 559 English texture IDs, 645 movie cues, 835 Flycast investigation cues and a searchable offline scene index.
+- Added an English glossary, source inventory, review reports, UI geometry and in-game captures.
+- Added a muted Flycast launcher, input, screenshots, RAM and VRAM inspection, watches, voice preview and matched menu texture reload.
+- Fixed a movie stall by realigning MPEG groups and a VMU shutdown issue by exiting from the overlay callback.
+- Verified sector boundaries, parity, audio preservation, startup and VMU loading on all three discs. Tested the opening and initial interaction on Disc 1.
+- Remaining work includes credits, unclassified assets, full editorial and route review, hardware validation and native investigation subtitles. See [translation notes](docs/translation.md). No public release.

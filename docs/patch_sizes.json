@@ -1,0 +1,35 @@
+{
+  "method": "Raw Track 3 xdelta3 3.2.0, original to local test build, stream size in bytes, excluding launchers",
+  "options": [
+    "-e",
+    "-9",
+    "-D",
+    "-A",
+    "-B",
+    "134217728",
+    "-W",
+    "33554432",
+    "-I",
+    "0",
+    "-c",
+    "-s"
+  ],
+  "versions": {
+    "0.1.0": {
+      "discs": [
+        491328614,
+        329586178,
+        258623319
+      ],
+      "total": 1079538111
+    },
+    "0.2.0": {
+      "discs": [
+        3768626,
+        3780926,
+        3122846
+      ],
+      "total": 10672398
+    }
+  }
+}
