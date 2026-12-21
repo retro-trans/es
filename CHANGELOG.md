@@ -2,8 +2,9 @@
 
 ## 0.5.0 · 2026-12-21 · English translation for all three discs
 
-- Prepared the first full Dreamcast patches for the Japanese T45501M v1.001 CUE/BIN sets. The English build uses the game files tested in 0.2.3.
+- Published the [first full Dreamcast patches](https://github.com/retro-trans/es/releases/tag/v0.5.0) for the Japanese T45501M v1.001 CUE/BIN sets. The English build uses the game files tested in 0.2.3.
 - Included native movie and investigation subtitles, English interface graphics, the X guide indicator and Dive Tuning A prompt. The original audio and video are preserved.
+- Added a standalone scene index with all 1,480 visible cues. Rebuilt the index from the public source archive and verified it against the release download.
 - Added English export validation and release checks against the original disc fingerprints, game files, boot code and CD audio. Full human proofreading, all routes, disc changes and real hardware remain unverified.
 
 ## 0.2.3 · 2026-12-21 · Controls guide

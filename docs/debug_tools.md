@@ -2,6 +2,8 @@
 
 Use a dedicated copy of Flycast 2.7 with Lua support in work/emulator/flycast. The launcher uses its full executable path, a separate VMU, HLE boot, framebuffer emulation and volume zero. It rewrites that copy's emu.cfg and flycast.lua. Keep personal profiles separate. Run one instance at a time. Use disposable VMU copies. A test session stalled on exit.
 
+Place the executable at `work/emulator/flycast/flycast.exe` and create `work/emulator/states` before taking snapshots. The launcher expects the folders produced by the [local build](editing.md). To play the DCP release, open its `disc.gdi` directly in your emulator.
+
 ## Boot and capture
 
     py -3.11 tools/debug.py start 1
@@ -24,7 +26,7 @@ The screenshot reader uses FB_R_SOF1 at 0xa05f8050, FB_R_CTRL at 0xa05f8044 and 
 
     py -3.11 tools/debug.py dump 0x8c10dbbc 492
     py -3.11 tools/debug.py watch 0x8c10dbbc 600
-    py -3.11 tools/debug.py snapshot v010_title
+    py -3.11 tools/debug.py snapshot title
 
 Watch logs a frame, address and value on each change of one aligned 32-bit RAM word. It samples at VBlank. Snapshot records 16 MiB of RAM at 0x8c000000 and 8 MiB of banked VRAM at 0xa5000000. The CPU remains in the VBlank callback during the copy. These are offline dumps. Flycast cannot resume from them. Native saveState from VBlank hung in testing, so use the emulator's normal state UI for resumable saves.
 

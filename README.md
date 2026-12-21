@@ -8,27 +8,33 @@ Join the [Retro translation Discord](https://discord.gg/nZBZfTDfCP) to help proo
 
 ## Play it
 
-The first release, **v0.5.0**, is being verified. No downloadable patch has been published yet. The repository contains the English text and tools. You need your own Japanese discs to build the game.
+[Download es English v0.5.0](https://github.com/retro-trans/es/releases/tag/v0.5.0) for the three Japanese Dreamcast discs. It includes English menus, investigation text, native subtitles and two minigame prompts. Supply your own copy of the game.
 
 ### Apply
 
-The release uses one full Dreamcast patch per disc. Extract each original **CUE and three BIN tracks** into its own folder. Keep the filenames referenced by the CUE. Use separate output folders and keep all three patched discs on the same version.
+Extract each original **CUE and three BIN tracks** into its own folder. Keep the filenames referenced by the CUE. Use separate output folders and keep all three patched discs on the same version.
+
+**Automatic** · In [Retro Trans for Windows v0.5.28](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.28), open **Automatic** and choose Disc 1's original CUE. Select **Latest**, confirm the disc and version, choose **GDI** and a new folder, then click **Patch**. Repeat for Discs 2 and 3. Allow at least 12 GB of free working space.
+
+**Manual** · In the **DCP** tab, choose the original CUE and the matching patch below. For example, pair `Es (Japan) (Disc 1).cue` with the Disc 1 patch. Choose **GDI** and a new folder, then click **Apply DCP**.
 
 | Japanese CUE/BIN set | Full patch |
 | --- | --- |
-| Disc 1 of 3 | `es-English-v0.5.0-Disc1.dcp` |
-| Disc 2 of 3 | `es-English-v0.5.0-Disc2.dcp` |
-| Disc 3 of 3 | `es-English-v0.5.0-Disc3.dcp` |
+| Disc 1 of 3 | [es-English-v0.5.0-Disc1.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc1.dcp) |
+| Disc 2 of 3 | [es-English-v0.5.0-Disc2.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc2.dcp) |
+| Disc 3 of 3 | [es-English-v0.5.0-Disc3.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc3.dcp) |
 
-In [Retro Trans for Windows](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.28), open **DCP**, select the original CUE and matching patch, choose **GDI** and a new output folder, then select **Apply DCP**. Allow at least 12 GB of free working space. Start with the resulting Disc 1 `disc.gdi` and change discs when prompted. Raw GDI descriptors with audio offsets and CHD files are outside this release's Automatic tests.
+Compare your BIN track sizes and SHA-256 hashes with [DCP-AUTOMATIC.json](https://github.com/retro-trans/es/releases/download/v0.5.0/DCP-AUTOMATIC.json). Check the release files with [SHA256SUMS.txt](https://github.com/retro-trans/es/releases/download/v0.5.0/SHA256SUMS.txt) and the rebuilt GDI files with [VALIDATION.json](https://github.com/retro-trans/es/releases/download/v0.5.0/VALIDATION.json).
+
+Start with the resulting Disc 1 `disc.gdi` and change discs when prompted. The verified route uses original CUE/BIN input and GDI output.
 
 Back up your VMU and boot the patched disc fresh. An emulator save state can retain the old executable. Compatibility with every existing save has not been verified.
 
-**Controls** · A yellow **X** in the upper right opens the controls guide with Dreamcast X. In Kiyotake's Room, press X again for D-pad controls and a third time to close it. In Dive Tuning, tap Dreamcast **A** when **Press A** appears. On a standard PS4 layout these buttons are Square and Cross respectively.
+**Controls** · When the yellow **X** appears in the upper right, press Dreamcast X to open the controls guide. In Kiyotake's Room, press X again for D-pad controls and a third time to close it. In Dive Tuning, tap Dreamcast **A** when **Press A** appears. On a standard PS4 layout these buttons are Square and Cross respectively.
 
 ## Check the translation
 
-Run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,480 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
+Download [Scenes.html](https://github.com/retro-trans/es/releases/download/v0.5.0/Scenes.html) and open it locally, or run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,480 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
 
 ## Translate it
 
