@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>es • English scene index</title>
+<style>
+body{margin:0;background:#10171c;color:#ecf0ef;font:17px/1.55 system-ui}main{max-width:860px;margin:auto;padding:5vw}h1{font-size:32px}header{position:sticky;top:0;background:#10171cf7;padding:14px 0;display:flex;gap:10px;flex-wrap:wrap}select,input{border:1px solid #4c6869;border-radius:5px;color:inherit;background:#1b272e;padding:12px;font:inherit}input{flex:1;min-width:160px}article{display:grid;grid-template-columns:minmax(108px,22%) 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #2d4147;white-space:pre-line}small{color:#8dd8c9;font:14px/1.6 monospace}p{color:#acbac3}
+</style>
+<main><h1>es　/　English scene index</h1><p>Contains spoilers. Choose a recording or search all English captions. Times are relative to the start of each clip.</p>
+<header><select aria-label="Recording" id="clip"><option value="">All recordings</option></select><input type="search" placeholder="Search captions or asset IDs" aria-label="Search" id="query"></header><p id="count"></p><section id="rows"></section></main>
+<script>
+const data=/*DATA*/,clip=document.querySelector('#clip'),query=document.querySelector('#query'),rows=document.querySelector('#rows');
+for(const k of Object.keys(data).sort())clip.add(new Option(k,k));
+function show(){
+const frag=document.createDocumentFragment(),q=query.value.trim().toLowerCase();
+for(const [k,v] of Object.entries(data)){
+if(clip.value&&k!==clip.value)continue;
+for(const [i,[a,b,t]] of v.entries()){
+if(t==='-'||!(k+' '+t).toLowerCase().includes(q))continue;
+const el=document.createElement('article'),id=document.createElement('small'),line=document.createElement('span');
+id.textContent=k+' · '+(i+1)+'\n'+a.toFixed(2)+'–'+b.toFixed(2)+' s';line.textContent=t;el.append(id,line);frag.append(el);
+}}
+document.querySelector('#count').textContent=frag.childElementCount+' captions';rows.replaceChildren(frag);
+}
+query.oninput=clip.onchange=show;show();
+</script></html>

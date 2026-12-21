@@ -1,0 +1,15109 @@
+[
+ [
+  1,
+  "E14M_002",
+  1,
+  18522,
+  136269,
+  [
+   "I should've killed you then."
+  ]
+ ],
+ [
+  2,
+  "E09M_047",
+  1,
+  24255,
+  148176,
+  [
+   "Are you cops?"
+  ]
+ ],
+ [
+  3,
+  "E00_003",
+  1,
+  0,
+  105840,
+  [
+   "Give his mind a push."
+  ]
+ ],
+ [
+  4,
+  "E00_003",
+  2,
+  105840,
+  189630,
+  [
+   "Just a little nudge."
+  ]
+ ],
+ [
+  5,
+  "E12M_013",
+  1,
+  441,
+  98343,
+  [
+   "Mukai, aren't you getting a little worn out?"
+  ]
+ ],
+ [
+  6,
+  "E12M_013",
+  2,
+  115101,
+  173313,
+  [
+   "No, sir. I'm fine."
+  ]
+ ],
+ [
+  7,
+  "E09M_060",
+  1,
+  17199,
+  62181,
+  [
+   "This is the man."
+  ]
+ ],
+ [
+  8,
+  "E09M_060",
+  2,
+  62181,
+  165375,
+  [
+   "Don't know him."
+  ]
+ ],
+ [
+  9,
+  "E04M_007",
+  1,
+  3087,
+  188307,
+  [
+   "Are we sure the same person",
+   "committed both murders?"
+  ]
+ ],
+ [
+  10,
+  "E09M_054",
+  1,
+  0,
+  58212,
+  [
+   "We had nothing to do with it."
+  ]
+ ],
+ [
+  11,
+  "E09M_054",
+  2,
+  74088,
+  144648,
+  [
+   "We used to be bad news, sure,"
+  ]
+ ],
+ [
+  12,
+  "E09M_054",
+  3,
+  164934,
+  224028,
+  [
+   "but we never killed anybody."
+  ]
+ ],
+ [
+  13,
+  "E04M_078",
+  1,
+  0,
+  123480,
+  [
+   "They couldn't finish lunch and got scolded."
+  ]
+ ],
+ [
+  14,
+  "E04M_078",
+  2,
+  123480,
+  226674,
+  [
+   "Now they're taking it out on the school."
+  ]
+ ],
+ [
+  15,
+  "E06M_127",
+  1,
+  60858,
+  200214,
+  [
+   "But I changed the locks..."
+  ]
+ ],
+ [
+  16,
+  "E02_243",
+  1,
+  178164,
+  250047,
+  [
+   "No doubt about it."
+  ]
+ ],
+ [
+  17,
+  "E02M_024",
+  1,
+  3087,
+  87759,
+  [
+   "Keiichi Mukai, Machiya Detective Division."
+  ]
+ ],
+ [
+  18,
+  "E02M_024",
+  2,
+  87759,
+  213003,
+  [
+   "I've never worked a case with",
+   "anyone from headquarters before."
+  ]
+ ],
+ [
+  19,
+  "E02M_024",
+  3,
+  213003,
+  269010,
+  [
+   "Good to be working with you."
+  ]
+ ],
+ [
+  20,
+  "E06M_002",
+  1,
+  3087,
+  87759,
+  [
+   "Keiichi Mukai, Machiya Detective Division."
+  ]
+ ],
+ [
+  21,
+  "E06M_002",
+  2,
+  87759,
+  213003,
+  [
+   "I've never worked a case with",
+   "anyone from headquarters before."
+  ]
+ ],
+ [
+  22,
+  "E06M_002",
+  3,
+  213003,
+  269010,
+  [
+   "Good to be working with you."
+  ]
+ ],
+ [
+  23,
+  "E12M_036",
+  1,
+  3087,
+  87759,
+  [
+   "Keiichi Mukai, Machiya Detective Division."
+  ]
+ ],
+ [
+  24,
+  "E12M_036",
+  2,
+  87759,
+  213003,
+  [
+   "I've never worked a case with",
+   "anyone from headquarters before."
+  ]
+ ],
+ [
+  25,
+  "E12M_036",
+  3,
+  213003,
+  269010,
+  [
+   "Good to be working with you."
+  ]
+ ],
+ [
+  26,
+  "E12M_066",
+  1,
+  8820,
+  128772,
+  [
+   "We've got extra milk, Kusakabe. Want some?"
+  ]
+ ],
+ [
+  27,
+  "E12M_066",
+  2,
+  138474,
+  270774,
+  [
+   "Here you go. Black."
+  ]
+ ],
+ [
+  28,
+  "E02_120",
+  1,
+  209034,
+  266805,
+  [
+   "A psychopath."
+  ]
+ ],
+ [
+  29,
+  "E09M_051",
+  1,
+  0,
+  82026,
+  [
+   "I work at the pachinko parlor over there."
+  ]
+ ],
+ [
+  30,
+  "E09M_051",
+  2,
+  97020,
+  141120,
+  [
+   "Acting manager."
+  ]
+ ],
+ [
+  31,
+  "E09M_051",
+  3,
+  186102,
+  246078,
+  [
+   "Acting. Acting manager!"
+  ]
+ ],
+ [
+  32,
+  "E09M_051",
+  4,
+  246078,
+  287091,
+  [
+   "Jeez."
+  ]
+ ],
+ [
+  33,
+  "E04M_086",
+  1,
+  8820,
+  99666,
+  [
+   "Oh, Momoyama, the custodian?"
+  ]
+ ],
+ [
+  34,
+  "E04M_086",
+  2,
+  125244,
+  235494,
+  [
+   "He's around here somewhere."
+  ]
+ ],
+ [
+  35,
+  "E04M_086",
+  3,
+  268569,
+  304731,
+  [
+   "I'll go get him."
+  ]
+ ],
+ [
+  36,
+  "E02M_038",
+  1,
+  8820,
+  169344,
+  [
+   "Got it. I'll keep an eye on the regular",
+   "at that little restaurant until morning."
+  ]
+ ],
+ [
+  37,
+  "E02M_038",
+  2,
+  199332,
+  291060,
+  [
+   "I'll call your cell if anything comes up."
+  ]
+ ],
+ [
+  38,
+  "E06M_124",
+  1,
+  12789,
+  224469,
+  [
+   "That killer isn't human. It's a monster, I tell you."
+  ]
+ ],
+ [
+  39,
+  "E06M_124",
+  2,
+  224469,
+  317961,
+  [
+   "My grandma said so too."
+  ]
+ ],
+ [
+  40,
+  "E09M_057",
+  1,
+  441,
+  116865,
+  [
+   "Does anything come to mind?"
+  ]
+ ],
+ [
+  41,
+  "E09M_057",
+  2,
+  116865,
+  303849,
+  [
+   "Nope, nothing."
+  ]
+ ],
+ [
+  42,
+  "E02M_083",
+  1,
+  12789,
+  298998,
+  [
+   "Um, someone put this in my",
+   "mailbox. Could you take a look?"
+  ]
+ ],
+ [
+  43,
+  "E06M_142",
+  1,
+  3087,
+  233289,
+  [
+   "Kusakabe, Forensics just called. They've",
+   "identified the shape of the weapon."
+  ]
+ ],
+ [
+  44,
+  "E06M_142",
+  2,
+  250929,
+  323253,
+  [
+   "We should have a sample photo soon."
+  ]
+ ],
+ [
+  45,
+  "E02M_159",
+  1,
+  1764,
+  99666,
+  [
+   "Did you watch the video?"
+  ]
+ ],
+ [
+  46,
+  "E02M_159",
+  2,
+  212121,
+  311787,
+  [
+   "That's my room."
+  ]
+ ],
+ [
+  47,
+  "E04M_184",
+  1,
+  4410,
+  158760,
+  [
+   "I think I know how Bob felt."
+  ]
+ ],
+ [
+  48,
+  "E04M_184",
+  2,
+  173754,
+  338247,
+  [
+   "Kids can be cruel."
+  ]
+ ],
+ [
+  49,
+  "E02M_016",
+  1,
+  14553,
+  143325,
+  [
+   "Mukai only transferred to Detectives two months ago."
+  ]
+ ],
+ [
+  50,
+  "E02M_016",
+  2,
+  143325,
+  233289,
+  [
+   "He's a rookie, in other words."
+  ]
+ ],
+ [
+  51,
+  "E02M_016",
+  3,
+  255339,
+  393813,
+  [
+   "He may not be the partner you'd",
+   "hoped for, but look after him for me."
+  ]
+ ],
+ [
+  52,
+  "E02M_167",
+  1,
+  18522,
+  376173,
+  [
+   "Wait. Are you saying the killer's copying that old",
+   "case in our district and there'll be more victims?"
+  ]
+ ],
+ [
+  53,
+  "E02M_144",
+  1,
+  29988,
+  152586,
+  [
+   "Kusakabe, know where Mukai went?"
+  ]
+ ],
+ [
+  54,
+  "E02M_144",
+  2,
+  181692,
+  348390,
+  [
+   "Always orders extra and never pays his tab."
+  ]
+ ],
+ [
+  55,
+  "E12M_057",
+  1,
+  8820,
+  143766,
+  [
+   "For some reason, my stalker seems",
+   "to have disappeared since then."
+  ]
+ ],
+ [
+  56,
+  "E12M_057",
+  2,
+  178164,
+  358974,
+  [
+   "You didn't catch him without telling me, did you?"
+  ]
+ ],
+ [
+  57,
+  "E02M_013",
+  1,
+  19845,
+  115983,
+  [
+   "About the driver who hit your father and fled..."
+  ]
+ ],
+ [
+  58,
+  "E02M_013",
+  2,
+  127449,
+  253575,
+  [
+   "It's been two months and they",
+   "still haven't caught the culprit."
+  ]
+ ],
+ [
+  59,
+  "E02M_013",
+  3,
+  298998,
+  389403,
+  [
+   "You understand it's outside our jurisdiction."
+  ]
+ ],
+ [
+  60,
+  "E02M_105",
+  1,
+  10143,
+  179487,
+  [
+   "I've been getting these calls at",
+   "home. Nobody says anything."
+  ]
+ ],
+ [
+  61,
+  "E02M_105",
+  2,
+  179487,
+  285327,
+  [
+   "They come pretty often now."
+  ]
+ ],
+ [
+  62,
+  "E02M_105",
+  3,
+  285327,
+  373527,
+  [
+   "It really pisses me off."
+  ]
+ ],
+ [
+  63,
+  "E02M_088",
+  1,
+  3087,
+  130095,
+  [
+   "Your birthday was on the sixth, wasn't it?"
+  ]
+ ],
+ [
+  64,
+  "E02M_088",
+  2,
+  174195,
+  298557,
+  [
+   "I found this in Harajuku. I hope you'll use it."
+  ]
+ ],
+ [
+  65,
+  "E02M_088",
+  3,
+  327663,
+  410571,
+  [
+   "By the way, I have one just like it."
+  ]
+ ],
+ [
+  66,
+  "E06M_137",
+  1,
+  7497,
+  221382,
+  [
+   "You don't think the stalker following me"
+  ]
+ ],
+ [
+  67,
+  "E06M_137",
+  2,
+  280917,
+  373086,
+  [
+   "has anything to do with these murders, do you?"
+  ]
+ ],
+ [
+  68,
+  "E09M_002",
+  1,
+  14553,
+  53361,
+  [
+   "Shiozaki?"
+  ]
+ ],
+ [
+  69,
+  "E09M_002",
+  2,
+  130095,
+  227997,
+  [
+   "Never heard of him."
+  ]
+ ],
+ [
+  70,
+  "E09M_002",
+  3,
+  259749,
+  402633,
+  [
+   "Never met anyone by that name."
+  ]
+ ],
+ [
+  71,
+  "E06M_094",
+  1,
+  336042,
+  374850,
+  [
+   "Kusakabe?"
+  ]
+ ],
+ [
+  72,
+  "E06M_098",
+  1,
+  19845,
+  160083,
+  [
+   "I found another one in the mailbox yesterday."
+  ]
+ ],
+ [
+  73,
+  "E06M_098",
+  2,
+  284445,
+  407043,
+  [
+   "I'm too scared to watch it."
+  ]
+ ],
+ [
+  74,
+  "E02M_171",
+  1,
+  8820,
+  138474,
+  [
+   "I owe your father my career."
+  ]
+ ],
+ [
+  75,
+  "E02M_171",
+  2,
+  183015,
+  278271,
+  [
+   "On my first criminal case,"
+  ]
+ ],
+ [
+  76,
+  "E02M_171",
+  3,
+  297675,
+  357651,
+  [
+   "I got to work with him."
+  ]
+ ],
+ [
+  77,
+  "E02M_171",
+  4,
+  357651,
+  444969,
+  [
+   "He taught me a lot."
+  ]
+ ],
+ [
+  78,
+  "E06M_078",
+  1,
+  19845,
+  411453,
+  [
+   "Here, Kusakabe. He only drinks his coffee black."
+  ]
+ ],
+ [
+  79,
+  "E12M_061",
+  1,
+  14553,
+  280917,
+  [
+   "When this is over, want to see a movie with",
+   "me? These tickets are good through August."
+  ]
+ ],
+ [
+  80,
+  "E12M_061",
+  2,
+  342657,
+  449379,
+  [
+   "So hurry up and catch the killer!"
+  ]
+ ],
+ [
+  81,
+  "E06M_114",
+  1,
+  15876,
+  212562,
+  [
+   "That killer isn't human. It's a monster, I tell you."
+  ]
+ ],
+ [
+  82,
+  "E06M_114",
+  2,
+  236376,
+  304731,
+  [
+   "My grandma said so too."
+  ]
+ ],
+ [
+  83,
+  "E02M_227",
+  1,
+  4410,
+  156555,
+  [
+   "Congratulations on the transfer to",
+   "headquarters. You've wanted it for years."
+  ]
+ ],
+ [
+  84,
+  "E02M_227",
+  2,
+  168903,
+  235053,
+  [
+   "Your father must be proud."
+  ]
+ ],
+ [
+  85,
+  "E02M_227",
+  3,
+  270774,
+  397782,
+  [
+   "Of course, the less work you have, the safer we all are."
+  ]
+ ],
+ [
+  86,
+  "E02M_227",
+  4,
+  419832,
+  508032,
+  [
+   "Take care of yourself and give it your best."
+  ]
+ ],
+ [
+  87,
+  "E02M_181",
+  1,
+  10143,
+  137592,
+  [
+   "You're Kusakabe, right? How's your father?"
+  ]
+ ],
+ [
+  88,
+  "E02M_181",
+  2,
+  187425,
+  267687,
+  [
+   "He used to tell me about you."
+  ]
+ ],
+ [
+  89,
+  "E02M_181",
+  3,
+  315315,
+  498771,
+  [
+   "Maybe it was fate that brought me",
+   "to Machiya. I'm counting on you."
+  ]
+ ],
+ [
+  90,
+  "E02M_035",
+  1,
+  69237,
+  224910,
+  [
+   "I always said I'd have a melon bun on my first stakeout."
+  ]
+ ],
+ [
+  91,
+  "E02M_035",
+  2,
+  300321,
+  355005,
+  [
+   "Any with a crunchy crust?"
+  ]
+ ],
+ [
+  92,
+  "E02M_035",
+  3,
+  444969,
+  509355,
+  [
+   "Oh, this one?"
+  ]
+ ],
+ [
+  93,
+  "E05M_007",
+  1,
+  3087,
+  100107,
+  [
+   "Akiko Nogami is exceptionally bright."
+  ]
+ ],
+ [
+  94,
+  "E05M_007",
+  2,
+  144207,
+  281799,
+  [
+   "She's still a student, but she acts as my assistant."
+  ]
+ ],
+ [
+  95,
+  "E05M_007",
+  3,
+  355446,
+  503622,
+  [
+   "She's been a tremendous help with my",
+   "research into aquatic therapy lately."
+  ]
+ ],
+ [
+  96,
+  "E14_028",
+  1,
+  69237,
+  199773,
+  [
+   "Kiyotake, this is your home now."
+  ]
+ ],
+ [
+  97,
+  "E04M_030",
+  1,
+  3087,
+  138033,
+  [
+   "Nishikura here. Sorry about the other day."
+  ]
+ ],
+ [
+  98,
+  "E04M_030",
+  2,
+  175077,
+  253575,
+  [
+   "I made quite a spectacle of myself."
+  ]
+ ],
+ [
+  99,
+  "E04M_030",
+  3,
+  287973,
+  430857,
+  [
+   "If I can help, ask me anything."
+  ]
+ ],
+ [
+  100,
+  "E04M_030",
+  4,
+  472311,
+  506709,
+  [
+   "Well, goodbye."
+  ]
+ ],
+ [
+  101,
+  "E04M_069",
+  1,
+  11466,
+  88200,
+  [
+   "Partly because of my brother,"
+  ]
+ ],
+ [
+  102,
+  "E04M_069",
+  2,
+  104958,
+  234612,
+  [
+   "I've read quite a few novels about cases like this."
+  ]
+ ],
+ [
+  103,
+  "E04M_069",
+  3,
+  263718,
+  362502,
+  [
+   "I can get a sense of what the killer's like."
+  ]
+ ],
+ [
+  104,
+  "E04M_069",
+  4,
+  412335,
+  492597,
+  [
+   "I can almost picture it."
+  ]
+ ],
+ [
+  105,
+  "E04M_069",
+  5,
+  509355,
+  543753,
+  [
+   "Yes."
+  ]
+ ],
+ [
+  106,
+  "E09M_007",
+  1,
+  7497,
+  489069,
+  [
+   "Don't take me for an idiot. I read the papers.",
+   "Are you really a cop? You don't look like one."
+  ]
+ ],
+ [
+  107,
+  "E09M_172",
+  1,
+  8820,
+  227556,
+  [
+   "You're working that case? You've got your hands full."
+  ]
+ ],
+ [
+  108,
+  "E09M_172",
+  2,
+  287091,
+  498771,
+  [
+   "If your dad were alive, he'd be chasing",
+   "that killer like a man possessed."
+  ]
+ ],
+ [
+  109,
+  "E04M_111",
+  1,
+  1764,
+  47628,
+  [
+   "What's your name?"
+  ]
+ ],
+ [
+  110,
+  "E04M_111",
+  2,
+  51156,
+  168462,
+  [
+   "Yuriko Matsumoto. She's in my class."
+  ]
+ ],
+ [
+  111,
+  "E04M_111",
+  3,
+  175518,
+  459081,
+  [
+   "Give us a minute, please. So you're Yuriko Matsumoto?"
+  ]
+ ],
+ [
+  112,
+  "E04M_111",
+  4,
+  534933,
+  569331,
+  [
+   "Yes."
+  ]
+ ],
+ [
+  113,
+  "E09M_067",
+  1,
+  8820,
+  67914,
+  [
+   "He might be a murderer."
+  ]
+ ],
+ [
+  114,
+  "E09M_067",
+  2,
+  135828,
+  191835,
+  [
+   "You're a persistent bastard!"
+  ]
+ ],
+ [
+  115,
+  "E09M_067",
+  3,
+  191835,
+  345303,
+  [
+   "I told you I don't know a damn thing!"
+  ]
+ ],
+ [
+  116,
+  "E09M_067",
+  4,
+  345303,
+  379701,
+  [
+   "Hey!"
+  ]
+ ],
+ [
+  117,
+  "E06M_105",
+  1,
+  79380,
+  257544,
+  [
+   "Kusakabe! Caught another one, I hear!"
+  ]
+ ],
+ [
+  118,
+  "E06M_105",
+  2,
+  268128,
+  518175,
+  [
+   "You're something else. With you here, this town's safe."
+  ]
+ ],
+ [
+  119,
+  "E04M_040",
+  1,
+  4410,
+  296352,
+  [
+   "After what happened, naturally we decided",
+   "to close the school for the children's sake."
+  ]
+ ],
+ [
+  120,
+  "E04M_040",
+  2,
+  322812,
+  472752,
+  [
+   "We plan to resume normal classes tomorrow, though."
+  ]
+ ],
+ [
+  121,
+  "E09M_121",
+  1,
+  4410,
+  54684,
+  [
+   "Who's that?"
+  ]
+ ],
+ [
+  122,
+  "E09M_121",
+  2,
+  104076,
+  169344,
+  [
+   "No idea."
+  ]
+ ],
+ [
+  123,
+  "E09M_121",
+  3,
+  250488,
+  437472,
+  [
+   "I do know Shigetaro Shimada, the navy minister."
+  ]
+ ],
+ [
+  124,
+  "E09M_098",
+  1,
+  11466,
+  94374,
+  [
+   "What did old Shiozaki ever do?"
+  ]
+ ],
+ [
+  125,
+  "E09M_098",
+  2,
+  150822,
+  232848,
+  [
+   "Sure, he skipped out on work all the time"
+  ]
+ ],
+ [
+  126,
+  "E09M_098",
+  3,
+  245196,
+  325458,
+  [
+   "and skimmed money from the till,"
+  ]
+ ],
+ [
+  127,
+  "E09M_098",
+  4,
+  422919,
+  461727,
+  [
+   "but the man's dead."
+  ]
+ ],
+ [
+  128,
+  "E09M_098",
+  5,
+  489951,
+  593145,
+  [
+   "What's the point of digging it all up now?"
+  ]
+ ],
+ [
+  129,
+  "E02M_074",
+  1,
+  99225,
+  177282,
+  [
+   "Excuse me."
+  ]
+ ],
+ [
+  130,
+  "E02M_074",
+  2,
+  242991,
+  357651,
+  [
+   "I've just been assigned to Traffic."
+  ]
+ ],
+ [
+  131,
+  "E02M_074",
+  3,
+  357651,
+  427329,
+  [
+   "I'm Natsumi Kato."
+  ]
+ ],
+ [
+  132,
+  "E02M_074",
+  4,
+  479808,
+  515970,
+  [
+   "Nice to meet you."
+  ]
+ ],
+ [
+  133,
+  "E06M_067",
+  1,
+  99225,
+  177282,
+  [
+   "Excuse me."
+  ]
+ ],
+ [
+  134,
+  "E06M_067",
+  2,
+  242991,
+  357651,
+  [
+   "I've just been assigned to Traffic."
+  ]
+ ],
+ [
+  135,
+  "E06M_067",
+  3,
+  357651,
+  427329,
+  [
+   "I'm Natsumi Kato."
+  ]
+ ],
+ [
+  136,
+  "E06M_067",
+  4,
+  479808,
+  515970,
+  [
+   "Nice to meet you."
+  ]
+ ],
+ [
+  137,
+  "E12M_054",
+  1,
+  99225,
+  177282,
+  [
+   "Excuse me."
+  ]
+ ],
+ [
+  138,
+  "E12M_054",
+  2,
+  242991,
+  357651,
+  [
+   "I've just been assigned to Traffic."
+  ]
+ ],
+ [
+  139,
+  "E12M_054",
+  3,
+  357651,
+  427329,
+  [
+   "I'm Natsumi Kato."
+  ]
+ ],
+ [
+  140,
+  "E12M_054",
+  4,
+  479808,
+  515970,
+  [
+   "Nice to meet you."
+  ]
+ ],
+ [
+  141,
+  "E14M_006",
+  1,
+  3087,
+  139797,
+  [
+   "I ran from what happened that day."
+  ]
+ ],
+ [
+  142,
+  "E14M_006",
+  2,
+  139797,
+  278271,
+  [
+   "I panicked when I saw the blood."
+  ]
+ ],
+ [
+  143,
+  "E14M_006",
+  3,
+  278271,
+  450702,
+  [
+   "Next thing I knew, I was in the restaurant's van,"
+  ]
+ ],
+ [
+  144,
+  "E14M_006",
+  4,
+  450702,
+  585207,
+  [
+   "driving without a destination."
+  ]
+ ],
+ [
+  145,
+  "E04M_175",
+  1,
+  1764,
+  345303,
+  [
+   "This kid left a bun in here. A melon bun!"
+  ]
+ ],
+ [
+  146,
+  "E04M_175",
+  2,
+  455112,
+  548604,
+  [
+   "What a waste."
+  ]
+ ],
+ [
+  147,
+  "E06M_146",
+  1,
+  19845,
+  224028,
+  [
+   "Do you think the killer might be out for revenge?"
+  ]
+ ],
+ [
+  148,
+  "E06M_146",
+  2,
+  272097,
+  590499,
+  [
+   "No particular reason. Just a feeling. Sorry."
+  ]
+ ],
+ [
+  149,
+  "E04M_180",
+  1,
+  441,
+  317961,
+  [
+   "Oh, right! Bob, Bob! That was it. Come on, Bob?"
+  ]
+ ],
+ [
+  150,
+  "E04M_180",
+  2,
+  341775,
+  545517,
+  [
+   "Why a foreigner? It's got to be believable, you know?"
+  ]
+ ],
+ [
+  151,
+  "E04M_180",
+  3,
+  566685,
+  601965,
+  [
+   "Yeah, yeah."
+  ]
+ ],
+ [
+  152,
+  "E12M_097",
+  1,
+  15876,
+  89082,
+  [
+   "This is getting serious."
+  ]
+ ],
+ [
+  153,
+  "E12M_097",
+  2,
+  89082,
+  207270,
+  [
+   "Even if we catch the killer,"
+  ]
+ ],
+ [
+  154,
+  "E12M_097",
+  3,
+  247842,
+  331632,
+  [
+   "if Yumi Tachibana doesn't come back safe,"
+  ]
+ ],
+ [
+  155,
+  "E12M_097",
+  4,
+  351918,
+  433062,
+  [
+   "they'll make the chief take the fall."
+  ]
+ ],
+ [
+  156,
+  "E12M_097",
+  5,
+  488187,
+  585207,
+  [
+   "It's the Tachibana Foundation, after all."
+  ]
+ ],
+ [
+  157,
+  "E02M_079",
+  1,
+  28665,
+  85113,
+  [
+   "I hope you solve it soon."
+  ]
+ ],
+ [
+  158,
+  "E02M_079",
+  2,
+  119511,
+  272979,
+  [
+   "Having you back at Machiya",
+   "feels just like three years ago."
+  ]
+ ],
+ [
+  159,
+  "E02M_079",
+  3,
+  330309,
+  545517,
+  [
+   "The chief told the whole station to help the",
+   "detective from headquarters any way we can."
+  ]
+ ],
+ [
+  160,
+  "E02M_079",
+  4,
+  586971,
+  621369,
+  [
+   "Yes."
+  ]
+ ],
+ [
+  161,
+  "E09M_094",
+  1,
+  4410,
+  231084,
+  [
+   "If I'd had my act together, it",
+   "might never have ended so badly."
+  ]
+ ],
+ [
+  162,
+  "E09M_094",
+  2,
+  231084,
+  428211,
+  [
+   "Guess I'll always be the acting manager."
+  ]
+ ],
+ [
+  163,
+  "E09M_094",
+  3,
+  495684,
+  605934,
+  [
+   "I'll never be good enough to do it for real."
+  ]
+ ],
+ [
+  164,
+  "E04M_074",
+  1,
+  3087,
+  395879,
+  [
+   "It's just a guess, but the killer has a grudge",
+   "against the school. Judging by the dishes,"
+  ]
+ ],
+ [
+  165,
+  "E04M_074",
+  1,
+  395879,
+  576828,
+  [
+   "I'd say someone who hated school lunches."
+  ]
+ ],
+ [
+  166,
+  "E02M_009",
+  1,
+  24255,
+  377055,
+  [
+   "Both victims were abducted, killed elsewhere and",
+   "deliberately left where people would see them."
+  ]
+ ],
+ [
+  167,
+  "E02M_009",
+  2,
+  432180,
+  635040,
+  [
+   "You're right. If we find out what they had",
+   "in common, we might understand why."
+  ]
+ ],
+ [
+  168,
+  "E04M_092",
+  1,
+  4410,
+  563598,
+  [
+   "I'm Momoyama, the custodian. Sorry, I'm still shaken.",
+   "I can't remember much. Could I have some water?"
+  ]
+ ],
+ [
+  169,
+  "E04M_092",
+  2,
+  612108,
+  646506,
+  [
+   "Sorry."
+  ]
+ ],
+ [
+  170,
+  "E04M_035",
+  1,
+  8820,
+  167580,
+  [
+   "Actually, my brother teaches at a girls' school."
+  ]
+ ],
+ [
+  171,
+  "E04M_035",
+  2,
+  186984,
+  360738,
+  [
+   "There was a murder on one of their school trips once."
+  ]
+ ],
+ [
+  172,
+  "E04M_035",
+  3,
+  396018,
+  469224,
+  [
+   "And now this..."
+  ]
+ ],
+ [
+  173,
+  "E04M_035",
+  4,
+  519498,
+  608580,
+  [
+   "Maybe my family's cursed."
+  ]
+ ],
+ [
+  174,
+  "E02M_121",
+  1,
+  85113,
+  247401,
+  [
+   "Hey! Long time no see!"
+  ]
+ ],
+ [
+  175,
+  "E02M_121",
+  2,
+  292383,
+  346626,
+  [
+   "You sticking around awhile?"
+  ]
+ ],
+ [
+  176,
+  "E02M_121",
+  3,
+  396459,
+  484659,
+  [
+   "We've started serving curry."
+  ]
+ ],
+ [
+  177,
+  "E02M_121",
+  4,
+  519057,
+  640773,
+  [
+   "Order it sometime. I bet you'll love it."
+  ]
+ ],
+ [
+  178,
+  "E04M_083",
+  1,
+  12789,
+  101871,
+  [
+   "It's my favorite book."
+  ]
+ ],
+ [
+  179,
+  "E04M_083",
+  2,
+  120393,
+  296793,
+  [
+   "The killers stage their murders",
+   "to match the verses of a song."
+  ]
+ ],
+ [
+  180,
+  "E04M_083",
+  3,
+  329427,
+  484659,
+  [
+   "I get a whiff of that in this case too."
+  ]
+ ],
+ [
+  181,
+  "E04M_083",
+  4,
+  516411,
+  633717,
+  [
+   "Find the song and you'll crack the case."
+  ]
+ ],
+ [
+  182,
+  "E04M_083",
+  5,
+  654885,
+  689283,
+  [
+   "Yes."
+  ]
+ ],
+ [
+  183,
+  "E06M_120",
+  1,
+  14553,
+  220059,
+  [
+   "Hey, Kusakabe. Mukai still hasn't paid his tab."
+  ]
+ ],
+ [
+  184,
+  "E06M_120",
+  2,
+  220059,
+  295029,
+  [
+   "Tell him I'm taking this doll home."
+  ]
+ ],
+ [
+  185,
+  "E06M_120",
+  3,
+  312669,
+  369999,
+  [
+   "Sorry about that."
+  ]
+ ],
+ [
+  186,
+  "E06M_120",
+  4,
+  398223,
+  432621,
+  [
+   "Whoa!"
+  ]
+ ],
+ [
+  187,
+  "E06M_120",
+  5,
+  435267,
+  487305,
+  [
+   "Scared me!"
+  ]
+ ],
+ [
+  188,
+  "E06M_120",
+  6,
+  513765,
+  548163,
+  [
+   "Tell him, okay?"
+  ]
+ ],
+ [
+  189,
+  "E04M_171",
+  1,
+  3087,
+  82467,
+  [
+   "Bob, of all things."
+  ]
+ ],
+ [
+  190,
+  "E04M_171",
+  2,
+  117747,
+  198891,
+  [
+   "Where do they get these ideas?"
+  ]
+ ],
+ [
+  191,
+  "E04M_171",
+  3,
+  219177,
+  380583,
+  [
+   "I really thought we had a lead."
+  ]
+ ],
+ [
+  192,
+  "E04M_171",
+  4,
+  466578,
+  581679,
+  [
+   "Oh, so the thing that was bothering you, Kusakabe..."
+  ]
+ ],
+ [
+  193,
+  "E04M_171",
+  5,
+  581679,
+  654003,
+  [
+   "It was the locker."
+  ]
+ ],
+ [
+  194,
+  "E12M_023",
+  1,
+  15876,
+  160524,
+  [
+   "Kato, why did you join the police?"
+  ]
+ ],
+ [
+  195,
+  "E12M_023",
+  2,
+  235494,
+  430416,
+  [
+   "My father's an officer. When I was",
+   "little I thought he was so cool."
+  ]
+ ],
+ [
+  196,
+  "E12M_023",
+  3,
+  459963,
+  530523,
+  [
+   "And now that you're one yourself?"
+  ]
+ ],
+ [
+  197,
+  "E12M_023",
+  4,
+  597555,
+  645183,
+  [
+   "I don't know yet."
+  ]
+ ],
+ [
+  198,
+  "E05M_017",
+  1,
+  10143,
+  307818,
+  [
+   "Hello, I'm Jiro Ishimori. Thanks to Dad,",
+   "I've been seventeen since the day I was born."
+  ]
+ ],
+ [
+  199,
+  "E05M_017",
+  2,
+  355446,
+  473634,
+  [
+   "My hobby is making trouble for Dad."
+  ]
+ ],
+ [
+  200,
+  "E02M_156",
+  1,
+  15876,
+  164934,
+  [
+   "No way the killer lives around here."
+  ]
+ ],
+ [
+  201,
+  "E02M_156",
+  2,
+  194922,
+  276948,
+  [
+   "Nobody here would do a thing like that."
+  ]
+ ],
+ [
+  202,
+  "E02M_156",
+  3,
+  276948,
+  379701,
+  [
+   "And if somebody did,"
+  ]
+ ],
+ [
+  203,
+  "E02M_156",
+  4,
+  379701,
+  557865,
+  [
+   "they wouldn't be human. They'd be a monster."
+  ]
+ ],
+ [
+  204,
+  "E02M_156",
+  5,
+  557865,
+  680022,
+  [
+   "My grandma said so too."
+  ]
+ ],
+ [
+  205,
+  "E06M_043",
+  1,
+  0,
+  338247,
+  [
+   "So there's no direct link between the victims.",
+   "Anyone who meets certain conditions is fair game."
+  ]
+ ],
+ [
+  206,
+  "E06M_043",
+  2,
+  404838,
+  660177,
+  [
+   "I still can't make out what the",
+   "killer wants or why. This'll drag on."
+  ]
+ ],
+ [
+  207,
+  "E12M_010",
+  1,
+  178164,
+  343539,
+  [
+   "Itakura here. A high school girl's",
+   "been missing since this evening."
+  ]
+ ],
+ [
+  208,
+  "E12M_010",
+  2,
+  343539,
+  457317,
+  [
+   "Looks like the police brass are getting involved."
+  ]
+ ],
+ [
+  209,
+  "E12M_010",
+  3,
+  457317,
+  560511,
+  [
+   "They want to go public."
+  ]
+ ],
+ [
+  210,
+  "E12M_010",
+  4,
+  560511,
+  699867,
+  [
+   "I may call again tonight. Be ready."
+  ]
+ ],
+ [
+  211,
+  "E02M_114",
+  1,
+  17199,
+  131859,
+  [
+   "I'm a grown woman,"
+  ]
+ ],
+ [
+  212,
+  "E02M_114",
+  2,
+  131859,
+  239463,
+  [
+   "but I have to be home by ten."
+  ]
+ ],
+ [
+  213,
+  "E02M_114",
+  3,
+  265923,
+  383229,
+  [
+   "Those nightly case briefings you go to, Kusakabe..."
+  ]
+ ],
+ [
+  214,
+  "E02M_114",
+  4,
+  383229,
+  564039,
+  [
+   "They start at eight and finish around ten, right?"
+  ]
+ ],
+ [
+  215,
+  "E02M_114",
+  5,
+  586971,
+  681345,
+  [
+   "We never get to see each other."
+  ]
+ ],
+ [
+  216,
+  "E02M_217",
+  1,
+  5733,
+  145971,
+  [
+   "They've caught the truck driver",
+   "they think ran your father down."
+  ]
+ ],
+ [
+  217,
+  "E02M_217",
+  2,
+  185661,
+  250047,
+  [
+   "The local station called me."
+  ]
+ ],
+ [
+  218,
+  "E02M_217",
+  3,
+  317961,
+  424683,
+  [
+   "Apparently he says he can't remember much."
+  ]
+ ],
+ [
+  219,
+  "E02M_217",
+  4,
+  470106,
+  602406,
+  [
+   "But they found tire marks from",
+   "the truck on your father's clothes,"
+  ]
+ ],
+ [
+  220,
+  "E02M_217",
+  5,
+  625338,
+  711333,
+  [
+   "so the prosecutors intend to press charges."
+  ]
+ ],
+ [
+  221,
+  "E02M_021",
+  1,
+  12789,
+  142002,
+  [
+   "Nice work. I read your report."
+  ]
+ ],
+ [
+  222,
+  "E02M_021",
+  2,
+  199332,
+  409248,
+  [
+   "I don't know what it is, but you have a",
+   "knack for getting criminals to open up."
+  ]
+ ],
+ [
+  223,
+  "E02M_021",
+  3,
+  467460,
+  597555,
+  [
+   "I hear there's an opening in First",
+   "Investigation at headquarters."
+  ]
+ ],
+ [
+  224,
+  "E02M_021",
+  4,
+  636363,
+  702513,
+  [
+   "They've asked for you."
+  ]
+ ],
+ [
+  225,
+  "E02M_110",
+  1,
+  14553,
+  144207,
+  [
+   "My birthday's February 18, right?"
+  ]
+ ],
+ [
+  226,
+  "E02M_110",
+  2,
+  170667,
+  295911,
+  [
+   "Someone sent me a strange photo that day."
+  ]
+ ],
+ [
+  227,
+  "E02M_110",
+  3,
+  317961,
+  469665,
+  [
+   "It showed me chalking the tire of an illegally parked car."
+  ]
+ ],
+ [
+  228,
+  "E02M_110",
+  4,
+  509355,
+  579915,
+  [
+   "Who took it? When?"
+  ]
+ ],
+ [
+  229,
+  "E02M_110",
+  5,
+  604611,
+  697221,
+  [
+   "I was so mad I threw it out."
+  ]
+ ],
+ [
+  230,
+  "E09M_133",
+  1,
+  4410,
+  110250,
+  [
+   "Do you recognize this man?"
+  ]
+ ],
+ [
+  231,
+  "E09M_133",
+  2,
+  156555,
+  299439,
+  [
+   "Oh, him. Until about five years ago,"
+  ]
+ ],
+ [
+  232,
+  "E09M_133",
+  3,
+  301203,
+  409248,
+  [
+   "I think there was a wanted poster up with his picture."
+  ]
+ ],
+ [
+  233,
+  "E09M_133",
+  4,
+  438795,
+  515529,
+  [
+   "But he's never come here."
+  ]
+ ],
+ [
+  234,
+  "E09M_133",
+  5,
+  545958,
+  702072,
+  [
+   "I always call the police if I see",
+   "someone from a wanted poster."
+  ]
+ ],
+ [
+  235,
+  "E09M_139",
+  1,
+  8820,
+  136710,
+  [
+   "Do you know a man named Shigetaro Sasaki?"
+  ]
+ ],
+ [
+  236,
+  "E09M_139",
+  2,
+  180369,
+  229761,
+  [
+   "A customer?"
+  ]
+ ],
+ [
+  237,
+  "E09M_139",
+  3,
+  269010,
+  358092,
+  [
+   "Maybe. I wouldn't know."
+  ]
+ ],
+ [
+  238,
+  "E09M_139",
+  4,
+  388521,
+  571095,
+  [
+   "Everyone goes by nicknames like Abo, Den or Nabe."
+  ]
+ ],
+ [
+  239,
+  "E09M_139",
+  5,
+  573741,
+  717948,
+  [
+   "I doubt they even know each other's full names."
+  ]
+ ],
+ [
+  240,
+  "E06M_085",
+  1,
+  3087,
+  208593,
+  [
+   "Dad's away on a job transfer.",
+   "It's just Mom and me at home."
+  ]
+ ],
+ [
+  241,
+  "E06M_085",
+  2,
+  265041,
+  561021,
+  [
+   "We changed all the locks, but wherever",
+   "I go, I feel like someone's watching me."
+  ]
+ ],
+ [
+  242,
+  "E06M_085",
+  2,
+  561021,
+  695898,
+  [
+   "I'm terrified of what they might do."
+  ]
+ ],
+ [
+  243,
+  "E04M_056",
+  1,
+  4410,
+  151704,
+  [
+   "There's some strange rumor",
+   "going around among the children."
+  ]
+ ],
+ [
+  244,
+  "E04M_056",
+  2,
+  198450,
+  261954,
+  [
+   "What was it again?"
+  ]
+ ],
+ [
+  245,
+  "E04M_056",
+  3,
+  317520,
+  405720,
+  [
+   "I don't really go in for that sort of thing."
+  ]
+ ],
+ [
+  246,
+  "E04M_056",
+  4,
+  457758,
+  626220,
+  [
+   "You know, like the anatomical model in the",
+   "science room suddenly taking off running."
+  ]
+ ],
+ [
+  247,
+  "E04M_056",
+  5,
+  626220,
+  710892,
+  [
+   "That sort of thing."
+  ]
+ ],
+ [
+  248,
+  "E12M_093",
+  1,
+  0,
+  34398,
+  [
+   "Heh heh."
+  ]
+ ],
+ [
+  249,
+  "E02M_138",
+  1,
+  168903,
+  287091,
+  [
+   "Kusakabe! I hear you're off to headquarters!"
+  ]
+ ],
+ [
+  250,
+  "E02M_138",
+  2,
+  335160,
+  372204,
+  [
+   "Is that for real?"
+  ]
+ ],
+ [
+  251,
+  "E02M_138",
+  3,
+  561834,
+  616518,
+  [
+   "We'll miss you around here."
+  ]
+ ],
+ [
+  252,
+  "E02M_138",
+  4,
+  642096,
+  687960,
+  [
+   "Right, Natsumi?"
+  ]
+ ],
+ [
+  253,
+  "E05M_028",
+  1,
+  1764,
+  97902,
+  [
+   "Every new incident excites me."
+  ]
+ ],
+ [
+  254,
+  "E05M_028",
+  2,
+  142002,
+  228438,
+  [
+   "I'd love to meet the killer."
+  ]
+ ],
+ [
+  255,
+  "E05M_028",
+  3,
+  273420,
+  321930,
+  [
+   "In this case,"
+  ]
+ ],
+ [
+  256,
+  "E05M_028",
+  4,
+  339570,
+  427770,
+  [
+   "it looks less like a private ritual"
+  ]
+ ],
+ [
+  257,
+  "E05M_028",
+  5,
+  427770,
+  526554,
+  [
+   "and more like a message."
+  ]
+ ],
+ [
+  258,
+  "E05M_028",
+  6,
+  526554,
+  662823,
+  [
+   "So the motive's very simple."
+  ]
+ ],
+ [
+  259,
+  "E05M_028",
+  7,
+  662823,
+  752787,
+  [
+   "Don't you think?"
+  ]
+ ],
+ [
+  260,
+  "E02M_231",
+  1,
+  4410,
+  111132,
+  [
+   "This guy's beyond sick."
+  ]
+ ],
+ [
+  261,
+  "E02M_231",
+  2,
+  198009,
+  278271,
+  [
+   "I can't believe anyone like that exists."
+  ]
+ ],
+ [
+  262,
+  "E02M_231",
+  3,
+  362061,
+  501417,
+  [
+   "Even if we catch him, I don't want to talk to him."
+  ]
+ ],
+ [
+  263,
+  "E02M_231",
+  4,
+  501417,
+  708246,
+  [
+   "I'm scared of what I'd hear."
+  ]
+ ],
+ [
+  264,
+  "E05M_003",
+  1,
+  0,
+  106722,
+  [
+   "How do you do? I'm Ishimori."
+  ]
+ ],
+ [
+  265,
+  "E05M_003",
+  2,
+  158319,
+  232407,
+  [
+   "My field is developmental psychology."
+  ]
+ ],
+ [
+  266,
+  "E05M_003",
+  3,
+  280035,
+  374409,
+  [
+   "I do deal with abnormal psychology on occasion,"
+  ]
+ ],
+ [
+  267,
+  "E05M_003",
+  4,
+  411894,
+  515088,
+  [
+   "but crime itself holds little interest for me."
+  ]
+ ],
+ [
+  268,
+  "E05M_003",
+  5,
+  560952,
+  744849,
+  [
+   "So this is my first meeting with the police."
+  ]
+ ],
+ [
+  269,
+  "E06M_031",
+  1,
+  5733,
+  146853,
+  [
+   "Why don't you tell that woman, Kusakabe?"
+  ]
+ ],
+ [
+  270,
+  "E06M_031",
+  2,
+  174195,
+  293265,
+  [
+   "You made the connection to",
+   "the old case before she did."
+  ]
+ ],
+ [
+  271,
+  "E06M_031",
+  3,
+  293265,
+  367353,
+  [
+   "We've been investigating it for ages."
+  ]
+ ],
+ [
+  272,
+  "E06M_031",
+  4,
+  367353,
+  525672,
+  [
+   "Let her get away with that and",
+   "she'll think the police are a joke."
+  ]
+ ],
+ [
+  273,
+  "E06M_031",
+  5,
+  624015,
+  710451,
+  [
+   "You're surprisingly soft on women."
+  ]
+ ],
+ [
+  274,
+  "E12M_033",
+  1,
+  0,
+  160524,
+  [
+   "Headquarters thinks Yumi Tachibana",
+   "was the killer's ultimate target."
+  ]
+ ],
+ [
+  275,
+  "E12M_033",
+  2,
+  226674,
+  308700,
+  [
+   "Whether it's politics or money,"
+  ]
+ ],
+ [
+  276,
+  "E12M_033",
+  3,
+  330750,
+  418068,
+  [
+   "they expect some outrageous demand."
+  ]
+ ],
+ [
+  277,
+  "E12M_033",
+  4,
+  482013,
+  607257,
+  [
+   "Personally, I hope they're right."
+  ]
+ ],
+ [
+  278,
+  "E12M_033",
+  5,
+  646947,
+  748377,
+  [
+   "It would mean she stands a chance."
+  ]
+ ],
+ [
+  279,
+  "E02M_043",
+  1,
+  44100,
+  166698,
+  [
+   "The chief's told me plenty about your days at Machiya."
+  ]
+ ],
+ [
+  280,
+  "E02M_043",
+  2,
+  215649,
+  444087,
+  [
+   "He says even the most hardened",
+   "criminals open up to Kiyotake Kusakabe."
+  ]
+ ],
+ [
+  281,
+  "E02M_043",
+  3,
+  444087,
+  590058,
+  [
+   "I kept wondering what kind of guy you'd be."
+  ]
+ ],
+ [
+  282,
+  "E02M_043",
+  4,
+  590058,
+  765135,
+  [
+   "No offense, but you're surprisingly normal."
+  ]
+ ],
+ [
+  283,
+  "E06M_007",
+  1,
+  44100,
+  166698,
+  [
+   "The chief's told me plenty about your days at Machiya."
+  ]
+ ],
+ [
+  284,
+  "E06M_007",
+  2,
+  215649,
+  444087,
+  [
+   "He says even the most hardened",
+   "criminals open up to Kiyotake Kusakabe."
+  ]
+ ],
+ [
+  285,
+  "E06M_007",
+  3,
+  444087,
+  590058,
+  [
+   "I kept wondering what kind of guy you'd be."
+  ]
+ ],
+ [
+  286,
+  "E06M_007",
+  4,
+  590058,
+  765135,
+  [
+   "No offense, but you're surprisingly normal."
+  ]
+ ],
+ [
+  287,
+  "E12M_041",
+  1,
+  44100,
+  166698,
+  [
+   "The chief's told me plenty about your days at Machiya."
+  ]
+ ],
+ [
+  288,
+  "E12M_041",
+  2,
+  215649,
+  444087,
+  [
+   "He says even the most hardened",
+   "criminals open up to Kiyotake Kusakabe."
+  ]
+ ],
+ [
+  289,
+  "E12M_041",
+  3,
+  444087,
+  590058,
+  [
+   "I kept wondering what kind of guy you'd be."
+  ]
+ ],
+ [
+  290,
+  "E12M_041",
+  4,
+  590058,
+  765135,
+  [
+   "No offense, but you're surprisingly normal."
+  ]
+ ],
+ [
+  291,
+  "E14_3_001",
+  1,
+  209034,
+  349713,
+  [
+   "I'm sorry. I thought she'd get in your way."
+  ]
+ ],
+ [
+  292,
+  "E14_3_001",
+  2,
+  399105,
+  440559,
+  [
+   "I know."
+  ]
+ ],
+ [
+  293,
+  "E14_3_001",
+  3,
+  451143,
+  523908,
+  [
+   "What do we do?"
+  ]
+ ],
+ [
+  294,
+  "E14_3_001",
+  4,
+  674730,
+  771309,
+  [
+   "Let's carry her to the car."
+  ]
+ ],
+ [
+  295,
+  "E02M_047",
+  1,
+  145530,
+  191394,
+  [
+   "I can't believe it."
+  ]
+ ],
+ [
+  296,
+  "E02M_047",
+  2,
+  191394,
+  399546,
+  [
+   "One brutal murder after another,",
+   "right here in our district."
+  ]
+ ],
+ [
+  297,
+  "E02M_047",
+  3,
+  399546,
+  638127,
+  [
+   "Two people in a week!"
+  ]
+ ],
+ [
+  298,
+  "E02M_047",
+  4,
+  735147,
+  785421,
+  [
+   "What the hell's going on?"
+  ]
+ ],
+ [
+  299,
+  "E02M_208",
+  1,
+  1764,
+  100548,
+  [
+   "The baby they found in the park..."
+  ]
+ ],
+ [
+  300,
+  "E02M_208",
+  2,
+  119070,
+  216090,
+  [
+   "No injuries, and not as weak as we thought."
+  ]
+ ],
+ [
+  301,
+  "E02M_208",
+  3,
+  216090,
+  270333,
+  [
+   "Doing well now, apparently."
+  ]
+ ],
+ [
+  302,
+  "E02M_208",
+  4,
+  325017,
+  407043,
+  [
+   "An uncle and aunt are taking the baby in."
+  ]
+ ],
+ [
+  303,
+  "E02M_208",
+  5,
+  443646,
+  478044,
+  [
+   "That's a relief."
+  ]
+ ],
+ [
+  304,
+  "E02M_208",
+  6,
+  564480,
+  714420,
+  [
+   "But one day that kid's going to learn",
+   "what happened to those parents."
+  ]
+ ],
+ [
+  305,
+  "E02M_208",
+  7,
+  762048,
+  820260,
+  [
+   "I dread the thought."
+  ]
+ ],
+ [
+  306,
+  "EEP_002",
+  1,
+  48069,
+  124362,
+  [
+   "Why was he born?"
+  ]
+ ],
+ [
+  307,
+  "EEP_002",
+  2,
+  475839,
+  582561,
+  [
+   "What was in his heart...?"
+  ]
+ ],
+ [
+  308,
+  "E12M_074",
+  1,
+  80703,
+  412335,
+  [
+   "I took a spill on my bike. That's",
+   "what you get for taking my figurine!"
+  ]
+ ],
+ [
+  309,
+  "E12M_074",
+  2,
+  412335,
+  547722,
+  [
+   "It's a curse! A curse! Look who's talking."
+  ]
+ ],
+ [
+  310,
+  "E12M_074",
+  3,
+  791595,
+  845838,
+  [
+   "Could you take this for me?"
+  ]
+ ],
+ [
+  311,
+  "E02M_129",
+  1,
+  441,
+  160083,
+  [
+   "Oh, you're the new detective! Good to meet you."
+  ]
+ ],
+ [
+  312,
+  "E02M_129",
+  2,
+  184779,
+  308259,
+  [
+   "Everyone calls me Gen."
+  ]
+ ],
+ [
+  313,
+  "E02M_129",
+  3,
+  331191,
+  474516,
+  [
+   "Gen, the delivery guy! Wanna hear that again?"
+  ]
+ ],
+ [
+  314,
+  "E02M_129",
+  4,
+  493038,
+  561834,
+  [
+   "Gen, the delivery guy!"
+  ]
+ ],
+ [
+  315,
+  "E02M_129",
+  5,
+  608580,
+  658854,
+  [
+   "I'm in a good mood today."
+  ]
+ ],
+ [
+  316,
+  "E02M_129",
+  6,
+  661500,
+  782334,
+  [
+   "Tell you what, this one's on me. A welcome gift."
+  ]
+ ],
+ [
+  317,
+  "E02M_058",
+  1,
+  3087,
+  127449,
+  [
+   "Masako Tashiro's autopsy results just came in."
+  ]
+ ],
+ [
+  318,
+  "E02M_058",
+  2,
+  148617,
+  363825,
+  [
+   "You called it, Kusakabe. Almost exactly the",
+   "same weapon as in Miyako Nakamura's case."
+  ]
+ ],
+ [
+  319,
+  "E02M_058",
+  3,
+  407043,
+  556101,
+  [
+   "A blade 28 centimeters long and five wide."
+  ]
+ ],
+ [
+  320,
+  "E02M_058",
+  4,
+  655767,
+  739557,
+  [
+   "Some kind of butcher's knife?"
+  ]
+ ],
+ [
+  321,
+  "E02M_213",
+  1,
+  1764,
+  248006,
+  [
+   "Last night, Kusakabe suggested that",
+   "someone may be recreating a mass murder"
+  ]
+ ],
+ [
+  322,
+  "E02M_213",
+  1,
+  248006,
+  553346,
+  [
+   "in this district. After reviewing his theory,",
+   "the senior officers have decided to assign more"
+  ]
+ ],
+ [
+  323,
+  "E02M_213",
+  1,
+  553346,
+  717507,
+  [
+   "investigators and put the whole district on alert."
+  ]
+ ],
+ [
+  324,
+  "E02M_213",
+  2,
+  764694,
+  852894,
+  [
+   "We can't afford to lose anyone else."
+  ]
+ ],
+ [
+  325,
+  "E04M_064",
+  1,
+  15876,
+  200214,
+  [
+   "Speaking of rumors, this place is haunted."
+  ]
+ ],
+ [
+  326,
+  "E04M_064",
+  2,
+  233289,
+  372645,
+  [
+   "By the ghost of a child, all skin and bones."
+  ]
+ ],
+ [
+  327,
+  "E04M_064",
+  3,
+  396459,
+  579033,
+  [
+   "They say a pupil here drowned about twenty years ago"
+  ]
+ ],
+ [
+  328,
+  "E04M_064",
+  4,
+  604611,
+  692811,
+  [
+   "and still wanders the halls, unable to rest."
+  ]
+ ],
+ [
+  329,
+  "E04M_064",
+  5,
+  692811,
+  840105,
+  [
+   "Probably just a ghost story. Every",
+   "school's got its seven mysteries."
+  ]
+ ],
+ [
+  330,
+  "E04M_064",
+  6,
+  840105,
+  890379,
+  [
+   "Ugh. Gives me the creeps."
+  ]
+ ],
+ [
+  331,
+  "E12M_027",
+  1,
+  14553,
+  186792,
+  [
+   "The girl who was kidnapped, Yumi Tachibana,",
+   "is the granddaughter of Setsu Tachibana,"
+  ]
+ ],
+ [
+  332,
+  "E12M_027",
+  1,
+  186792,
+  254457,
+  [
+   "a power in politics and business."
+  ]
+ ],
+ [
+  333,
+  "E12M_027",
+  2,
+  254457,
+  429093,
+  [
+   "That's got the task force and",
+   "headquarters all worked up,"
+  ]
+ ],
+ [
+  334,
+  "E12M_027",
+  3,
+  461727,
+  517293,
+  [
+   "but I don't care."
+  ]
+ ],
+ [
+  335,
+  "E12M_027",
+  4,
+  586089,
+  779247,
+  [
+   "Whoever's child or grandchild she is, nobody",
+   "has the right to take that precious life."
+  ]
+ ],
+ [
+  336,
+  "E12M_027",
+  5,
+  779247,
+  849807,
+  [
+   "Nobody."
+  ]
+ ],
+ [
+  337,
+  "E06M_012",
+  1,
+  3087,
+  269451,
+  [
+   "About the body at Haruyama Shrine this",
+   "morning. Naoyuki Kashii, 22, a medical student."
+  ]
+ ],
+ [
+  338,
+  "E06M_012",
+  2,
+  301203,
+  485541,
+  [
+   "You were right, Kusakabe. The killer's definitely",
+   "recreating the case from twenty years ago."
+  ]
+ ],
+ [
+  339,
+  "E06M_012",
+  3,
+  531405,
+  772282,
+  [
+   "Only the eldest daughter is left. Does",
+   "that mean the next target's a high school"
+  ]
+ ],
+ [
+  340,
+  "E06M_012",
+  3,
+  772282,
+  880677,
+  [
+   "girl whose family runs a restaurant?"
+  ]
+ ],
+ [
+  341,
+  "E04M_012",
+  1,
+  5733,
+  365148,
+  [
+   "This? I'm building it for a friend.",
+   "It's Mechanical Pipo-kun 2001."
+  ]
+ ],
+ [
+  342,
+  "E04M_012",
+  2,
+  408366,
+  882441,
+  [
+   "I had Evangelion in mind. You're not really",
+   "interested, are you? It's the only way I unwind."
+  ]
+ ],
+ [
+  343,
+  "E09M_117",
+  1,
+  3087,
+  160965,
+  [
+   "Do you know where the deceased lived?"
+  ]
+ ],
+ [
+  344,
+  "E09M_117",
+  2,
+  256662,
+  339570,
+  [
+   "He crashed at different places."
+  ]
+ ],
+ [
+  345,
+  "E09M_117",
+  3,
+  382788,
+  434826,
+  [
+   "I couldn't tell you."
+  ]
+ ],
+ [
+  346,
+  "E09M_117",
+  4,
+  539343,
+  595791,
+  [
+   "Sorry I'm no help."
+  ]
+ ],
+ [
+  347,
+  "E09M_117",
+  5,
+  729855,
+  879795,
+  [
+   "And sorry I yelled at you earlier."
+  ]
+ ],
+ [
+  348,
+  "E04M_018",
+  1,
+  38367,
+  113337,
+  [
+   "Another hour down the drain."
+  ]
+ ],
+ [
+  349,
+  "E04M_018",
+  2,
+  168021,
+  276507,
+  [
+   "I bet he's up to something shady on the side,"
+  ]
+ ],
+ [
+  350,
+  "E04M_018",
+  3,
+  276507,
+  427329,
+  [
+   "but it looks like he's got nothing to do with the case."
+  ]
+ ],
+ [
+  351,
+  "E04M_018",
+  4,
+  427329,
+  616518,
+  [
+   "Want one, Kusakabe?"
+  ]
+ ],
+ [
+  352,
+  "E04M_018",
+  5,
+  760284,
+  881118,
+  [
+   "Right, you like soba."
+  ]
+ ],
+ [
+  353,
+  "E12M_046",
+  1,
+  7497,
+  160083,
+  [
+   "Of course I trust your instincts, Kusakabe."
+  ]
+ ],
+ [
+  354,
+  "E12M_046",
+  2,
+  160083,
+  295029,
+  [
+   "We know the same weapon was used."
+  ]
+ ],
+ [
+  355,
+  "E12M_046",
+  3,
+  329427,
+  477603,
+  [
+   "I think Kazuo Shiozaki could well be involved."
+  ]
+ ],
+ [
+  356,
+  "E12M_046",
+  4,
+  545517,
+  690165,
+  [
+   "But the trail went cold twenty years ago."
+  ]
+ ],
+ [
+  357,
+  "E12M_046",
+  5,
+  706923,
+  919485,
+  [
+   "Most of the others are convinced he's long dead."
+  ]
+ ],
+ [
+  358,
+  "E02M_151",
+  1,
+  20727,
+  95697,
+  [
+   "Business is booming lately."
+  ]
+ ],
+ [
+  359,
+  "E02M_151",
+  2,
+  145530,
+  239022,
+  [
+   "Everyone's too scared to go shopping,"
+  ]
+ ],
+ [
+  360,
+  "E02M_151",
+  3,
+  239022,
+  285768,
+  [
+   "so they're ordering in."
+  ]
+ ],
+ [
+  361,
+  "E02M_151",
+  4,
+  307818,
+  364707,
+  [
+   "Thing is,"
+  ]
+ ],
+ [
+  362,
+  "E02M_151",
+  5,
+  400428,
+  486423,
+  [
+   "I'm scared the killer'll come after me too."
+  ]
+ ],
+ [
+  363,
+  "E02M_151",
+  6,
+  486423,
+  526554,
+  [
+   "But what can you do?"
+  ]
+ ],
+ [
+  364,
+  "E02M_151",
+  7,
+  622692,
+  676494,
+  [
+   "Watch yourself, Kusakabe."
+  ]
+ ],
+ [
+  365,
+  "E02M_151",
+  8,
+  676494,
+  730296,
+  [
+   "See you!"
+  ]
+ ],
+ [
+  366,
+  "ET1_040",
+  1,
+  37485,
+  310905,
+  [
+   "Friday, July 6 at 5:12 a.m."
+  ]
+ ],
+ [
+  367,
+  "E14_055",
+  1,
+  105840,
+  220059,
+  [
+   "Tokyo Police. First Investigation Division."
+  ]
+ ],
+ [
+  368,
+  "E14_055",
+  2,
+  220059,
+  305613,
+  [
+   "Sorry to call so early."
+  ]
+ ],
+ [
+  369,
+  "E14_055",
+  3,
+  306495,
+  458199,
+  [
+   "Have you heard about the",
+   "body dumped in Nishi-Nippori?"
+  ]
+ ],
+ [
+  370,
+  "E14_055",
+  4,
+  458199,
+  546399,
+  [
+   "Yes, the display window."
+  ]
+ ],
+ [
+  371,
+  "E14_055",
+  5,
+  565803,
+  725445,
+  [
+   "One of your former students may be involved."
+  ]
+ ],
+ [
+  372,
+  "E14_055",
+  6,
+  743085,
+  872739,
+  [
+   "I need you to check something urgently."
+  ]
+ ],
+ [
+  373,
+  "E02M_187",
+  1,
+  441,
+  71883,
+  [
+   "Ow, hot!"
+  ]
+ ],
+ [
+  374,
+  "E02M_187",
+  2,
+  86877,
+  137151,
+  [
+   "Hot!"
+  ]
+ ],
+ [
+  375,
+  "E02M_187",
+  3,
+  197568,
+  231966,
+  [
+   "Oh, right."
+  ]
+ ],
+ [
+  376,
+  "E02M_187",
+  4,
+  250488,
+  381024,
+  [
+   "They traced that hand towel from",
+   "the display window in Nippori."
+  ]
+ ],
+ [
+  377,
+  "E02M_187",
+  5,
+  461727,
+  525231,
+  [
+   "According to the investigator,"
+  ]
+ ],
+ [
+  378,
+  "E02M_187",
+  6,
+  525231,
+  666351,
+  [
+   "Abe Kinpei in Kappabashi made it,"
+  ]
+ ],
+ [
+  379,
+  "E02M_187",
+  7,
+  688842,
+  781011,
+  [
+   "but they stopped making it eighteen years ago."
+  ]
+ ],
+ [
+  380,
+  "E02M_187",
+  8,
+  781011,
+  875826,
+  [
+   "So that's another dead end."
+  ]
+ ],
+ [
+  381,
+  "E02M_187",
+  9,
+  892584,
+  944181,
+  [
+   "Hot!"
+  ]
+ ],
+ [
+  382,
+  "E06M_059",
+  1,
+  4410,
+  238140,
+  [
+   "Your father worked that murder",
+   "case in Machiya twenty years ago."
+  ]
+ ],
+ [
+  383,
+  "E06M_059",
+  2,
+  313551,
+  517293,
+  [
+   "Now he's dead, and somebody's copying it."
+  ]
+ ],
+ [
+  384,
+  "E06M_059",
+  3,
+  585207,
+  844956,
+  [
+   "And here you are, chasing the very",
+   "same suspect, Kazuo Shiozaki."
+  ]
+ ],
+ [
+  385,
+  "E06M_059",
+  4,
+  844956,
+  950355,
+  [
+   "Funny how fate works."
+  ]
+ ],
+ [
+  386,
+  "EEP_003",
+  1,
+  53802,
+  130095,
+  [
+   "Why was he born?"
+  ]
+ ],
+ [
+  387,
+  "EEP_003",
+  2,
+  620046,
+  726768,
+  [
+   "What was in his heart...?"
+  ]
+ ],
+ [
+  388,
+  "E05_057",
+  1,
+  364266,
+  440559,
+  [
+   "Let me introduce you."
+  ]
+ ],
+ [
+  389,
+  "E05_057",
+  2,
+  440559,
+  485982,
+  [
+   "This is my son,"
+  ]
+ ],
+ [
+  390,
+  "E05_057",
+  3,
+  485982,
+  521703,
+  [
+   "Jiro."
+  ]
+ ],
+ [
+  391,
+  "E05_057",
+  4,
+  868770,
+  937566,
+  [
+   "Nice to meet you."
+  ]
+ ],
+ [
+  392,
+  "E02M_031",
+  1,
+  3087,
+  359856,
+  [
+   "Oh, this? It's Pipo-kun 2001, the realistic",
+   "version. I built mine entirely from scratch."
+  ]
+ ],
+ [
+  393,
+  "E02M_031",
+  2,
+  380142,
+  644301,
+  [
+   "Took just over a month. Put it in a",
+   "blister pack and I bet it'd sell pretty well."
+  ]
+ ],
+ [
+  394,
+  "E02M_031",
+  3,
+  739557,
+  773955,
+  [
+   "Here you go."
+  ]
+ ],
+ [
+  395,
+  "E02M_031",
+  4,
+  781011,
+  932274,
+  [
+   "Thanks. The realistic version..."
+  ]
+ ],
+ [
+  396,
+  "E06M_152",
+  1,
+  12789,
+  240345,
+  [
+   "Kazuo Shiozaki coached a kids' baseball",
+   "team, the Arakawa Hibari Giants."
+  ]
+ ],
+ [
+  397,
+  "E06M_152",
+  2,
+  264159,
+  469665,
+  [
+   "His old players say he was a",
+   "great coach, really dedicated."
+  ]
+ ],
+ [
+  398,
+  "E06M_152",
+  3,
+  498771,
+  679581,
+  [
+   "They also agree he started looking",
+   "depressed about a week before the murders."
+  ]
+ ],
+ [
+  399,
+  "E06M_152",
+  4,
+  770868,
+  971523,
+  [
+   "But look at that face. He doesn't",
+   "look capable of killing like that."
+  ]
+ ],
+ [
+  400,
+  "E03_021",
+  1,
+  93492,
+  181692,
+  [
+   "Renaissance Sports Club."
+  ]
+ ],
+ [
+  401,
+  "E03_021",
+  2,
+  230643,
+  316197,
+  [
+   "What's Akiko Nogami doing here?"
+  ]
+ ],
+ [
+  402,
+  "E03_021",
+  3,
+  316197,
+  393372,
+  [
+   "She works part-time."
+  ]
+ ],
+ [
+  403,
+  "E03_021",
+  4,
+  515529,
+  558747,
+  [
+   "Another melon bun?"
+  ]
+ ],
+ [
+  404,
+  "E03_021",
+  5,
+  558747,
+  634599,
+  [
+   "You really like those."
+  ]
+ ],
+ [
+  405,
+  "E03_021",
+  6,
+  634599,
+  758520,
+  [
+   "What about you, Kusakabe? Soba again?"
+  ]
+ ],
+ [
+  406,
+  "E03_021",
+  7,
+  837018,
+  851130,
+  [
+   "Yeah."
+  ]
+ ],
+ [
+  407,
+  "E03_021",
+  8,
+  851130,
+  919926,
+  [
+   "You must like it."
+  ]
+ ],
+ [
+  408,
+  "E04M_004",
+  1,
+  7497,
+  191835,
+  [
+   "Man, it's hot. Even muggier now the rain's stopped."
+  ]
+ ],
+ [
+  409,
+  "E04M_004",
+  2,
+  268569,
+  398223,
+  [
+   "Hard to believe there was a body right here."
+  ]
+ ],
+ [
+  410,
+  "E04M_004",
+  3,
+  456435,
+  620487,
+  [
+   "Once school starts, they'll be back",
+   "to lessons like nothing happened."
+  ]
+ ],
+ [
+  411,
+  "E04M_004",
+  4,
+  707805,
+  852453,
+  [
+   "So what's bothering you, Kusakabe?"
+  ]
+ ],
+ [
+  412,
+  "E04M_004",
+  5,
+  907137,
+  1001511,
+  [
+   "I'm completely lost."
+  ]
+ ],
+ [
+  413,
+  "E03_044",
+  1,
+  131418,
+  251811,
+  [
+   "That's it! Reach out farther!"
+  ]
+ ],
+ [
+  414,
+  "E02M_164",
+  1,
+  15876,
+  60858,
+  [
+   "What brings you here?"
+  ]
+ ],
+ [
+  415,
+  "E02M_164",
+  2,
+  89523,
+  251099,
+  [
+   "Nothing major. I was writing parking tickets",
+   "when I met someone whose dinner had"
+  ]
+ ],
+ [
+  416,
+  "E02M_164",
+  2,
+  251099,
+  329868,
+  [
+   "been snatched right out of their hands."
+  ]
+ ],
+ [
+  417,
+  "E02M_164",
+  3,
+  356769,
+  508914,
+  [
+   "The local police box took care of it.",
+   "I came to file a report, just in case."
+  ]
+ ],
+ [
+  418,
+  "E02M_164",
+  4,
+  537579,
+  706923,
+  [
+   "I see. Kato, there's no such thing as a minor case."
+  ]
+ ],
+ [
+  419,
+  "E02M_164",
+  5,
+  736029,
+  889497,
+  [
+   "Whatever happened, it could be",
+   "very serious to the person involved."
+  ]
+ ],
+ [
+  420,
+  "E02M_164",
+  6,
+  959616,
+  1005921,
+  [
+   "Yes, sir. I understand."
+  ]
+ ],
+ [
+  421,
+  "E12M_018",
+  1,
+  19845,
+  175959,
+  [
+   "Maybe you know what goes through this killer's mind."
+  ]
+ ],
+ [
+  422,
+  "E12M_018",
+  2,
+  220059,
+  268569,
+  [
+   "I don't."
+  ]
+ ],
+ [
+  423,
+  "E12M_018",
+  3,
+  268569,
+  419391,
+  [
+   "What could anyone possibly feel"
+  ]
+ ],
+ [
+  424,
+  "E12M_018",
+  4,
+  434385,
+  579915,
+  [
+   "that would let them butcher innocent",
+   "people and dump them like that?"
+  ]
+ ],
+ [
+  425,
+  "E12M_018",
+  5,
+  614313,
+  676053,
+  [
+   "I simply can't understand it."
+  ]
+ ],
+ [
+  426,
+  "E12M_018",
+  6,
+  780570,
+  862596,
+  [
+   "To do something this brazen over and over"
+  ]
+ ],
+ [
+  427,
+  "E12M_018",
+  7,
+  869652,
+  1021797,
+  [
+   "without ever slipping up... That's inhuman."
+  ]
+ ],
+ [
+  428,
+  "E06M_017",
+  1,
+  17199,
+  245196,
+  [
+   "I lost my appetite after what Dr.",
+   "Miyoshi told us yesterday."
+  ]
+ ],
+ [
+  429,
+  "E06M_017",
+  2,
+  245196,
+  463050,
+  [
+   "If those cuts were made slowly while they were alive,"
+  ]
+ ],
+ [
+  430,
+  "E06M_017",
+  3,
+  463050,
+  670320,
+  [
+   "that means they were pinned",
+   "down and carved up, right?"
+  ]
+ ],
+ [
+  431,
+  "E06M_017",
+  4,
+  670320,
+  873621,
+  [
+   "I can't even eat melon buns anymore."
+  ]
+ ],
+ [
+  432,
+  "E06M_017",
+  5,
+  873621,
+  1015623,
+  [
+   "Those grooves look like cuts."
+  ]
+ ],
+ [
+  433,
+  "E02M_052",
+  1,
+  11466,
+  273420,
+  [
+   "Last week, Miyako Nakamura's estimated time of",
+   "death was between 4:30 and 6:30 the previous evening."
+  ]
+ ],
+ [
+  434,
+  "E02M_052",
+  2,
+  273420,
+  493038,
+  [
+   "Masako Tashiro, found this morning, died",
+   "between four and six yesterday afternoon."
+  ]
+ ],
+ [
+  435,
+  "E02M_052",
+  3,
+  542430,
+  644742,
+  [
+   "The timing might be a coincidence,"
+  ]
+ ],
+ [
+  436,
+  "E02M_052",
+  4,
+  668556,
+  816732,
+  [
+   "but the killer seems to have waited",
+   "a while before killing either of them."
+  ]
+ ],
+ [
+  437,
+  "E02M_052",
+  5,
+  901845,
+  998865,
+  [
+   "Was there a reason to keep them alive?"
+  ]
+ ],
+ [
+  438,
+  "E09M_145",
+  1,
+  4410,
+  183015,
+  [
+   "So you're Kusakabe's boy."
+  ]
+ ],
+ [
+  439,
+  "E09M_145",
+  2,
+  240345,
+  384111,
+  [
+   "Your dad and I went way back."
+  ]
+ ],
+ [
+  440,
+  "E09M_145",
+  3,
+  406161,
+  525231,
+  [
+   "He did a lot for me."
+  ]
+ ],
+ [
+  441,
+  "E09M_145",
+  4,
+  525231,
+  742203,
+  [
+   "Truth is, I was sort of an informant."
+  ]
+ ],
+ [
+  442,
+  "E09M_145",
+  5,
+  742203,
+  810999,
+  [
+   "My way of paying him back."
+  ]
+ ],
+ [
+  443,
+  "E09M_145",
+  6,
+  810999,
+  1048698,
+  [
+   "Damn shame to lose a man like that."
+  ]
+ ],
+ [
+  444,
+  "E06M_025",
+  1,
+  113337,
+  556983,
+  [
+   "I figured it out, Kusakabe! That call to the school",
+   "custodian. The killer was keeping him busy, right?"
+  ]
+ ],
+ [
+  445,
+  "E06M_025",
+  2,
+  638127,
+  768222,
+  [
+   "Oh. You already knew?"
+  ]
+ ],
+ [
+  446,
+  "E06M_025",
+  3,
+  831726,
+  1079127,
+  [
+   "Still, that's pretty brazen. Carrying in the body and",
+   "setting up the whole scene while talking on the phone."
+  ]
+ ],
+ [
+  447,
+  "E06M_049",
+  1,
+  17199,
+  131859,
+  [
+   "The hit-and-run driver has started talking."
+  ]
+ ],
+ [
+  448,
+  "E06M_049",
+  2,
+  183897,
+  376713,
+  [
+   "He says your father stepped out suddenly.",
+   "He remembers hitting him, getting out"
+  ]
+ ],
+ [
+  449,
+  "E06M_049",
+  2,
+  376713,
+  467019,
+  [
+   "of the truck and running over to him."
+  ]
+ ],
+ [
+  450,
+  "E06M_049",
+  3,
+  504063,
+  711333,
+  [
+   "Next thing he knew, a whole day had passed.",
+   "He woke up at a highway rest stop."
+  ]
+ ],
+ [
+  451,
+  "E06M_049",
+  4,
+  757197,
+  857304,
+  [
+   "Sounds like he'd been driving himself pretty hard."
+  ]
+ ],
+ [
+  452,
+  "E06M_049",
+  5,
+  886410,
+  950796,
+  [
+   "That should get us a conviction."
+  ]
+ ],
+ [
+  453,
+  "E06M_049",
+  6,
+  994896,
+  1086624,
+  [
+   "I hope your father can rest a little easier."
+  ]
+ ],
+ [
+  454,
+  "E04M_051",
+  1,
+  1764,
+  83790,
+  [
+   "Oh, everyone's shaken."
+  ]
+ ],
+ [
+  455,
+  "E04M_051",
+  2,
+  103194,
+  179487,
+  [
+   "The phone's been ringing off the hook."
+  ]
+ ],
+ [
+  456,
+  "E04M_051",
+  3,
+  214326,
+  348390,
+  [
+   "We did hear a few strange stories."
+  ]
+ ],
+ [
+  457,
+  "E04M_051",
+  4,
+  377937,
+  481131,
+  [
+   "The next day, just a little drizzle"
+  ]
+ ],
+ [
+  458,
+  "E04M_051",
+  5,
+  481131,
+  607257,
+  [
+   "sent some kids running to",
+   "hide in cupboards and closets."
+  ]
+ ],
+ [
+  459,
+  "E04M_051",
+  6,
+  631071,
+  793359,
+  [
+   "Clinging to a parent or diving under",
+   "the covers, I could understand."
+  ]
+ ],
+ [
+  460,
+  "E04M_051",
+  7,
+  810999,
+  877149,
+  [
+   "But cupboards?"
+  ]
+ ],
+ [
+  461,
+  "E04M_051",
+  8,
+  900081,
+  1061487,
+  [
+   "One child even ran out to the garden shed to hide."
+  ]
+ ],
+ [
+  462,
+  "E04M_051",
+  9,
+  1061487,
+  1095885,
+  [
+   "Yes."
+  ]
+ ],
+ [
+  463,
+  "E02M_177",
+  1,
+  24255,
+  153027,
+  [
+   "Anything the victims had in common?"
+  ]
+ ],
+ [
+  464,
+  "E02M_177",
+  2,
+  153027,
+  267687,
+  [
+   "Apart from where their bodies were dumped,"
+  ]
+ ],
+ [
+  465,
+  "E02M_177",
+  3,
+  267687,
+  398223,
+  [
+   "they both lived their lives here in our district."
+  ]
+ ],
+ [
+  466,
+  "E02M_177",
+  4,
+  465255,
+  499653,
+  [
+   "Anything else?"
+  ]
+ ],
+ [
+  467,
+  "E02M_177",
+  5,
+  538461,
+  572859,
+  [
+   "No, sir."
+  ]
+ ],
+ [
+  468,
+  "E02M_177",
+  6,
+  646506,
+  717948,
+  [
+   "Well, they were both women."
+  ]
+ ],
+ [
+  469,
+  "E02M_177",
+  7,
+  776160,
+  810558,
+  [
+   "Right."
+  ]
+ ],
+ [
+  470,
+  "E02M_177",
+  8,
+  853335,
+  930069,
+  [
+   "What about witnesses near the scenes?"
+  ]
+ ],
+ [
+  471,
+  "E02M_177",
+  9,
+  972405,
+  1110879,
+  [
+   "We're checking out the reports,",
+   "but nothing promising yet."
+  ]
+ ],
+ [
+  472,
+  "E09M_168",
+  1,
+  441,
+  175077,
+  [
+   "No, still doesn't ring a bell."
+  ]
+ ],
+ [
+  473,
+  "E09M_168",
+  2,
+  175077,
+  448497,
+  [
+   "Lots of guys like us use aliases."
+  ]
+ ],
+ [
+  474,
+  "E09M_168",
+  3,
+  471429,
+  556983,
+  [
+   "Or maybe alias is too strong a word."
+  ]
+ ],
+ [
+  475,
+  "E09M_168",
+  4,
+  556983,
+  715743,
+  [
+   "I mean, I've got a perfectly good name, Yoshimura,"
+  ]
+ ],
+ [
+  476,
+  "E09M_168",
+  5,
+  715743,
+  810117,
+  [
+   "but everyone calls me Nabe."
+  ]
+ ],
+ [
+  477,
+  "E09M_168",
+  6,
+  810117,
+  1050021,
+  [
+   "Nobody cares what your real name is."
+  ]
+ ],
+ [
+  478,
+  "E04M_045",
+  1,
+  441,
+  306495,
+  [
+   "I was stunned. It's not every day you come",
+   "across a real corpse, especially at school."
+  ]
+ ],
+ [
+  479,
+  "E04M_045",
+  2,
+  358974,
+  612108,
+  [
+   "But I know a bit about these things.",
+   "I knew we had to preserve the scene."
+  ]
+ ],
+ [
+  480,
+  "E04M_045",
+  3,
+  634158,
+  938448,
+  [
+   "So when Momoyama, the custodian who found the",
+   "body, told me, I ordered him not to touch anything."
+  ]
+ ],
+ [
+  481,
+  "E04M_045",
+  4,
+  977256,
+  1119258,
+  [
+   "No, I didn't go into the classroom.",
+   "I just gave instructions."
+  ]
+ ],
+ [
+  482,
+  "E06M_037",
+  1,
+  10143,
+  188307,
+  [
+   "Chief, do we really have to meet our ticket quotas?"
+  ]
+ ],
+ [
+  483,
+  "E06M_037",
+  2,
+  221823,
+  341775,
+  [
+   "Don't worry about that. We're not a business."
+  ]
+ ],
+ [
+  484,
+  "E06M_037",
+  3,
+  368235,
+  480249,
+  [
+   "We're not here to fill quotas."
+  ]
+ ],
+ [
+  485,
+  "E06M_037",
+  4,
+  528759,
+  653121,
+  [
+   "But every illegally parked car you get off the street"
+  ]
+ ],
+ [
+  486,
+  "E06M_037",
+  5,
+  653121,
+  825993,
+  [
+   "could prevent an accident or",
+   "get an ambulance there sooner."
+  ]
+ ],
+ [
+  487,
+  "E06M_037",
+  6,
+  852453,
+  959175,
+  [
+   "You might save someone's life."
+  ]
+ ],
+ [
+  488,
+  "E06M_037",
+  7,
+  990927,
+  1087947,
+  [
+   "Take pride in your work."
+  ]
+ ],
+ [
+  489,
+  "E06M_037",
+  8,
+  1148364,
+  1182762,
+  [
+   "Yes, sir."
+  ]
+ ],
+ [
+  490,
+  "E09M_112",
+  1,
+  441,
+  465549,
+  [
+   "I found out after he died. Police said his real",
+   "name was Shigetaro Sasaki. He was always old"
+  ]
+ ],
+ [
+  491,
+  "E09M_112",
+  1,
+  465549,
+  698103,
+  [
+   "Shiozaki to me. He cleaned the place at night."
+  ]
+ ],
+ [
+  492,
+  "E09M_112",
+  2,
+  698103,
+  1145277,
+  [
+   "They said he was running from a mountain of debt.",
+   "Always broke. They say a broke man can't be all bad."
+  ]
+ ],
+ [
+  493,
+  "E14_3_002",
+  1,
+  99225,
+  229761,
+  [
+   "Kusakabe, what should I do next?"
+  ]
+ ],
+ [
+  494,
+  "E14_3_002",
+  2,
+  364707,
+  437472,
+  [
+   "Kusakabe?"
+  ]
+ ],
+ [
+  495,
+  "E12M_008",
+  1,
+  7497,
+  123039,
+  [
+   "Leave the rest to Kiyotake. He's still on the force."
+  ]
+ ],
+ [
+  496,
+  "E12M_008",
+  2,
+  153909,
+  250047,
+  [
+   "Why not get back to painting? You love it."
+  ]
+ ],
+ [
+  497,
+  "E12M_008",
+  3,
+  360297,
+  447615,
+  [
+   "Me, all I do these days"
+  ]
+ ],
+ [
+  498,
+  "E12M_008",
+  4,
+  466137,
+  541989,
+  [
+   "is direct traffic inside the station."
+  ]
+ ],
+ [
+  499,
+  "E12M_008",
+  5,
+  558747,
+  650475,
+  [
+   "Sure, somebody's got to do it,"
+  ]
+ ],
+ [
+  500,
+  "E12M_008",
+  6,
+  650475,
+  825993,
+  [
+   "but somehow it feels wrong doing",
+   "it in air-conditioned comfort."
+  ]
+ ],
+ [
+  501,
+  "E12M_008",
+  7,
+  825993,
+  1052667,
+  [
+   "You wore out enough shoe leather before you retired."
+  ]
+ ],
+ [
+  502,
+  "E12M_008",
+  8,
+  1098972,
+  1170414,
+  [
+   "Take it easy now."
+  ]
+ ],
+ [
+  503,
+  "E14_008",
+  1,
+  343980,
+  559188,
+  [
+   "Kiyotake, I know this hurts, but I have to ask you again."
+  ]
+ ],
+ [
+  504,
+  "E14_008",
+  2,
+  710010,
+  833931,
+  [
+   "Your father did it, didn't he?"
+  ]
+ ],
+ [
+  505,
+  "E11_092",
+  1,
+  680463,
+  912870,
+  [
+   "Kusakabe! Can you hear me?",
+   "Are you all right? Can you hear me?"
+  ]
+ ],
+ [
+  506,
+  "E04M_129",
+  1,
+  3087,
+  278271,
+  [
+   "Everybody knows Bob. He's a scary",
+   "monster who comes out when it rains."
+  ]
+ ],
+ [
+  507,
+  "E04M_129",
+  2,
+  336042,
+  611667,
+  [
+   "If you see Bob, you have to hide right away",
+   "or he'll split your head open with a hatchet."
+  ]
+ ],
+ [
+  508,
+  "E04M_129",
+  3,
+  675171,
+  963144,
+  [
+   "Once Bob found two boys.",
+   "One hid in a locker and got away,"
+  ]
+ ],
+ [
+  509,
+  "E04M_129",
+  4,
+  1001511,
+  1273167,
+  [
+   "but the other one hid under a desk,",
+   "so Bob split his head open."
+  ]
+ ],
+ [
+  510,
+  "E02M_066",
+  1,
+  19845,
+  382347,
+  [
+   "A motive? Maybe someone with a",
+   "grudge against women. Or a thrill killer."
+  ]
+ ],
+ [
+  511,
+  "E02M_066",
+  2,
+  434385,
+  676935,
+  [
+   "Either way, it's sick. Most people",
+   "would hide the body, right?"
+  ]
+ ],
+ [
+  512,
+  "E02M_066",
+  3,
+  713097,
+  896553,
+  [
+   "This one's showing them off. Anyway..."
+  ]
+ ],
+ [
+  513,
+  "E02M_066",
+  4,
+  934479,
+  1221129,
+  [
+   "Kusakabe, why don't you get some",
+   "sleep? When does this guy ever sleep?"
+  ]
+ ],
+ [
+  514,
+  "E05M_033",
+  1,
+  5733,
+  150381,
+  [
+   "Hey, Dad, have you ever killed anyone?"
+  ]
+ ],
+ [
+  515,
+  "E05M_033",
+  2,
+  227115,
+  309141,
+  [
+   "Why do you ask?"
+  ]
+ ],
+ [
+  516,
+  "E05M_033",
+  3,
+  389844,
+  626661,
+  [
+   "It's funny to talk about a killer's mind",
+   "when you've never killed anyone yourself."
+  ]
+ ],
+ [
+  517,
+  "E05M_033",
+  4,
+  727209,
+  1093680,
+  [
+   "I'm no fan of relying on experience alone.",
+   "Scholarship can't advance without imagination."
+  ]
+ ],
+ [
+  518,
+  "E05M_033",
+  5,
+  1100736,
+  1278900,
+  [
+   "You're a liar, Dad."
+  ]
+ ],
+ [
+  519,
+  "E04M_107",
+  1,
+  152586,
+  249606,
+  [
+   "Nothing else I can remember."
+  ]
+ ],
+ [
+  520,
+  "E04M_107",
+  2,
+  249606,
+  603729,
+  [
+   "Wait, I think I heard a strange noise in the classroom."
+  ]
+ ],
+ [
+  521,
+  "E04M_107",
+  3,
+  603729,
+  803061,
+  [
+   "Something rattling in an empty classroom..."
+  ]
+ ],
+ [
+  522,
+  "E04M_107",
+  4,
+  803061,
+  932715,
+  [
+   "No, it's true!"
+  ]
+ ],
+ [
+  523,
+  "E04M_107",
+  5,
+  967995,
+  1042965,
+  [
+   "I know I heard it."
+  ]
+ ],
+ [
+  524,
+  "E04M_107",
+  6,
+  1042965,
+  1243179,
+  [
+   "What was that sound?"
+  ]
+ ],
+ [
+  525,
+  "E09_124",
+  1,
+  172431,
+  261513,
+  [
+   "Wait, wait! It'll come to me!"
+  ]
+ ],
+ [
+  526,
+  "E09_124",
+  2,
+  261513,
+  333837,
+  [
+   "Remember yet?"
+  ]
+ ],
+ [
+  527,
+  "E09_124",
+  3,
+  334719,
+  400869,
+  [
+   "I'm trying, Aki!"
+  ]
+ ],
+ [
+  528,
+  "E09_124",
+  4,
+  400869,
+  514647,
+  [
+   "Detective, forget it. He always says that,"
+  ]
+ ],
+ [
+  529,
+  "E09_124",
+  5,
+  514647,
+  608139,
+  [
+   "but he never remembers."
+  ]
+ ],
+ [
+  530,
+  "E09_124",
+  6,
+  1001070,
+  1064574,
+  [
+   "Hello, Kusakabe?"
+  ]
+ ],
+ [
+  531,
+  "E09_124",
+  7,
+  1064574,
+  1137339,
+  [
+   "What? A hill?"
+  ]
+ ],
+ [
+  532,
+  "E05M_024",
+  1,
+  0,
+  93492,
+  [
+   "You're a little strange, Detective."
+  ]
+ ],
+ [
+  533,
+  "E05M_024",
+  2,
+  93492,
+  227997,
+  [
+   "The only other person who can look",
+   "at me without getting the creeps"
+  ]
+ ],
+ [
+  534,
+  "E05M_024",
+  3,
+  251370,
+  348390,
+  [
+   "is Akiko."
+  ]
+ ],
+ [
+  535,
+  "E05M_024",
+  4,
+  396018,
+  485982,
+  [
+   "So Akiko's strange too."
+  ]
+ ],
+ [
+  536,
+  "E05M_024",
+  5,
+  485982,
+  563598,
+  [
+   "Jiro!"
+  ]
+ ],
+ [
+  537,
+  "E05M_024",
+  6,
+  563598,
+  689724,
+  [
+   "Anyway, Detective,"
+  ]
+ ],
+ [
+  538,
+  "E05M_024",
+  7,
+  689724,
+  801738,
+  [
+   "why did you bring this picture here?"
+  ]
+ ],
+ [
+  539,
+  "E05M_024",
+  8,
+  858186,
+  997542,
+  [
+   "Dad won't tell you the truth if you show it to him."
+  ]
+ ],
+ [
+  540,
+  "E05M_024",
+  9,
+  997542,
+  1305360,
+  [
+   "If you want the truth, ask me."
+  ]
+ ],
+ [
+  541,
+  "E02M_222",
+  1,
+  3087,
+  168021,
+  [
+   "None of the victims in these three",
+   "cases was the type to make enemies."
+  ]
+ ],
+ [
+  542,
+  "E02M_222",
+  2,
+  193599,
+  250047,
+  [
+   "We can rule out a grudge."
+  ]
+ ],
+ [
+  543,
+  "E02M_222",
+  3,
+  299880,
+  334278,
+  [
+   "I see."
+  ]
+ ],
+ [
+  544,
+  "E02M_222",
+  4,
+  364707,
+  659295,
+  [
+   "What if the killer's real goal is something else",
+   "entirely? What if all this is just to throw us off?"
+  ]
+ ],
+ [
+  545,
+  "E02M_222",
+  5,
+  700308,
+  748818,
+  [
+   "Who told you that?"
+  ]
+ ],
+ [
+  546,
+  "E02M_222",
+  6,
+  768222,
+  998424,
+  [
+   "Nobody. It's just that Kusakabe said the",
+   "motive behind all this wouldn't be simple."
+  ]
+ ],
+ [
+  547,
+  "E02M_222",
+  7,
+  1038555,
+  1099413,
+  [
+   "What do you think?"
+  ]
+ ],
+ [
+  548,
+  "E02M_222",
+  8,
+  1166445,
+  1275372,
+  [
+   "Sir, I haven't got a clue."
+  ]
+ ],
+ [
+  549,
+  "E04_161",
+  1,
+  471429,
+  568008,
+  [
+   "So who exactly is this Bob?"
+  ]
+ ],
+ [
+  550,
+  "E04_161",
+  2,
+  586089,
+  661941,
+  [
+   "An urban legend, I guess."
+  ]
+ ],
+ [
+  551,
+  "E04_161",
+  3,
+  661941,
+  783216,
+  [
+   "They have their day, then fade away."
+  ]
+ ],
+ [
+  552,
+  "E04_161",
+  4,
+  794241,
+  837459,
+  [
+   "Lately it's been..."
+  ]
+ ],
+ [
+  553,
+  "E04_161",
+  5,
+  837459,
+  922131,
+  [
+   "Hanako in the school toilets."
+  ]
+ ],
+ [
+  554,
+  "E04_161",
+  6,
+  922131,
+  1035909,
+  [
+   "When I was a kid, it was the dog with a human face."
+  ]
+ ],
+ [
+  555,
+  "E04_161",
+  7,
+  1035909,
+  1110879,
+  [
+   "That dog? Me too."
+  ]
+ ],
+ [
+  556,
+  "E04_161",
+  8,
+  1110879,
+  1245825,
+  [
+   "In my day, it was the slit-mouthed woman."
+  ]
+ ],
+ [
+  557,
+  "E02M_203",
+  1,
+  10143,
+  140679,
+  [
+   "So many prank calls on the tip line. It's a pain."
+  ]
+ ],
+ [
+  558,
+  "E02M_203",
+  2,
+  178605,
+  257103,
+  [
+   "No wonder the guys complain."
+  ]
+ ],
+ [
+  559,
+  "E02M_203",
+  3,
+  287091,
+  369117,
+  [
+   "A young woman called just now."
+  ]
+ ],
+ [
+  560,
+  "E02M_203",
+  4,
+  369117,
+  434385,
+  [
+   "I happened to pick up."
+  ]
+ ],
+ [
+  561,
+  "E02M_203",
+  5,
+  465255,
+  539343,
+  [
+   "She said she knew who the killer was."
+  ]
+ ],
+ [
+  562,
+  "E02M_203",
+  6,
+  539343,
+  651798,
+  [
+   "Can you believe it?"
+  ]
+ ],
+ [
+  563,
+  "E02M_203",
+  7,
+  684432,
+  738234,
+  [
+   "I brushed her off."
+  ]
+ ],
+ [
+  564,
+  "E02M_203",
+  8,
+  1018710,
+  1056636,
+  [
+   "Was that a mistake?"
+  ]
+ ],
+ [
+  565,
+  "E02M_203",
+  9,
+  1056636,
+  1160271,
+  [
+   "Sorry."
+  ]
+ ],
+ [
+  566,
+  "E02M_203",
+  10,
+  1218483,
+  1326087,
+  [
+   "I didn't get her name or number."
+  ]
+ ],
+ [
+  567,
+  "E02M_005",
+  1,
+  12789,
+  168021,
+  [
+   "I'm Itakura. I've just been assigned",
+   "to Machiya Police Station."
+  ]
+ ],
+ [
+  568,
+  "E02M_005",
+  2,
+  221823,
+  433503,
+  [
+   "I don't see the chief's job as a",
+   "stepping stone to a promotion."
+  ]
+ ],
+ [
+  569,
+  "E02M_005",
+  3,
+  473634,
+  564039,
+  [
+   "I intend to spend the rest of my career here."
+  ]
+ ],
+ [
+  570,
+  "E02M_005",
+  4,
+  626661,
+  736911,
+  [
+   "It goes without saying that our duty as a local station"
+  ]
+ ],
+ [
+  571,
+  "E02M_005",
+  5,
+  736911,
+  857304,
+  [
+   "is to keep the peace and protect",
+   "the people in our district."
+  ]
+ ],
+ [
+  572,
+  "E02M_005",
+  6,
+  896553,
+  984753,
+  [
+   "So I want everyone in the Detective Division"
+  ]
+ ],
+ [
+  573,
+  "E02M_005",
+  7,
+  1009449,
+  1152333,
+  [
+   "to do all you can to close your cases quickly."
+  ]
+ ],
+ [
+  574,
+  "E02M_005",
+  8,
+  1193346,
+  1364454,
+  [
+   "That's the first step toward",
+   "earning the community's trust."
+  ]
+ ],
+ [
+  575,
+  "E05M_013",
+  1,
+  0,
+  140238,
+  [
+   "I doubt I can help you with the case."
+  ]
+ ],
+ [
+  576,
+  "E05M_013",
+  2,
+  194922,
+  277830,
+  [
+   "I know very little about it."
+  ]
+ ],
+ [
+  577,
+  "E05M_013",
+  3,
+  277830,
+  438354,
+  [
+   "I seldom watch the news."
+  ]
+ ],
+ [
+  578,
+  "E05M_013",
+  4,
+  560952,
+  702954,
+  [
+   "The offender fits what profilers call the organized type,"
+  ]
+ ],
+ [
+  579,
+  "E05M_013",
+  5,
+  736470,
+  939771,
+  [
+   "and the crimes are ritualistic. That's about all I know."
+  ]
+ ],
+ [
+  580,
+  "E05M_013",
+  6,
+  1008126,
+  1118376,
+  [
+   "I have no basis for judging motive."
+  ]
+ ],
+ [
+  581,
+  "E05M_013",
+  7,
+  1157184,
+  1405908,
+  [
+   "A thrill killing? A crime staged for an",
+   "audience? Something along those lines."
+  ]
+ ],
+ [
+  582,
+  "E04M_024",
+  1,
+  17199,
+  271215,
+  [
+   "Oh, nothing. I'm just a little annoyed."
+  ]
+ ],
+ [
+  583,
+  "E04M_024",
+  2,
+  327663,
+  571977,
+  [
+   "You know that elementary school",
+   "teacher Nishikura we saw this morning?"
+  ]
+ ],
+ [
+  584,
+  "E04M_024",
+  3,
+  610785,
+  766899,
+  [
+   "He's a teacher, for God's sake.",
+   "Can't he pull himself together?"
+  ]
+ ],
+ [
+  585,
+  "E04M_024",
+  4,
+  809235,
+  1075158,
+  [
+   "Why does he sweat so much? I can't stand",
+   "people who sweat more than they need to."
+  ]
+ ],
+ [
+  586,
+  "E04M_024",
+  5,
+  1201284,
+  1412523,
+  [
+   "Sorry. I've been on edge lately. That just slipped out."
+  ]
+ ],
+ [
+  587,
+  "E09M_152",
+  1,
+  7497,
+  182133,
+  [
+   "We'd always meet at a bar in Kita-Senju."
+  ]
+ ],
+ [
+  588,
+  "E09M_152",
+  2,
+  214767,
+  322371,
+  [
+   "He knew I loved their stew."
+  ]
+ ],
+ [
+  589,
+  "E09M_152",
+  3,
+  322371,
+  559188,
+  [
+   "I looked into all kinds of things for him."
+  ]
+ ],
+ [
+  590,
+  "E09M_152",
+  4,
+  559188,
+  680904,
+  [
+   "We solved a lot of cases together."
+  ]
+ ],
+ [
+  591,
+  "E09M_152",
+  5,
+  680904,
+  715302,
+  [
+   "It's true!"
+  ]
+ ],
+ [
+  592,
+  "E09M_152",
+  6,
+  752787,
+  1013859,
+  [
+   "He'd give me the whole reward, just as he got it."
+  ]
+ ],
+ [
+  593,
+  "E09M_152",
+  7,
+  1039437,
+  1109115,
+  [
+   "\"This belongs to you,\" he'd say."
+  ]
+ ],
+ [
+  594,
+  "E09M_152",
+  8,
+  1152333,
+  1202607,
+  [
+   "Those were good times."
+  ]
+ ],
+ [
+  595,
+  "E09M_152",
+  9,
+  1232595,
+  1427517,
+  [
+   "I loved having a drink with him."
+  ]
+ ],
+ [
+  596,
+  "E06_386",
+  1,
+  640773,
+  720594,
+  [
+   "This is the last one."
+  ]
+ ],
+ [
+  597,
+  "E06_386",
+  2,
+  975492,
+  1019592,
+  [
+   "I'll go."
+  ]
+ ],
+ [
+  598,
+  "E09M_162",
+  1,
+  10143,
+  328545,
+  [
+   "Actually, your dad asked me to",
+   "look for Kazuo Shiozaki once."
+  ]
+ ],
+ [
+  599,
+  "E09M_162",
+  2,
+  364266,
+  764253,
+  [
+   "Found him pretty fast, but turned out he",
+   "wasn't the man your dad wanted. I felt awful."
+  ]
+ ],
+ [
+  600,
+  "E09M_162",
+  3,
+  803943,
+  953001,
+  [
+   "That was the last time I saw your father."
+  ]
+ ],
+ [
+  601,
+  "E09M_162",
+  4,
+  1039878,
+  1528065,
+  [
+   "Here's the card he gave me after he",
+   "retired. I don't need it now. You take it."
+  ]
+ ],
+ [
+  602,
+  "E14_057",
+  1,
+  172431,
+  263277,
+  [
+   "Why don't you arrest him?"
+  ]
+ ],
+ [
+  603,
+  "E14_057",
+  2,
+  348831,
+  414981,
+  [
+   "No evidence yet."
+  ]
+ ],
+ [
+  604,
+  "E14_057",
+  3,
+  492156,
+  617400,
+  [
+   "You just want me to take a look, right?"
+  ]
+ ],
+ [
+  605,
+  "E14_057",
+  4,
+  617400,
+  766458,
+  [
+   "If anything changes, call my cell immediately."
+  ]
+ ],
+ [
+  606,
+  "E14_057",
+  5,
+  776601,
+  818055,
+  [
+   "Got it."
+  ]
+ ],
+ [
+  607,
+  "E14_057",
+  6,
+  900963,
+  1024884,
+  [
+   "But why aren't the police doing this?"
+  ]
+ ],
+ [
+  608,
+  "E14_057",
+  7,
+  1176147,
+  1297863,
+  [
+   "The man in there is my father."
+  ]
+ ],
+ [
+  609,
+  "E06M_173",
+  1,
+  4410,
+  134946,
+  [
+   "Autograph? No, you don't want one, do you?"
+  ]
+ ],
+ [
+  610,
+  "E06M_173",
+  2,
+  164934,
+  279594,
+  [
+   "Hey, Kusakabe, listen to this!"
+  ]
+ ],
+ [
+  611,
+  "E06M_173",
+  3,
+  279594,
+  461286,
+  [
+   "Our curry made the weeklies a little while ago."
+  ]
+ ],
+ [
+  612,
+  "E06M_173",
+  4,
+  508914,
+  577710,
+  [
+   "See? Look!"
+  ]
+ ],
+ [
+  613,
+  "E06M_173",
+  5,
+  646947,
+  819819,
+  [
+   "I remembered I hadn't shown you, so I brought it along."
+  ]
+ ],
+ [
+  614,
+  "E06M_173",
+  6,
+  836577,
+  915075,
+  [
+   "Keep it as a souvenir."
+  ]
+ ],
+ [
+  615,
+  "E06M_173",
+  7,
+  964467,
+  1020474,
+  [
+   "Want my autograph?"
+  ]
+ ],
+ [
+  616,
+  "E06M_173",
+  8,
+  1020474,
+  1142190,
+  [
+   "Nah, of course not."
+  ]
+ ],
+ [
+  617,
+  "E06M_173",
+  9,
+  1158948,
+  1256850,
+  [
+   "Anyway, come by the shop and try it sometime."
+  ]
+ ],
+ [
+  618,
+  "E06M_173",
+  10,
+  1305360,
+  1363572,
+  [
+   "You know,"
+  ]
+ ],
+ [
+  619,
+  "E06M_173",
+  11,
+  1412523,
+  1524537,
+  [
+   "I'd have loved for your old man to try it too."
+  ]
+ ],
+ [
+  620,
+  "E06M_173",
+  12,
+  1546587,
+  1584513,
+  [
+   "Our curry."
+  ]
+ ],
+ [
+  621,
+  "E02M_101",
+  1,
+  82026,
+  233289,
+  [
+   "It says I'll get invited to a mixer! What do I do?"
+  ]
+ ],
+ [
+  622,
+  "E02M_101",
+  2,
+  233289,
+  285327,
+  [
+   "Me next! Me!"
+  ]
+ ],
+ [
+  623,
+  "E02M_101",
+  3,
+  285327,
+  319725,
+  [
+   "What sign?"
+  ]
+ ],
+ [
+  624,
+  "E02M_101",
+  4,
+  339129,
+  373527,
+  [
+   "Aquarius."
+  ]
+ ],
+ [
+  625,
+  "E02M_101",
+  5,
+  373527,
+  527877,
+  [
+   "Let's see. \"One mistake will cost you everyone's trust.\""
+  ]
+ ],
+ [
+  626,
+  "E02M_101",
+  6,
+  527877,
+  580797,
+  [
+   "Poor thing."
+  ]
+ ],
+ [
+  627,
+  "E02M_101",
+  7,
+  613431,
+  691929,
+  [
+   "Well, that figures."
+  ]
+ ],
+ [
+  628,
+  "E02M_101",
+  8,
+  716625,
+  817173,
+  [
+   "I'm nowhere near my ticket quota."
+  ]
+ ],
+ [
+  629,
+  "E02M_101",
+  9,
+  817173,
+  917280,
+  [
+   "And there's that creep who keeps sending me stuff."
+  ]
+ ],
+ [
+  630,
+  "E02M_101",
+  10,
+  917280,
+  978579,
+  [
+   "It's the worst."
+  ]
+ ],
+ [
+  631,
+  "E02M_101",
+  11,
+  978579,
+  1012977,
+  [
+   "Hey, hey!"
+  ]
+ ],
+ [
+  632,
+  "E02M_101",
+  12,
+  1012977,
+  1379889,
+  [
+   "Isn't there any coffee?"
+  ]
+ ],
+ [
+  633,
+  "E02M_101",
+  13,
+  1396647,
+  1452654,
+  [
+   "I'll go make some right now."
+  ]
+ ],
+ [
+  634,
+  "E02M_101",
+  14,
+  1467207,
+  1557612,
+  [
+   "Sorry. She's always like this."
+  ]
+ ],
+ [
+  635,
+  "E02M_196",
+  1,
+  22932,
+  57330,
+  [
+   "Here you go."
+  ]
+ ],
+ [
+  636,
+  "E02M_196",
+  2,
+  78498,
+  112896,
+  [
+   "Thanks."
+  ]
+ ],
+ [
+  637,
+  "E02M_196",
+  3,
+  367794,
+  480690,
+  [
+   "About Miyako Nakamura and Masako Tashiro..."
+  ]
+ ],
+ [
+  638,
+  "E02M_196",
+  4,
+  500976,
+  650916,
+  [
+   "We've checked family and friends. No connection."
+  ]
+ ],
+ [
+  639,
+  "E02M_196",
+  5,
+  687960,
+  846720,
+  [
+   "If you're right about the killer copying an old case,"
+  ]
+ ],
+ [
+  640,
+  "E02M_196",
+  6,
+  846720,
+  979902,
+  [
+   "those two were just unlucky."
+  ]
+ ],
+ [
+  641,
+  "E02M_196",
+  7,
+  1032822,
+  1183644,
+  [
+   "Oh, and do you believe Masako Tashiro's mother?"
+  ]
+ ],
+ [
+  642,
+  "E02M_196",
+  8,
+  1216278,
+  1416051,
+  [
+   "She said her daughter had never worn braids in her life."
+  ]
+ ],
+ [
+  643,
+  "E02M_196",
+  9,
+  1416051,
+  1593774,
+  [
+   "If that's true, what do you make of it?"
+  ]
+ ],
+ [
+  644,
+  "E04M_136",
+  1,
+  4410,
+  170226,
+  [
+   "Bob came here from America a long, long time ago."
+  ]
+ ],
+ [
+  645,
+  "E04M_136",
+  2,
+  196686,
+  354564,
+  [
+   "He taught science at Daiju Minami Elementary."
+  ]
+ ],
+ [
+  646,
+  "E04M_136",
+  3,
+  354564,
+  538020,
+  [
+   "He was really tall because he was a foreigner."
+  ]
+ ],
+ [
+  647,
+  "E04M_136",
+  4,
+  559188,
+  683550,
+  [
+   "They say he wore a nice white lab coat."
+  ]
+ ],
+ [
+  648,
+  "E04M_136",
+  5,
+  683550,
+  845397,
+  [
+   "He was a kind teacher back then."
+  ]
+ ],
+ [
+  649,
+  "E04M_136",
+  6,
+  886410,
+  1036791,
+  [
+   "But one rainy day there was an accident.",
+   "He got sulfuric acid all over him."
+  ]
+ ],
+ [
+  650,
+  "E04M_136",
+  7,
+  1036791,
+  1196874,
+  [
+   "A kid named Jun Tanaka spilled it."
+  ]
+ ],
+ [
+  651,
+  "E04M_136",
+  8,
+  1240974,
+  1320354,
+  [
+   "Bob protected him,"
+  ]
+ ],
+ [
+  652,
+  "E04M_136",
+  9,
+  1349460,
+  1478232,
+  [
+   "so the acid splashed on Bob instead."
+  ]
+ ],
+ [
+  653,
+  "E04M_136",
+  10,
+  1569960,
+  1646694,
+  [
+   "That's how he lost half his face."
+  ]
+ ],
+ [
+  654,
+  "E04_104",
+  1,
+  860832,
+  979461,
+  [
+   "There's nothing to be afraid of."
+  ]
+ ],
+ [
+  655,
+  "E04_104",
+  2,
+  979461,
+  1029294,
+  [
+   "Come here."
+  ]
+ ],
+ [
+  656,
+  "E07_024",
+  1,
+  583002,
+  659295,
+  [
+   "It's still here."
+  ]
+ ],
+ [
+  657,
+  "E07_024",
+  2,
+  1049580,
+  1113084,
+  [
+   "Shall we go in?"
+  ]
+ ],
+ [
+  658,
+  "E09_165",
+  1,
+  527877,
+  634599,
+  [
+   "May I come to your house?"
+  ]
+ ],
+ [
+  659,
+  "E05M_042",
+  1,
+  0,
+  71442,
+  [
+   "In a word, he's earnest."
+  ]
+ ],
+ [
+  660,
+  "E05M_042",
+  2,
+  71442,
+  234171,
+  [
+   "But he's only pretending to be a decent grown-up."
+  ]
+ ],
+ [
+  661,
+  "E05M_042",
+  3,
+  296352,
+  357210,
+  [
+   "I hate that about him."
+  ]
+ ],
+ [
+  662,
+  "E05M_042",
+  4,
+  373968,
+  518175,
+  [
+   "He probably hates me too."
+  ]
+ ],
+ [
+  663,
+  "E05M_042",
+  5,
+  572418,
+  687078,
+  [
+   "Deep down, I'm sure he'd like to kill me."
+  ]
+ ],
+ [
+  664,
+  "E05M_042",
+  6,
+  687078,
+  848043,
+  [
+   "Jiro, that's enough!"
+  ]
+ ],
+ [
+  665,
+  "E05M_042",
+  7,
+  848043,
+  1077804,
+  [
+   "But Dad can't live without me."
+  ]
+ ],
+ [
+  666,
+  "E05M_042",
+  8,
+  1138662,
+  1253322,
+  [
+   "If he kills me, he'll die too."
+  ]
+ ],
+ [
+  667,
+  "E05M_042",
+  9,
+  1253322,
+  1431045,
+  [
+   "He can't kill me, no matter how much he wants to."
+  ]
+ ],
+ [
+  668,
+  "E06M_054",
+  1,
+  214767,
+  324135,
+  [
+   "Didn't you quit smoking?"
+  ]
+ ],
+ [
+  669,
+  "E06M_054",
+  2,
+  355446,
+  649152,
+  [
+   "Must be tough on the press too."
+  ]
+ ],
+ [
+  670,
+  "E06M_054",
+  3,
+  749700,
+  844074,
+  [
+   "They're probably just bashing the police."
+  ]
+ ],
+ [
+  671,
+  "E06M_054",
+  4,
+  893025,
+  1042083,
+  [
+   "Mukai, sometimes we need their help."
+  ]
+ ],
+ [
+  672,
+  "E06M_054",
+  5,
+  1076040,
+  1146159,
+  [
+   "Even if you think it, don't say it."
+  ]
+ ],
+ [
+  673,
+  "E06M_054",
+  6,
+  1203489,
+  1529388,
+  [
+   "Sorry. Do you think the killer",
+   "enjoys watching this on TV?"
+  ]
+ ],
+ [
+  674,
+  "E06M_054",
+  7,
+  1598184,
+  1670508,
+  [
+   "I don't think so."
+  ]
+ ],
+ [
+  675,
+  "E06M_054",
+  8,
+  1715931,
+  1781199,
+  [
+   "Just a hunch."
+  ]
+ ],
+ [
+  676,
+  "E02_214",
+  1,
+  498330,
+  605052,
+  [
+   "What do you make of this?"
+  ]
+ ],
+ [
+  677,
+  "E02_214",
+  2,
+  608580,
+  776160,
+  [
+   "Current students, their families, graduates..."
+  ]
+ ],
+ [
+  678,
+  "E02_214",
+  3,
+  776160,
+  893025,
+  [
+   "All staff, past and present."
+  ]
+ ],
+ [
+  679,
+  "E02_214",
+  4,
+  948150,
+  1200843,
+  [
+   "Suppliers, everyone involved in",
+   "building the school. Check them all."
+  ]
+ ],
+ [
+  680,
+  "E02_214",
+  5,
+  1256850,
+  1458828,
+  [
+   "Look for ties to Miyako Nakamura, last week's victim."
+  ]
+ ],
+ [
+  681,
+  "E02_214",
+  6,
+  1574811,
+  1629936,
+  [
+   "Same killer?"
+  ]
+ ],
+ [
+  682,
+  "EEP_004",
+  1,
+  815850,
+  892143,
+  [
+   "Why was he born?"
+  ]
+ ],
+ [
+  683,
+  "EEP_004",
+  2,
+  1521891,
+  1628613,
+  [
+   "What was in his heart...?"
+  ]
+ ],
+ [
+  684,
+  "E04M_101",
+  1,
+  8820,
+  290178,
+  [
+   "I think the call came around 6:05."
+  ]
+ ],
+ [
+  685,
+  "E04M_101",
+  2,
+  334278,
+  522144,
+  [
+   "I get up at six and I was just",
+   "leaving to make my rounds."
+  ]
+ ],
+ [
+  686,
+  "E04M_101",
+  3,
+  583443,
+  720153,
+  [
+   "No, I never suspected a thing."
+  ]
+ ],
+ [
+  687,
+  "E04M_101",
+  4,
+  796887,
+  948591,
+  [
+   "I was convinced it was the police."
+  ]
+ ],
+ [
+  688,
+  "E04M_101",
+  5,
+  1012977,
+  1379448,
+  [
+   "And to tell you the truth, I had no",
+   "alibi for the display window case."
+  ]
+ ],
+ [
+  689,
+  "E04M_101",
+  6,
+  1429722,
+  1602594,
+  [
+   "I was desperate to clear my name, so I kept talking."
+  ]
+ ],
+ [
+  690,
+  "E04M_101",
+  7,
+  1602594,
+  1768410,
+  [
+   "What did we talk about? I'm sorry."
+  ]
+ ],
+ [
+  691,
+  "E04M_101",
+  8,
+  1768410,
+  1884834,
+  [
+   "I don't remember a thing."
+  ]
+ ],
+ [
+  692,
+  "E04M_122",
+  1,
+  1764,
+  220500,
+  [
+   "Well, I broke Iku's craft project."
+  ]
+ ],
+ [
+  693,
+  "E04M_122",
+  2,
+  246960,
+  401310,
+  [
+   "Iku was mean to me, so I got even."
+  ]
+ ],
+ [
+  694,
+  "E04M_122",
+  3,
+  463050,
+  663264,
+  [
+   "But tomorrow everyone's gonna know I did it."
+  ]
+ ],
+ [
+  695,
+  "E04M_122",
+  4,
+  689724,
+  794682,
+  [
+   "Then they'll pick on me even more, right?"
+  ]
+ ],
+ [
+  696,
+  "E04M_122",
+  5,
+  852453,
+  1000629,
+  [
+   "So I came to fix it before anyone found out."
+  ]
+ ],
+ [
+  697,
+  "E04M_122",
+  6,
+  1114848,
+  1306683,
+  [
+   "Oh, so you thought we were Iku and hid."
+  ]
+ ],
+ [
+  698,
+  "E04M_122",
+  7,
+  1387386,
+  1421784,
+  [
+   "No."
+  ]
+ ],
+ [
+  699,
+  "E04M_122",
+  8,
+  1476027,
+  1597743,
+  [
+   "No? Then why hide in a locker?"
+  ]
+ ],
+ [
+  700,
+  "E04M_122",
+  9,
+  1654632,
+  1689030,
+  [
+   "Bob."
+  ]
+ ],
+ [
+  701,
+  "E04M_122",
+  10,
+  1749447,
+  1830591,
+  [
+   "Huh? What? Bo...?"
+  ]
+ ],
+ [
+  702,
+  "E04M_122",
+  11,
+  1878660,
+  1913058,
+  [
+   "Bob."
+  ]
+ ],
+ [
+  703,
+  "E11_091",
+  1,
+  1061487,
+  1370187,
+  [
+   "It may sound strange, but I can't shake the",
+   "feeling that the same person did it both times."
+  ]
+ ],
+ [
+  704,
+  "E09M_129",
+  1,
+  10143,
+  122157,
+  [
+   "Oh, old Shige? Sure I know him."
+  ]
+ ],
+ [
+  705,
+  "E09M_129",
+  2,
+  122157,
+  253575,
+  [
+   "What? Shigetaro Sasaki?"
+  ]
+ ],
+ [
+  706,
+  "E09M_129",
+  3,
+  253575,
+  317079,
+  [
+   "That's news to me."
+  ]
+ ],
+ [
+  707,
+  "E09M_129",
+  4,
+  364266,
+  398664,
+  [
+   "Wait."
+  ]
+ ],
+ [
+  708,
+  "E09M_129",
+  5,
+  432621,
+  467019,
+  [
+   "Hang on."
+  ]
+ ],
+ [
+  709,
+  "E09M_129",
+  6,
+  486423,
+  628425,
+  [
+   "We're talking about the same old Shige, right?"
+  ]
+ ],
+ [
+  710,
+  "E09M_129",
+  7,
+  659295,
+  744849,
+  [
+   "The old Shige I know, uh..."
+  ]
+ ],
+ [
+  711,
+  "E09M_129",
+  8,
+  819819,
+  1009449,
+  [
+   "Didn't he say his last name was Nagashima?"
+  ]
+ ],
+ [
+  712,
+  "E09M_129",
+  9,
+  1071189,
+  1134693,
+  [
+   "Hang on. It'll come to me."
+  ]
+ ],
+ [
+  713,
+  "E09M_129",
+  10,
+  1250235,
+  1496313,
+  [
+   "Huh? Those two are dead."
+  ]
+ ],
+ [
+  714,
+  "E09M_129",
+  11,
+  1583190,
+  1755180,
+  [
+   "Come to think of it, people keep",
+   "dying lately. Hell of a mess."
+  ]
+ ],
+ [
+  715,
+  "E09M_129",
+  12,
+  1780758,
+  1961568,
+  [
+   "Sorry, sorry. Nagashima, right?",
+   "Hang on. It'll come to me."
+  ]
+ ],
+ [
+  716,
+  "E14_054",
+  1,
+  1453977,
+  1542177,
+  [
+   "Still working that case?"
+  ]
+ ],
+ [
+  717,
+  "E14_054",
+  2,
+  1624644,
+  1696527,
+  [
+   "I can't forget it."
+  ]
+ ],
+ [
+  718,
+  "E14_054",
+  3,
+  1879983,
+  1952748,
+  [
+   "Neither can I."
+  ]
+ ],
+ [
+  719,
+  "E01_051",
+  1,
+  749700,
+  807030,
+  [
+   "Kusakabe speaking."
+  ]
+ ],
+ [
+  720,
+  "E01_051",
+  2,
+  1367100,
+  1442070,
+  [
+   "I'll be right there."
+  ]
+ ],
+ [
+  721,
+  "E09M_106",
+  1,
+  0,
+  327663,
+  [
+   "He's dead? He fell down the stairs a week ago."
+  ]
+ ],
+ [
+  722,
+  "E09M_106",
+  2,
+  392931,
+  646506,
+  [
+   "I don't know what got into him. He",
+   "wandered out of the upstairs office,"
+  ]
+ ],
+ [
+  723,
+  "E09M_106",
+  3,
+  646506,
+  909342,
+  [
+   "then there was this awful crash. I called an",
+   "ambulance right away, but it was too late."
+  ]
+ ],
+ [
+  724,
+  "E09M_106",
+  4,
+  909342,
+  1255527,
+  [
+   "Broke his neck. That's what you get",
+   "for drinking in broad daylight. Damn it."
+  ]
+ ],
+ [
+  725,
+  "E09M_106",
+  5,
+  1372392,
+  1586277,
+  [
+   "Thinking back, I guess something was eating at him."
+  ]
+ ],
+ [
+  726,
+  "E09M_106",
+  6,
+  1682856,
+  1771056,
+  [
+   "If only I'd paid more attention."
+  ]
+ ],
+ [
+  727,
+  "E09M_106",
+  7,
+  1915704,
+  2092104,
+  [
+   "I never even realized Shiozaki was a fake name."
+  ]
+ ],
+ [
+  728,
+  "E15_010",
+  1,
+  76293,
+  176400,
+  [
+   "I've got a bad feeling."
+  ]
+ ],
+ [
+  729,
+  "E15_010",
+  2,
+  219618,
+  368676,
+  [
+   "Like that boy's going to do something one day."
+  ]
+ ],
+ [
+  730,
+  "E15_010",
+  3,
+  468783,
+  572418,
+  [
+   "Do something? Like what?"
+  ]
+ ],
+ [
+  731,
+  "E15_010",
+  4,
+  700308,
+  834372,
+  [
+   "I don't know. Kiyotake scares me."
+  ]
+ ],
+ [
+  732,
+  "E15_010",
+  5,
+  943740,
+  1024884,
+  [
+   "You're overthinking it."
+  ]
+ ],
+ [
+  733,
+  "E15_010",
+  6,
+  1024884,
+  1165563,
+  [
+   "He's in middle school. Kids go through things."
+  ]
+ ],
+ [
+  734,
+  "E15_010",
+  7,
+  1165563,
+  1266111,
+  [
+   "It's been much longer than that."
+  ]
+ ],
+ [
+  735,
+  "E15_010",
+  8,
+  1266111,
+  1423989,
+  [
+   "Remember when his friend drowned in third grade?"
+  ]
+ ],
+ [
+  736,
+  "E15_010",
+  9,
+  1476909,
+  1659042,
+  [
+   "That night, I went in to check",
+   "on him while he was asleep."
+  ]
+ ],
+ [
+  737,
+  "E06M_162",
+  1,
+  1764,
+  175959,
+  [
+   "The forty-ninth day already. Time flies."
+  ]
+ ],
+ [
+  738,
+  "E06M_162",
+  2,
+  307818,
+  440118,
+  [
+   "But why would your father have",
+   "gone all the way out there,"
+  ]
+ ],
+ [
+  739,
+  "E06M_162",
+  3,
+  482895,
+  579033,
+  [
+   "especially that late at night?"
+  ]
+ ],
+ [
+  740,
+  "E06M_162",
+  4,
+  579033,
+  867447,
+  [
+   "Maybe he was investigating something on his own."
+  ]
+ ],
+ [
+  741,
+  "E06M_162",
+  5,
+  956529,
+  1078245,
+  [
+   "Retirement never did suit him."
+  ]
+ ],
+ [
+  742,
+  "E06M_162",
+  6,
+  1078245,
+  1425753,
+  [
+   "He was meticulous. He might've left some notes."
+  ]
+ ],
+ [
+  743,
+  "E06M_162",
+  7,
+  1635228,
+  1672272,
+  [
+   "Itakura speaking."
+  ]
+ ],
+ [
+  744,
+  "E06M_162",
+  8,
+  1781199,
+  1815597,
+  [
+   "Uh-huh."
+  ]
+ ],
+ [
+  745,
+  "E06M_162",
+  9,
+  1970388,
+  2022426,
+  [
+   "Understood."
+  ]
+ ],
+ [
+  746,
+  "E06M_162",
+  10,
+  2124297,
+  2206323,
+  [
+   "Someone's dumped a body in Nishi-Nippori."
+  ]
+ ],
+ [
+  747,
+  "E02_189",
+  1,
+  168021,
+  239904,
+  [
+   "God, that's awful."
+  ]
+ ],
+ [
+  748,
+  "E02_189",
+  2,
+  276507,
+  334278,
+  [
+   "Morning, sir."
+  ]
+ ],
+ [
+  749,
+  "E02_189",
+  3,
+  421596,
+  482454,
+  [
+   "Who found her?"
+  ]
+ ],
+ [
+  750,
+  "E02_189",
+  4,
+  484659,
+  548163,
+  [
+   "Take your pick."
+  ]
+ ],
+ [
+  751,
+  "E02_189",
+  5,
+  570213,
+  664587,
+  [
+   "It was the moment the shutters went up."
+  ]
+ ],
+ [
+  752,
+  "E02_189",
+  6,
+  664587,
+  826875,
+  [
+   "The employee who called it in",
+   "said it took a commotion outside"
+  ]
+ ],
+ [
+  753,
+  "E02_189",
+  7,
+  826875,
+  920808,
+  [
+   "for anyone here to notice."
+  ]
+ ],
+ [
+  754,
+  "E02_189",
+  8,
+  941094,
+  1022238,
+  [
+   "Did the victim have ties to this place?"
+  ]
+ ],
+ [
+  755,
+  "E02_189",
+  9,
+  1022238,
+  1106028,
+  [
+   "No. Nobody knows her."
+  ]
+ ],
+ [
+  756,
+  "E02_189",
+  10,
+  1128960,
+  1228626,
+  [
+   "They were changing the displays late last night."
+  ]
+ ],
+ [
+  757,
+  "E02_189",
+  11,
+  1228626,
+  1349901,
+  [
+   "Several contractors were in and out."
+  ]
+ ],
+ [
+  758,
+  "E02_189",
+  12,
+  1360044,
+  1469412,
+  [
+   "They say everything looked normal at closing."
+  ]
+ ],
+ [
+  759,
+  "E02_189",
+  13,
+  1469412,
+  1571283,
+  [
+   "And the alarm never went off."
+  ]
+ ],
+ [
+  760,
+  "E02_189",
+  14,
+  2000817,
+  2062557,
+  [
+   "A hand towel?"
+  ]
+ ],
+ [
+  761,
+  "E02_189",
+  15,
+  2067849,
+  2140614,
+  [
+   "Looks like it."
+  ]
+ ],
+ [
+  762,
+  "E14_3_000",
+  1,
+  561834,
+  592704,
+  [
+   "Good picture."
+  ]
+ ],
+ [
+  763,
+  "E14_3_000",
+  2,
+  592704,
+  634158,
+  [
+   "Thanks."
+  ]
+ ],
+ [
+  764,
+  "E14_3_000",
+  3,
+  733824,
+  802620,
+  [
+   "But that woman..."
+  ]
+ ],
+ [
+  765,
+  "E14_3_000",
+  4,
+  803502,
+  896112,
+  [
+   "What does she want to ask you, Kusakabe?"
+  ]
+ ],
+ [
+  766,
+  "E14_3_000",
+  5,
+  896112,
+  968877,
+  [
+   "I don't know."
+  ]
+ ],
+ [
+  767,
+  "E14_3_000",
+  6,
+  1069425,
+  1184085,
+  [
+   "If she puts you on the spot, you don't have to answer."
+  ]
+ ],
+ [
+  768,
+  "E14_3_000",
+  7,
+  1184085,
+  1330056,
+  [
+   "Just tell her you'd rather not talk about it."
+  ]
+ ],
+ [
+  769,
+  "E14_3_000",
+  8,
+  1432809,
+  1568637,
+  [
+   "Does it have something to do with this case?"
+  ]
+ ],
+ [
+  770,
+  "E14_3_000",
+  9,
+  1568637,
+  1641402,
+  [
+   "Sorry."
+  ]
+ ],
+ [
+  771,
+  "E14_3_000",
+  10,
+  1699614,
+  1739304,
+  [
+   "I can't give you"
+  ]
+ ],
+ [
+  772,
+  "E14_3_000",
+  11,
+  1739304,
+  1772820,
+  [
+   "the details."
+  ]
+ ],
+ [
+  773,
+  "E14_3_000",
+  12,
+  1772820,
+  1845585,
+  [
+   "See you later."
+  ]
+ ],
+ [
+  774,
+  "E12_309",
+  1,
+  144207,
+  321489,
+  [
+   "The missing girl lives in Arakawa and is the",
+   "eldest daughter of restaurant chain owner"
+  ]
+ ],
+ [
+  775,
+  "E12_309",
+  2,
+  321489,
+  483777,
+  [
+   "Kohei Tachibana. Her name is",
+   "Yumi Tachibana. She's sixteen."
+  ]
+ ],
+ [
+  776,
+  "E12_309",
+  3,
+  483777,
+  639009,
+  [
+   "Yumi disappeared on her way home",
+   "from school yesterday evening."
+  ]
+ ],
+ [
+  777,
+  "E12_309",
+  4,
+  639009,
+  749259,
+  [
+   "Her family reported her missing."
+  ]
+ ],
+ [
+  778,
+  "E12_309",
+  5,
+  776601,
+  1018710,
+  [
+   "The first case came to light on the seventh of",
+   "last month in Nishi-Nippori, Arakawa Ward,"
+  ]
+ ],
+ [
+  779,
+  "E12_309",
+  6,
+  1018710,
+  1150569,
+  [
+   "in the ground-floor display window",
+   "at kitchenware manufacturer Iwata,"
+  ]
+ ],
+ [
+  780,
+  "E12_309",
+  7,
+  1150569,
+  1363131,
+  [
+   "where the first victim, Miyako",
+   "Nakamura, was found stabbed to death."
+  ]
+ ],
+ [
+  781,
+  "E12_309",
+  8,
+  1391796,
+  1603917,
+  [
+   "Five bodies have been found",
+   "so far, all in Arakawa Ward."
+  ]
+ ],
+ [
+  782,
+  "E12_309",
+  9,
+  1622880,
+  1816920,
+  [
+   "Investigators believe the same",
+   "weapon was used in each case."
+  ]
+ ],
+ [
+  783,
+  "E12_309",
+  10,
+  1816920,
+  2068290,
+  [
+   "The task force has been working on the",
+   "theory that one person is responsible."
+  ]
+ ],
+ [
+  784,
+  "E12_309",
+  11,
+  2071818,
+  2283939,
+  [
+   "However, as for a motive, there is",
+   "no apparent link among the five..."
+  ]
+ ],
+ [
+  785,
+  "E03_100",
+  1,
+  828639,
+  916839,
+  [
+   "This is aquatic therapy."
+  ]
+ ],
+ [
+  786,
+  "E03_100",
+  2,
+  949473,
+  1037673,
+  [
+   "It's still experimental."
+  ]
+ ],
+ [
+  787,
+  "E03_100",
+  3,
+  1056195,
+  1239651,
+  [
+   "Immersing the whole body in",
+   "water stimulates the brain stem."
+  ]
+ ],
+ [
+  788,
+  "E03_100",
+  4,
+  1239651,
+  1388268,
+  [
+   "We're hoping to restore a regular sleep cycle."
+  ]
+ ],
+ [
+  789,
+  "E03_100",
+  5,
+  1404144,
+  1514835,
+  [
+   "For children in emotional distress,"
+  ]
+ ],
+ [
+  790,
+  "E03_100",
+  6,
+  1514835,
+  1626849,
+  [
+   "it's like going back to the womb."
+  ]
+ ],
+ [
+  791,
+  "E03_100",
+  7,
+  1626849,
+  1772379,
+  [
+   "Back to a state of innocence, before memories form."
+  ]
+ ],
+ [
+  792,
+  "E03_100",
+  8,
+  1772379,
+  1845144,
+  [
+   "I'm sorry."
+  ]
+ ],
+ [
+  793,
+  "E03_100",
+  9,
+  2021103,
+  2081520,
+  [
+   "Don't mind me."
+  ]
+ ],
+ [
+  794,
+  "E04M_147",
+  1,
+  0,
+  305172,
+  [
+   "But Bob was a teacher, so even with half his",
+   "face gone, he made himself come to school."
+  ]
+ ],
+ [
+  795,
+  "E04M_147",
+  2,
+  305172,
+  646506,
+  [
+   "The kids picked on him. They",
+   "kept yelling, \"Monster! Monster!\""
+  ]
+ ],
+ [
+  796,
+  "E04M_147",
+  3,
+  646506,
+  963144,
+  [
+   "Jun Tanaka was the very first one",
+   "to laugh and call him a monster."
+  ]
+ ],
+ [
+  797,
+  "E04M_147",
+  4,
+  963144,
+  1274931,
+  [
+   "And Bob had saved him! He lost",
+   "half his face for Jun Tanaka!"
+  ]
+ ],
+ [
+  798,
+  "E04M_147",
+  5,
+  1274931,
+  1634787,
+  [
+   "Bob cried and cried until he",
+   "turned into the Bob we know now."
+  ]
+ ],
+ [
+  799,
+  "E04M_147",
+  6,
+  1634787,
+  1843821,
+  [
+   "When it rains, he remembers the day of the accident,"
+  ]
+ ],
+ [
+  800,
+  "E04M_147",
+  7,
+  1871163,
+  1957599,
+  [
+   "and he comes here with his hatchet."
+  ]
+ ],
+ [
+  801,
+  "E04M_147",
+  8,
+  2051973,
+  2380518,
+  [
+   "They say he won't stop until his white",
+   "coat's soaked red with children's blood."
+  ]
+ ],
+ [
+  802,
+  "E04_209",
+  1,
+  289737,
+  354123,
+  [
+   "A cell phone?"
+  ]
+ ],
+ [
+  803,
+  "E04_209",
+  2,
+  429093,
+  535815,
+  [
+   "While the body was being carried into the classroom,"
+  ]
+ ],
+ [
+  804,
+  "E04_209",
+  3,
+  535815,
+  662823,
+  [
+   "the school custodian was on the phone."
+  ]
+ ],
+ [
+  805,
+  "E04_209",
+  4,
+  716625,
+  755433,
+  [
+   "I see."
+  ]
+ ],
+ [
+  806,
+  "E04_209",
+  5,
+  797328,
+  943740,
+  [
+   "So the killer called the custodian during the crime"
+  ]
+ ],
+ [
+  807,
+  "E04_209",
+  6,
+  943740,
+  1034586,
+  [
+   "to keep him distracted?"
+  ]
+ ],
+ [
+  808,
+  "E04_209",
+  7,
+  1117053,
+  1180557,
+  [
+   "That would fit."
+  ]
+ ],
+ [
+  809,
+  "E04_209",
+  8,
+  1223775,
+  1339317,
+  [
+   "The child heard the killer talking on the phone,"
+  ]
+ ],
+ [
+  810,
+  "E04_209",
+  9,
+  1339317,
+  1524096,
+  [
+   "or just heard a noise. She never saw the killer."
+  ]
+ ],
+ [
+  811,
+  "E04_209",
+  10,
+  1525419,
+  1564227,
+  [
+   "Right."
+  ]
+ ],
+ [
+  812,
+  "E04_209",
+  11,
+  2004786,
+  2095632,
+  [
+   "If she'd seen the killer,"
+  ]
+ ],
+ [
+  813,
+  "E04_209",
+  12,
+  2134440,
+  2226168,
+  [
+   "she'd probably be dead."
+  ]
+ ],
+ [
+  814,
+  "E02_156",
+  1,
+  396900,
+  520821,
+  [
+   "Let go of her. She's new here."
+  ]
+ ],
+ [
+  815,
+  "E02_156",
+  2,
+  551250,
+  668115,
+  [
+   "Like hell I will! Who cares?"
+  ]
+ ],
+ [
+  816,
+  "E02_156",
+  3,
+  784098,
+  945063,
+  [
+   "That pen belongs to the chief. He treasures it."
+  ]
+ ],
+ [
+  817,
+  "E02_156",
+  4,
+  1209663,
+  1331820,
+  [
+   "You treasure things too, don't you?"
+  ]
+ ],
+ [
+  818,
+  "E02_156",
+  5,
+  2042271,
+  2116800,
+  [
+   "Thanks for the pen."
+  ]
+ ],
+ [
+  819,
+  "E06_153",
+  1,
+  2339946,
+  2439171,
+  [
+   "It's all right. Don't worry."
+  ]
+ ],
+ [
+  820,
+  "E02_330",
+  1,
+  351477,
+  381465,
+  [
+   "Morning, sir."
+  ]
+ ],
+ [
+  821,
+  "E02_330",
+  2,
+  381465,
+  454230,
+  [
+   "Two this time."
+  ]
+ ],
+ [
+  822,
+  "E02_330",
+  3,
+  896994,
+  967554,
+  [
+   "A baby bottle?"
+  ]
+ ],
+ [
+  823,
+  "E02_330",
+  4,
+  967554,
+  1040319,
+  [
+   "Yeah."
+  ]
+ ],
+ [
+  824,
+  "E02_330",
+  5,
+  1092357,
+  1203489,
+  [
+   "Do you think it means something?"
+  ]
+ ],
+ [
+  825,
+  "E02_330",
+  6,
+  1308447,
+  1380330,
+  [
+   "And if it doesn't?"
+  ]
+ ],
+ [
+  826,
+  "E02_330",
+  7,
+  1852200,
+  1947897,
+  [
+   "The baby's weak, but still breathing!"
+  ]
+ ],
+ [
+  827,
+  "E02_330",
+  8,
+  1947897,
+  2048004,
+  [
+   "Call an ambulance! Now!"
+  ]
+ ],
+ [
+  828,
+  "E02_330",
+  9,
+  2064321,
+  2111067,
+  [
+   "Yes, sir!"
+  ]
+ ],
+ [
+  829,
+  "E02_330",
+  10,
+  2337300,
+  2414475,
+  [
+   "The baby's freezing!"
+  ]
+ ],
+ [
+  830,
+  "E14_4_022",
+  1,
+  240345,
+  330309,
+  [
+   "Ma'am, what's wrong?"
+  ]
+ ],
+ [
+  831,
+  "E14_4_022",
+  2,
+  1724751,
+  1796193,
+  [
+   "That's right. Yes."
+  ]
+ ],
+ [
+  832,
+  "E14_4_022",
+  3,
+  1805895,
+  1943487,
+  [
+   "Send that list to the task force",
+   "at Machiya Police Station."
+  ]
+ ],
+ [
+  833,
+  "E14_4_022",
+  4,
+  1943487,
+  2077551,
+  [
+   "By fax. Urgently. Yes, thank you."
+  ]
+ ],
+ [
+  834,
+  "E10_042",
+  1,
+  1764000,
+  1945692,
+  [
+   "You know how dangerous it is to go any further."
+  ]
+ ],
+ [
+  835,
+  "E10_042",
+  2,
+  2010960,
+  2107539,
+  [
+   "But give me some time."
+  ]
+ ],
+ [
+  836,
+  "E10_042",
+  3,
+  2116800,
+  2305107,
+  [
+   "I'll let you know when the time comes. I promise."
+  ]
+ ],
+ [
+  837,
+  "E05_087",
+  1,
+  1112202,
+  1266552,
+  [
+   "So why didn't that baby have a scratch?"
+  ]
+ ],
+ [
+  838,
+  "E05_087",
+  2,
+  1623321,
+  1747242,
+  [
+   "There could be any number of reasons."
+  ]
+ ],
+ [
+  839,
+  "E05_087",
+  3,
+  2052414,
+  2267181,
+  [
+   "Could you arrange a meeting with",
+   "Kazuo Shiozaki's younger son? Please."
+  ]
+ ],
+ [
+  840,
+  "E05_087",
+  4,
+  2482830,
+  2598372,
+  [
+   "All right. I'll see what I can do."
+  ]
+ ],
+ [
+  841,
+  "E05_030",
+  1,
+  28665,
+  127449,
+  [
+   "I can't believe this happened."
+  ]
+ ],
+ [
+  842,
+  "E05_030",
+  2,
+  127449,
+  231084,
+  [
+   "All right. I understand."
+  ]
+ ],
+ [
+  843,
+  "E05_030",
+  3,
+  331191,
+  409689,
+  [
+   "They found the body."
+  ]
+ ],
+ [
+  844,
+  "E05_030",
+  4,
+  437913,
+  592263,
+  [
+   "Looks like the victim had no ties to the shrine."
+  ]
+ ],
+ [
+  845,
+  "E05_030",
+  5,
+  954324,
+  1022679,
+  [
+   "What's that?"
+  ]
+ ],
+ [
+  846,
+  "E05_030",
+  6,
+  1061928,
+  1122345,
+  [
+   "Chicken bones."
+  ]
+ ],
+ [
+  847,
+  "E05_030",
+  7,
+  1138221,
+  1197315,
+  [
+   "Chicken bones?"
+  ]
+ ],
+ [
+  848,
+  "E05_030",
+  8,
+  1197315,
+  1272285,
+  [
+   "Like you use for stock?"
+  ]
+ ],
+ [
+  849,
+  "E05_030",
+  9,
+  1272285,
+  1379007,
+  [
+   "What are they doing here?"
+  ]
+ ],
+ [
+  850,
+  "E05_030",
+  10,
+  1434573,
+  1539531,
+  [
+   "You read the file, didn't you?"
+  ]
+ ],
+ [
+  851,
+  "E05_030",
+  11,
+  1560699,
+  1712844,
+  [
+   "Twenty years ago, this was",
+   "Kazuo Shiozaki's eldest son."
+  ]
+ ],
+ [
+  852,
+  "E05_030",
+  12,
+  1712844,
+  1856169,
+  [
+   "Chicken bones lay scattered around his body."
+  ]
+ ],
+ [
+  853,
+  "E05_030",
+  13,
+  1882629,
+  2047122,
+  [
+   "Oh! That's why he's facedown on the steps."
+  ]
+ ],
+ [
+  854,
+  "E05_030",
+  14,
+  2105775,
+  2273796,
+  [
+   "Wait. The eldest son was a medical student."
+  ]
+ ],
+ [
+  855,
+  "E05_030",
+  15,
+  2335977,
+  2403891,
+  [
+   "So this victim's a med student too?"
+  ]
+ ],
+ [
+  856,
+  "E05_030",
+  16,
+  2403891,
+  2476656,
+  [
+   "He should be."
+  ]
+ ],
+ [
+  857,
+  "E14_4_035",
+  1,
+  393813,
+  517734,
+  [
+   "Sorry to disturb you on your day off."
+  ]
+ ],
+ [
+  858,
+  "E14_056",
+  1,
+  583002,
+  690606,
+  [
+   "Why do you do things like this?"
+  ]
+ ],
+ [
+  859,
+  "E14_056",
+  2,
+  962703,
+  1020474,
+  [
+   "I don't know."
+  ]
+ ],
+ [
+  860,
+  "E14_056",
+  3,
+  1139103,
+  1199520,
+  [
+   "I believe you."
+  ]
+ ],
+ [
+  861,
+  "E14_056",
+  4,
+  1317267,
+  1444275,
+  [
+   "You don't understand yourself, do you?"
+  ]
+ ],
+ [
+  862,
+  "E14_056",
+  5,
+  1508661,
+  1524537,
+  [
+   "No."
+  ]
+ ],
+ [
+  863,
+  "E14_056",
+  6,
+  1524537,
+  1706229,
+  [
+   "That's a damn sight better than a lousy excuse."
+  ]
+ ],
+ [
+  864,
+  "E14_056",
+  7,
+  1933785,
+  1962450,
+  [
+   "You can go."
+  ]
+ ],
+ [
+  865,
+  "E14_056",
+  8,
+  1962450,
+  1998171,
+  [
+   "Um..."
+  ]
+ ],
+ [
+  866,
+  "E14_056",
+  9,
+  2067849,
+  2181627,
+  [
+   "Can't get home on your own?"
+  ]
+ ],
+ [
+  867,
+  "E14_056",
+  10,
+  2185155,
+  2257920,
+  [
+   "No."
+  ]
+ ],
+ [
+  868,
+  "E04M_168",
+  1,
+  0,
+  177723,
+  [
+   "I hid in the locker that day too."
+  ]
+ ],
+ [
+  869,
+  "E04M_168",
+  2,
+  196245,
+  285768,
+  [
+   "What day?"
+  ]
+ ],
+ [
+  870,
+  "E04M_168",
+  3,
+  355887,
+  500094,
+  [
+   "The day Bob killed that big girl."
+  ]
+ ],
+ [
+  871,
+  "E04M_168",
+  4,
+  611667,
+  753228,
+  [
+   "Yuriko, what time was that?"
+  ]
+ ],
+ [
+  872,
+  "E04M_168",
+  5,
+  823788,
+  858186,
+  [
+   "Morning."
+  ]
+ ],
+ [
+  873,
+  "E04M_168",
+  6,
+  858186,
+  960498,
+  [
+   "Four? Eight?"
+  ]
+ ],
+ [
+  874,
+  "E04M_168",
+  7,
+  1019151,
+  1053549,
+  [
+   "Six."
+  ]
+ ],
+ [
+  875,
+  "E04M_168",
+  8,
+  1086183,
+  1293894,
+  [
+   "I actually broke Iku's project the day before."
+  ]
+ ],
+ [
+  876,
+  "E04M_168",
+  9,
+  1338435,
+  1443393,
+  [
+   "I got up really early the next day"
+  ]
+ ],
+ [
+  877,
+  "E04M_168",
+  10,
+  1479996,
+  1642284,
+  [
+   "and came to fix it before anyone found out."
+  ]
+ ],
+ [
+  878,
+  "E04M_168",
+  11,
+  1682856,
+  1784286,
+  [
+   "But it started raining."
+  ]
+ ],
+ [
+  879,
+  "E04M_168",
+  12,
+  1830591,
+  1958481,
+  [
+   "The TV said it wouldn't, but it did."
+  ]
+ ],
+ [
+  880,
+  "E04M_168",
+  13,
+  2049768,
+  2106216,
+  [
+   "So Bob came."
+  ]
+ ],
+ [
+  881,
+  "E04M_168",
+  14,
+  2171043,
+  2302461,
+  [
+   "I was so scared I stayed in the locker the whole time."
+  ]
+ ],
+ [
+  882,
+  "E04M_168",
+  15,
+  2363760,
+  2526048,
+  [
+   "Bob was talking to somebody",
+   "the whole time I was in there."
+  ]
+ ],
+ [
+  883,
+  "E04M_168",
+  16,
+  2614689,
+  2709945,
+  [
+   "It had to be the girl who got killed."
+  ]
+ ],
+ [
+  884,
+  "E04M_168",
+  17,
+  2744784,
+  2891196,
+  [
+   "He killed her because she",
+   "talked to him instead of hiding."
+  ]
+ ],
+ [
+  885,
+  "E04M_168",
+  18,
+  2914128,
+  2968812,
+  [
+   "Bob killed her."
+  ]
+ ],
+ [
+  886,
+  "E04M_168",
+  19,
+  3002769,
+  3048633,
+  [
+   "Bob did it."
+  ]
+ ],
+ [
+  887,
+  "E03_045",
+  1,
+  325017,
+  377496,
+  [
+   "What is it?"
+  ]
+ ],
+ [
+  888,
+  "E03_045",
+  2,
+  516411,
+  657090,
+  [
+   "We've started looking into that case again."
+  ]
+ ],
+ [
+  889,
+  "E03_045",
+  3,
+  711333,
+  821583,
+  [
+   "The task force hasn't changed course, though."
+  ]
+ ],
+ [
+  890,
+  "E03_045",
+  4,
+  821583,
+  956088,
+  [
+   "They're still treating this as a new case"
+  ]
+ ],
+ [
+  891,
+  "E03_045",
+  5,
+  956088,
+  1071630,
+  [
+   "and working to identify a suspect."
+  ]
+ ],
+ [
+  892,
+  "E03_045",
+  6,
+  1099854,
+  1235682,
+  [
+   "It's risky to focus entirely on the past."
+  ]
+ ],
+ [
+  893,
+  "E03_045",
+  7,
+  1235682,
+  1371069,
+  [
+   "So only my team is looking into the old case."
+  ]
+ ],
+ [
+  894,
+  "E03_045",
+  8,
+  1371069,
+  1443834,
+  [
+   "Any leads?"
+  ]
+ ],
+ [
+  895,
+  "E03_045",
+  9,
+  1607445,
+  1723428,
+  [
+   "I can't discuss the investigation."
+  ]
+ ],
+ [
+  896,
+  "E03_045",
+  10,
+  1851759,
+  1973475,
+  [
+   "What about Kazuo Shiozaki's younger son?"
+  ]
+ ],
+ [
+  897,
+  "E03_045",
+  11,
+  1973475,
+  2114154,
+  [
+   "He was the other survivor twenty years ago."
+  ]
+ ],
+ [
+  898,
+  "E03_045",
+  12,
+  2177658,
+  2279529,
+  [
+   "He's not under investigation."
+  ]
+ ],
+ [
+  899,
+  "E03_045",
+  13,
+  2280411,
+  2429469,
+  [
+   "There's no sign he's been in touch with Kazuo."
+  ]
+ ],
+ [
+  900,
+  "E03_045",
+  14,
+  2534868,
+  2645118,
+  [
+   "What are you trying to find out?"
+  ]
+ ],
+ [
+  901,
+  "E03_045",
+  15,
+  2740815,
+  2886786,
+  [
+   "Even if I told you, I doubt you'd understand."
+  ]
+ ],
+ [
+  902,
+  "E14_3_027",
+  1,
+  259749,
+  388080,
+  [
+   "Is Kazuhide still asleep upstairs?"
+  ]
+ ],
+ [
+  903,
+  "E14_3_027",
+  2,
+  388080,
+  515088,
+  [
+   "Yes, he was up late last night."
+  ]
+ ],
+ [
+  904,
+  "E14_3_027",
+  3,
+  573300,
+  646065,
+  [
+   "Honestly!"
+  ]
+ ],
+ [
+  905,
+  "E14_3_027",
+  4,
+  992250,
+  1118376,
+  [
+   "Megumi, hurry up and run that errand!"
+  ]
+ ],
+ [
+  906,
+  "E14_3_027",
+  5,
+  1118376,
+  1185408,
+  [
+   "Sorry, Nao."
+  ]
+ ],
+ [
+  907,
+  "E14_3_027",
+  6,
+  1186290,
+  1253322,
+  [
+   "No, it's fine."
+  ]
+ ],
+ [
+  908,
+  "E14_3_027",
+  7,
+  1262142,
+  1426635,
+  [
+   "By the way, Nao, your twin brother..."
+  ]
+ ],
+ [
+  909,
+  "E14_3_027",
+  8,
+  1431045,
+  1483083,
+  [
+   "What's his name again?"
+  ]
+ ],
+ [
+  910,
+  "E14_3_027",
+  9,
+  1484406,
+  1536444,
+  [
+   "Oh-chan."
+  ]
+ ],
+ [
+  911,
+  "E14_3_027",
+  10,
+  1574370,
+  1686825,
+  [
+   "Oh-chan. You two don't look much alike.",
+   "You think so?"
+  ]
+ ],
+ [
+  912,
+  "E14_3_027",
+  11,
+  1688148,
+  1850877,
+  [
+   "Not one bit. Your personalities are different, too."
+  ]
+ ],
+ [
+  913,
+  "E14_3_027",
+  12,
+  1895418,
+  1989792,
+  [
+   "Who do you take after, I wonder?"
+  ]
+ ],
+ [
+  914,
+  "E14_3_027",
+  13,
+  1989792,
+  2062557,
+  [
+   "You think so?"
+  ]
+ ],
+ [
+  915,
+  "E14_3_027",
+  14,
+  2210292,
+  2271150,
+  [
+   "How's the food?"
+  ]
+ ],
+ [
+  916,
+  "E14_3_027",
+  15,
+  2271150,
+  2321424,
+  [
+   "Delicious."
+  ]
+ ],
+ [
+  917,
+  "E14_3_027",
+  16,
+  2321424,
+  2394189,
+  [
+   "Take your time."
+  ]
+ ],
+ [
+  918,
+  "E14_3_027",
+  17,
+  2473128,
+  2545893,
+  [
+   "Thanks."
+  ]
+ ],
+ [
+  919,
+  "E14_3_027",
+  18,
+  2558241,
+  2604105,
+  [
+   "Sorry."
+  ]
+ ],
+ [
+  920,
+  "E14_3_027",
+  19,
+  2604105,
+  2694951,
+  [
+   "Stay as long as you like."
+  ]
+ ],
+ [
+  921,
+  "E02A_000",
+  1,
+  186543,
+  239022,
+  [
+   "Detectives."
+  ]
+ ],
+ [
+  922,
+  "E02A_000",
+  2,
+  255780,
+  328545,
+  [
+   "Yes. What?"
+  ]
+ ],
+ [
+  923,
+  "E02A_000",
+  3,
+  529200,
+  705600,
+  [
+   "The woman who called two days ago.",
+   "She said she knew who did it."
+  ]
+ ],
+ [
+  924,
+  "E02A_000",
+  4,
+  705600,
+  792036,
+  [
+   "She's at reception."
+  ]
+ ],
+ [
+  925,
+  "E02A_000",
+  5,
+  1292130,
+  1371951,
+  [
+   "Ms. Akiko Nogami?"
+  ]
+ ],
+ [
+  926,
+  "E02A_000",
+  6,
+  1433250,
+  1506015,
+  [
+   "What's wrong?"
+  ]
+ ],
+ [
+  927,
+  "E02A_000",
+  7,
+  1741950,
+  1905120,
+  [
+   "I hear you have information about the case."
+  ]
+ ],
+ [
+  928,
+  "E02A_000",
+  8,
+  2385810,
+  2492532,
+  [
+   "I'll leave this with you."
+  ]
+ ],
+ [
+  929,
+  "E02A_000",
+  9,
+  2623950,
+  2756250,
+  [
+   "You'll see what I mean when you look."
+  ]
+ ],
+ [
+  930,
+  "E02A_000",
+  10,
+  2778300,
+  2851065,
+  [
+   "Excuse me."
+  ]
+ ],
+ [
+  931,
+  "E05_131",
+  1,
+  313551,
+  342657,
+  [
+   "Kusakabe."
+  ]
+ ],
+ [
+  932,
+  "E05_131",
+  2,
+  342657,
+  413217,
+  [
+   "It's Miyoshi."
+  ]
+ ],
+ [
+  933,
+  "E05_131",
+  3,
+  970200,
+  1162035,
+  [
+   "Judging by the position and angle of wounds like these,"
+  ]
+ ],
+ [
+  934,
+  "E05_131",
+  4,
+  1162035,
+  1324764,
+  [
+   "we'd normally conclude that the victim fought back."
+  ]
+ ],
+ [
+  935,
+  "E05_131",
+  5,
+  1337994,
+  1512630,
+  [
+   "In that case, as the victim moves, like this,"
+  ]
+ ],
+ [
+  936,
+  "E05_131",
+  6,
+  1594215,
+  1748565,
+  [
+   "the weapon only touches the body for an instant."
+  ]
+ ],
+ [
+  937,
+  "E05_131",
+  7,
+  1777671,
+  1871163,
+  [
+   "But with this victim,"
+  ]
+ ],
+ [
+  938,
+  "E05_131",
+  8,
+  1894977,
+  2077992,
+  [
+   "the tissue response shows that none of",
+   "these wounds was inflicted in an instant."
+  ]
+ ],
+ [
+  939,
+  "E05_131",
+  9,
+  2077992,
+  2229696,
+  [
+   "Whoever did this took their time with each one."
+  ]
+ ],
+ [
+  940,
+  "E05_131",
+  10,
+  2250864,
+  2350530,
+  [
+   "You mean they cut the victim after death?"
+  ]
+ ],
+ [
+  941,
+  "E05_131",
+  11,
+  2350530,
+  2423736,
+  [
+   "No. While the victim was alive."
+  ]
+ ],
+ [
+  942,
+  "E05_131",
+  12,
+  2423736,
+  2523843,
+  [
+   "All the victims so far?"
+  ]
+ ],
+ [
+  943,
+  "E05_131",
+  13,
+  2616453,
+  2838717,
+  [
+   "I can't be certain, but every",
+   "wound shows the same pattern."
+  ]
+ ],
+ [
+  944,
+  "E05_131",
+  14,
+  2895165,
+  2961315,
+  [
+   "So the killer..."
+  ]
+ ],
+ [
+  945,
+  "E05_131",
+  15,
+  2996595,
+  3189753,
+  [
+   "Yes. The killer restrained the",
+   "victims so they couldn't move"
+  ]
+ ],
+ [
+  946,
+  "E05_131",
+  16,
+  3210921,
+  3309705,
+  [
+   "and deliberately carved these wounds into them."
+  ]
+ ],
+ [
+  947,
+  "E05_131",
+  17,
+  3309705,
+  3403197,
+  [
+   "That's my assessment."
+  ]
+ ],
+ [
+  948,
+  "E11_065",
+  1,
+  458640,
+  555660,
+  [
+   "You can't use that."
+  ]
+ ],
+ [
+  949,
+  "E11_065",
+  2,
+  626220,
+  692370,
+  [
+   "Sorry."
+  ]
+ ],
+ [
+  950,
+  "E11_065",
+  3,
+  1455300,
+  1548792,
+  [
+   "Why am I still alive?"
+  ]
+ ],
+ [
+  951,
+  "E11_065",
+  4,
+  2028600,
+  2078433,
+  [
+   "Excuse me."
+  ]
+ ],
+ [
+  952,
+  "E11_065",
+  5,
+  2345679,
+  2434761,
+  [
+   "One of the detectives on the case twenty years ago"
+  ]
+ ],
+ [
+  953,
+  "E11_065",
+  6,
+  2434761,
+  2568825,
+  [
+   "was a man named Atsushi Kusakabe."
+  ]
+ ],
+ [
+  954,
+  "E11_065",
+  7,
+  2663199,
+  2735964,
+  [
+   "Was he your...?"
+  ]
+ ],
+ [
+  955,
+  "E11_065",
+  8,
+  2737287,
+  2874879,
+  [
+   "He died in an accident last month."
+  ]
+ ],
+ [
+  956,
+  "E11_065",
+  9,
+  3165939,
+  3326904,
+  [
+   "You realized it before I did, didn't you?"
+  ]
+ ],
+ [
+  957,
+  "E11_065",
+  10,
+  3398346,
+  3566367,
+  [
+   "That this was connected to the case twenty years ago."
+  ]
+ ],
+ [
+  958,
+  "E11_065",
+  11,
+  3647070,
+  3693816,
+  [
+   "Let's go."
+  ]
+ ],
+ [
+  959,
+  "E09M_026",
+  1,
+  0,
+  93492,
+  [
+   "Oh, sure, I know him! He's that guy!"
+  ]
+ ],
+ [
+  960,
+  "E09M_026",
+  2,
+  93492,
+  199332,
+  [
+   "You know, always on TV."
+  ]
+ ],
+ [
+  961,
+  "E09M_026",
+  3,
+  199332,
+  257544,
+  [
+   "The old guy with the glasses."
+  ]
+ ],
+ [
+  962,
+  "E09M_026",
+  4,
+  275184,
+  309582,
+  [
+   "His name's..."
+  ]
+ ],
+ [
+  963,
+  "E09M_026",
+  5,
+  356328,
+  447174,
+  [
+   "Hang on. It'll come to me."
+  ]
+ ],
+ [
+  964,
+  "E09M_026",
+  6,
+  489951,
+  642096,
+  [
+   "Take his glasses off and he's the",
+   "spitting image of the guy in that picture."
+  ]
+ ],
+ [
+  965,
+  "E09M_026",
+  7,
+  642096,
+  728091,
+  [
+   "Glasses really change how you look, though."
+  ]
+ ],
+ [
+  966,
+  "E09M_026",
+  8,
+  752346,
+  859068,
+  [
+   "The old man just got glasses too."
+  ]
+ ],
+ [
+  967,
+  "E09M_026",
+  9,
+  870534,
+  972846,
+  [
+   "Not my old man."
+  ]
+ ],
+ [
+  968,
+  "E09M_026",
+  10,
+  972846,
+  1067220,
+  [
+   "I work for a trucking company. I mean the boss."
+  ]
+ ],
+ [
+  969,
+  "E09M_026",
+  11,
+  1083096,
+  1131165,
+  [
+   "We call him the old man."
+  ]
+ ],
+ [
+  970,
+  "E09M_026",
+  12,
+  1152774,
+  1287720,
+  [
+   "Anyway, he took one in the eye in a fight the other day."
+  ]
+ ],
+ [
+  971,
+  "E09M_026",
+  13,
+  1287720,
+  1481319,
+  [
+   "Oh, that's him! The other guy in the fight!"
+  ]
+ ],
+ [
+  972,
+  "E09M_026",
+  14,
+  1502487,
+  1554525,
+  [
+   "The guy in your picture!"
+  ]
+ ],
+ [
+  973,
+  "E09M_026",
+  15,
+  1554525,
+  1726956,
+  [
+   "Told you it'd come to me! See?"
+  ]
+ ],
+ [
+  974,
+  "E09M_026",
+  16,
+  1747242,
+  1901592,
+  [
+   "We were eating miso ramen",
+   "and he started picking a fight."
+  ]
+ ],
+ [
+  975,
+  "E09M_026",
+  17,
+  1901592,
+  2018898,
+  [
+   "What was the name of that ramen place?"
+  ]
+ ],
+ [
+  976,
+  "E09M_026",
+  18,
+  2077992,
+  2203236,
+  [
+   "Something or other on Sangyo Road..."
+  ]
+ ],
+ [
+  977,
+  "E09M_026",
+  19,
+  2227050,
+  2291436,
+  [
+   "Hang on. It'll come to me."
+  ]
+ ],
+ [
+  978,
+  "E09M_026",
+  20,
+  2364642,
+  2509290,
+  [
+   "Oh, yeah! \"Should you be drinking",
+   "beer when you're driving?\""
+  ]
+ ],
+ [
+  979,
+  "E09M_026",
+  21,
+  2509290,
+  2650410,
+  [
+   "That's what he said. None of his damn business!"
+  ]
+ ],
+ [
+  980,
+  "E09M_026",
+  22,
+  2665404,
+  2752722,
+  [
+   "We weren't driving."
+  ]
+ ],
+ [
+  981,
+  "E09M_026",
+  23,
+  2752722,
+  2811816,
+  [
+   "We were eating!"
+  ]
+ ],
+ [
+  982,
+  "E09M_026",
+  24,
+  2811816,
+  2882376,
+  [
+   "Kids these days."
+  ]
+ ],
+ [
+  983,
+  "E09M_026",
+  25,
+  2882376,
+  2938383,
+  [
+   "They won't give you an inch."
+  ]
+ ],
+ [
+  984,
+  "E09M_026",
+  26,
+  2938383,
+  3039813,
+  [
+   "He looked just like the guy in the photo."
+  ]
+ ],
+ [
+  985,
+  "E09M_026",
+  27,
+  3039813,
+  3143889,
+  [
+   "Wait. No."
+  ]
+ ],
+ [
+  986,
+  "E09M_026",
+  28,
+  3191076,
+  3244878,
+  [
+   "No, completely different."
+  ]
+ ],
+ [
+  987,
+  "E09M_026",
+  29,
+  3263400,
+  3369240,
+  [
+   "He was about my age."
+  ]
+ ],
+ [
+  988,
+  "E09M_026",
+  30,
+  3388644,
+  3423042,
+  [
+   "Anyway,"
+  ]
+ ],
+ [
+  989,
+  "E09M_026",
+  31,
+  3423042,
+  3505068,
+  [
+   "he punched the old man in the eye,"
+  ]
+ ],
+ [
+  990,
+  "E09M_026",
+  32,
+  3505068,
+  3586212,
+  [
+   "so the old man had to get glasses."
+  ]
+ ],
+ [
+  991,
+  "E09M_026",
+  33,
+  3600765,
+  3717189,
+  [
+   "Still can't see, apparently."
+  ]
+ ],
+ [
+  992,
+  "E09M_026",
+  34,
+  3802302,
+  3836700,
+  [
+   "Wait a minute."
+  ]
+ ],
+ [
+  993,
+  "E09M_026",
+  35,
+  3845520,
+  3924900,
+  [
+   "Are you guys from TV?"
+  ]
+ ],
+ [
+  994,
+  "E09M_026",
+  36,
+  3965031,
+  4021479,
+  [
+   "I'll help any way I can."
+  ]
+ ],
+ [
+  995,
+  "E09M_026",
+  37,
+  4021479,
+  4055877,
+  [
+   "Yeah."
+  ]
+ ],
+ [
+  996,
+  "E09M_026",
+  38,
+  4132170,
+  4192146,
+  [
+   "But I don't know that guy."
+  ]
+ ],
+ [
+  997,
+  "E09M_044",
+  1,
+  3087,
+  109809,
+  [
+   "Oh, I know! That's the guy, uh..."
+  ]
+ ],
+ [
+  998,
+  "E09M_044",
+  2,
+  130095,
+  190953,
+  [
+   "Wait, wait. It'll come to me."
+  ]
+ ],
+ [
+  999,
+  "E09M_044",
+  3,
+  213003,
+  401751,
+  [
+   "That famous soccer player who",
+   "went to America or somewhere."
+  ]
+ ],
+ [
+  1000,
+  "E09M_044",
+  4,
+  422919,
+  547281,
+  [
+   "There was this guy in his class."
+  ]
+ ],
+ [
+  1001,
+  "E09M_044",
+  5,
+  571095,
+  687519,
+  [
+   "I think that was his name. Huh?"
+  ]
+ ],
+ [
+  1002,
+  "E09M_044",
+  6,
+  717948,
+  839664,
+  [
+   "Speaking of soccer, the final's coming up, right?"
+  ]
+ ],
+ [
+  1003,
+  "E09M_044",
+  7,
+  859068,
+  930510,
+  [
+   "You know the National Stadium?"
+  ]
+ ],
+ [
+  1004,
+  "E09M_044",
+  8,
+  956088,
+  1062810,
+  [
+   "When they expanded it, I hauled in"
+  ]
+ ],
+ [
+  1005,
+  "E09M_044",
+  9,
+  1062810,
+  1131165,
+  [
+   "those prefab huts for the workers."
+  ]
+ ],
+ [
+  1006,
+  "E09M_044",
+  10,
+  1152774,
+  1205694,
+  [
+   "Was the final in Yokohama?"
+  ]
+ ],
+ [
+  1007,
+  "E09M_044",
+  11,
+  1236123,
+  1290366,
+  [
+   "I haven't been to Yokohama."
+  ]
+ ],
+ [
+  1008,
+  "E09M_044",
+  12,
+  1290366,
+  1340640,
+  [
+   "That time,"
+  ]
+ ],
+ [
+  1009,
+  "E09M_044",
+  13,
+  1368864,
+  1432368,
+  [
+   "I went somewhere else."
+  ]
+ ],
+ [
+  1010,
+  "E09M_044",
+  14,
+  1448244,
+  1482642,
+  [
+   "Where was it?"
+  ]
+ ],
+ [
+  1011,
+  "E09M_044",
+  15,
+  1482642,
+  1587600,
+  [
+   "Hang on. It'll come to me."
+  ]
+ ],
+ [
+  1012,
+  "E09M_044",
+  16,
+  1675359,
+  1777230,
+  [
+   "Right! Section D, row eleven, seat C."
+  ]
+ ],
+ [
+  1013,
+  "E09M_044",
+  17,
+  1834119,
+  1909089,
+  [
+   "I carved my name under the seat."
+  ]
+ ],
+ [
+  1014,
+  "E09M_044",
+  18,
+  1909089,
+  1954071,
+  [
+   "Check it out sometime."
+  ]
+ ],
+ [
+  1015,
+  "E09M_044",
+  19,
+  2004345,
+  2044917,
+  [
+   "In the new part."
+  ]
+ ],
+ [
+  1016,
+  "E09M_044",
+  20,
+  2044917,
+  2104011,
+  [
+   "National Stadium."
+  ]
+ ],
+ [
+  1017,
+  "E09M_044",
+  21,
+  2120769,
+  2195739,
+  [
+   "Section D, row eleven, seat C."
+  ]
+ ],
+ [
+  1018,
+  "E09M_044",
+  22,
+  2195739,
+  2257479,
+  [
+   "I'll say it again."
+  ]
+ ],
+ [
+  1019,
+  "E09M_044",
+  23,
+  2257479,
+  2327157,
+  [
+   "Section D, row eleven, seat C."
+  ]
+ ],
+ [
+  1020,
+  "E09M_044",
+  24,
+  2378754,
+  2413152,
+  [
+   "Got that?"
+  ]
+ ],
+ [
+  1021,
+  "E09M_044",
+  25,
+  2429910,
+  2526048,
+  [
+   "I've always had a good memory, if nothing else."
+  ]
+ ],
+ [
+  1022,
+  "E09M_044",
+  26,
+  2545452,
+  2637180,
+  [
+   "Oh! Back then..."
+  ]
+ ],
+ [
+  1023,
+  "E09M_044",
+  27,
+  2660994,
+  2743020,
+  [
+   "The guy who carved his name next to mine!"
+  ]
+ ],
+ [
+  1024,
+  "E09M_044",
+  28,
+  2743020,
+  2779182,
+  [
+   "It's him!"
+  ]
+ ],
+ [
+  1025,
+  "E09M_044",
+  29,
+  2825928,
+  2900016,
+  [
+   "Told you it'd come to me!"
+  ]
+ ],
+ [
+  1026,
+  "E09M_044",
+  30,
+  2928681,
+  2968371,
+  [
+   "See? I remembered!"
+  ]
+ ],
+ [
+  1027,
+  "E09M_044",
+  31,
+  3003651,
+  3094497,
+  [
+   "What was his name again?"
+  ]
+ ],
+ [
+  1028,
+  "E09M_044",
+  32,
+  3094497,
+  3128895,
+  [
+   "Right."
+  ]
+ ],
+ [
+  1029,
+  "E09M_044",
+  33,
+  3157119,
+  3191517,
+  [
+   "Shiozaki."
+  ]
+ ],
+ [
+  1030,
+  "E09M_044",
+  34,
+  3292947,
+  3333519,
+  [
+   "No, way off."
+  ]
+ ],
+ [
+  1031,
+  "E09M_044",
+  35,
+  3438477,
+  3534615,
+  [
+   "Even I can read the first character in Shiozaki."
+  ]
+ ],
+ [
+  1032,
+  "E09M_044",
+  36,
+  3534615,
+  3597237,
+  [
+   "I couldn't read his name."
+  ]
+ ],
+ [
+  1033,
+  "E09M_044",
+  37,
+  3656772,
+  3730860,
+  [
+   "My name,"
+  ]
+ ],
+ [
+  1034,
+  "E09M_044",
+  38,
+  3774519,
+  3832731,
+  [
+   "for what it's worth, is Yabe."
+  ]
+ ],
+ [
+  1035,
+  "E09M_044",
+  39,
+  3875949,
+  3942099,
+  [
+   "You guys looking for somebody?"
+  ]
+ ],
+ [
+  1036,
+  "E09M_044",
+  40,
+  4005603,
+  4061169,
+  [
+   "I could help,"
+  ]
+ ],
+ [
+  1037,
+  "E09M_044",
+  41,
+  4082337,
+  4133493,
+  [
+   "but I can't say too much."
+  ]
+ ],
+ [
+  1038,
+  "E09M_044",
+  42,
+  4150251,
+  4230513,
+  [
+   "Don't want to get my friends in trouble."
+  ]
+ ],
+ [
+  1039,
+  "E09M_044",
+  43,
+  4230513,
+  4380453,
+  [
+   "Anyway, I don't know Shiozaki."
+  ]
+ ],
+ [
+  1040,
+  "E09M_044",
+  44,
+  4383099,
+  4417497,
+  [
+   "Yeah."
+  ]
+ ],
+ [
+  1041,
+  "EEP_001",
+  1,
+  414540,
+  494361,
+  [
+   "Should you be up?"
+  ]
+ ],
+ [
+  1042,
+  "EEP_001",
+  2,
+  533610,
+  701190,
+  [
+   "I called a few times, but you were always asleep."
+  ]
+ ],
+ [
+  1043,
+  "EEP_001",
+  3,
+  705600,
+  819378,
+  [
+   "Oh, I'll go tell Dr. Keiko."
+  ]
+ ],
+ [
+  1044,
+  "EEP_001",
+  4,
+  1631700,
+  1775907,
+  [
+   "There's something I want to ask you."
+  ]
+ ],
+ [
+  1045,
+  "EEP_001",
+  5,
+  2249100,
+  2393307,
+  [
+   "Why was I the only one who survived?"
+  ]
+ ],
+ [
+  1046,
+  "EEP_001",
+  6,
+  2606310,
+  2760660,
+  [
+   "I still don't understand why I'm alive."
+  ]
+ ],
+ [
+  1047,
+  "EEP_001",
+  7,
+  3483900,
+  3600765,
+  [
+   "Now I'm less sure than ever."
+  ]
+ ],
+ [
+  1048,
+  "EEP_001",
+  8,
+  3969000,
+  4197879,
+  [
+   "Did you figure out what kind of",
+   "person Kiyotake Kusakabe was?"
+  ]
+ ],
+ [
+  1049,
+  "E07_094",
+  1,
+  1752975,
+  2061675,
+  [
+   "I found it in my father's study. Even after he",
+   "retired, he kept looking for Kazuo Shiozaki."
+  ]
+ ],
+ [
+  1050,
+  "E07_094",
+  2,
+  2633652,
+  2716119,
+  [
+   "It hasn't been erased."
+  ]
+ ],
+ [
+  1051,
+  "E07_094",
+  3,
+  3074211,
+  3382911,
+  [
+   "Excuse me. We're looking for a man named Kazuo",
+   "Shiozaki. Does he have any connection to this place?"
+  ]
+ ],
+ [
+  1052,
+  "E07_094",
+  4,
+  3463173,
+  3739680,
+  [
+   "He doesn't work here, but the name",
+   "rings a bell. Why not ask the customers?"
+  ]
+ ],
+ [
+  1053,
+  "E14_4_000",
+  1,
+  1463679,
+  1631700,
+  [
+   "Megumi Shiozaki drank this before she died."
+  ]
+ ],
+ [
+  1054,
+  "E14_4_000",
+  2,
+  3081267,
+  3128013,
+  [
+   "Kusakabe."
+  ]
+ ],
+ [
+  1055,
+  "E14_4_000",
+  3,
+  3285450,
+  3435831,
+  [
+   "He's back in the vacant building",
+   "in Kawasaki he left last month."
+  ]
+ ],
+ [
+  1056,
+  "E14_4_000",
+  4,
+  3435831,
+  3559752,
+  [
+   "I think something's happening."
+  ]
+ ],
+ [
+  1057,
+  "E14_4_000",
+  5,
+  3588417,
+  3705282,
+  [
+   "Got it. I'll be right there."
+  ]
+ ],
+ [
+  1058,
+  "E10_057",
+  1,
+  1014300,
+  1087065,
+  [
+   "Kusakabe."
+  ]
+ ],
+ [
+  1059,
+  "E10_057",
+  2,
+  1622880,
+  1711080,
+  [
+   "I'll be right there."
+  ]
+ ],
+ [
+  1060,
+  "E10_057",
+  3,
+  2059470,
+  2132235,
+  [
+   "Yes?"
+  ]
+ ],
+ [
+  1061,
+  "E10_057",
+  4,
+  2354940,
+  2427705,
+  [
+   "Where are you?"
+  ]
+ ],
+ [
+  1062,
+  "E10_057",
+  5,
+  2646000,
+  2796822,
+  [
+   "Wait. Stay right there. I'm on my way."
+  ]
+ ],
+ [
+  1063,
+  "E14_5_021",
+  1,
+  123039,
+  184779,
+  [
+   "Give his mind a push..."
+  ]
+ ],
+ [
+  1064,
+  "E14_5_021",
+  2,
+  184779,
+  398223,
+  [
+   "I'm Itakura. I've just been assigned",
+   "to Machiya Police Station."
+  ]
+ ],
+ [
+  1065,
+  "E14_5_021",
+  3,
+  451143,
+  545517,
+  [
+   "Keiichi Mukai, Machiya Detective Division."
+  ]
+ ],
+ [
+  1066,
+  "E14_5_021",
+  4,
+  555660,
+  642978,
+  [
+   "I've never worked with headquarters before."
+  ]
+ ],
+ [
+  1067,
+  "E14_5_021",
+  5,
+  642978,
+  717066,
+  [
+   "I've just joined Traffic."
+  ]
+ ],
+ [
+  1068,
+  "E14_5_021",
+  6,
+  717066,
+  788508,
+  [
+   "I'm Natsumi Kato."
+  ]
+ ],
+ [
+  1069,
+  "E14_5_021",
+  7,
+  788508,
+  882441,
+  [
+   "Nice to meet you."
+  ]
+ ],
+ [
+  1070,
+  "E14_5_021",
+  8,
+  882441,
+  968877,
+  [
+   "Wait a minute."
+  ]
+ ],
+ [
+  1071,
+  "E14_5_021",
+  9,
+  968877,
+  1150128,
+  [
+   "You mean the old case in our district..."
+  ]
+ ],
+ [
+  1072,
+  "E14_5_021",
+  10,
+  1166886,
+  1291248,
+  [
+   "The killer's copying it and there'll be more victims?"
+  ]
+ ],
+ [
+  1073,
+  "E14_5_021",
+  11,
+  1503810,
+  1733571,
+  [
+   "I hope you solve it soon. Having you back",
+   "at Machiya feels like three years ago."
+  ]
+ ],
+ [
+  1074,
+  "E14_5_021",
+  12,
+  1767087,
+  1874250,
+  [
+   "Two in a week!"
+  ]
+ ],
+ [
+  1075,
+  "E14_5_021",
+  13,
+  1874250,
+  1985382,
+  [
+   "The baby from the park..."
+  ]
+ ],
+ [
+  1076,
+  "E14_5_021",
+  14,
+  2004786,
+  2144142,
+  [
+   "No injuries. Not as weak as we thought. Doing fine now."
+  ]
+ ],
+ [
+  1077,
+  "E14_5_021",
+  15,
+  2152080,
+  2217348,
+  [
+   "Did you watch it?"
+  ]
+ ],
+ [
+  1078,
+  "E14_5_021",
+  16,
+  2219112,
+  2338182,
+  [
+   "None of the three victims was",
+   "the type to make enemies."
+  ]
+ ],
+ [
+  1079,
+  "E14_5_021",
+  17,
+  2342592,
+  2415798,
+  [
+   "A young woman called just now."
+  ]
+ ],
+ [
+  1080,
+  "E14_5_021",
+  18,
+  2421090,
+  2481066,
+  [
+   "I happened to pick up."
+  ]
+ ],
+ [
+  1081,
+  "E14_5_021",
+  19,
+  2512818,
+  2571030,
+  [
+   "She said she knew the killer."
+  ]
+ ],
+ [
+  1082,
+  "E14_5_021",
+  20,
+  2571912,
+  2653056,
+  [
+   "Nobody here would do that."
+  ]
+ ],
+ [
+  1083,
+  "E14_5_021",
+  21,
+  2662758,
+  2931768,
+  [
+   "That's no human. That's a monster!"
+  ]
+ ],
+ [
+  1084,
+  "E14_5_021",
+  22,
+  2994831,
+  3099789,
+  [
+   "How do you do? I'm Ishimori."
+  ]
+ ],
+ [
+  1085,
+  "E14_5_021",
+  23,
+  3111696,
+  3214008,
+  [
+   "My hobby's making trouble for Dad."
+  ]
+ ],
+ [
+  1086,
+  "E14_5_021",
+  24,
+  3437154,
+  3529323,
+  [
+   "Didn't you quit smoking?"
+  ]
+ ],
+ [
+  1087,
+  "E14_5_021",
+  25,
+  3646629,
+  3762171,
+  [
+   "You made the connection to the old case first."
+  ]
+ ],
+ [
+  1088,
+  "E14_5_021",
+  26,
+  3762171,
+  3830526,
+  [
+   "We started investigating ages ago."
+  ]
+ ],
+ [
+  1089,
+  "E14_5_021",
+  27,
+  3830526,
+  4111884,
+  [
+   "Die."
+  ]
+ ],
+ [
+  1090,
+  "E14_5_021",
+  28,
+  4226544,
+  4260942,
+  [
+   "I see."
+  ]
+ ],
+ [
+  1091,
+  "E14_5_021",
+  29,
+  4260942,
+  4402062,
+  [
+   "So you're Kusakabe's boy."
+  ]
+ ],
+ [
+  1092,
+  "E14_5_021",
+  30,
+  4678569,
+  4797639,
+  [
+   "Kazuo Shiozaki coached the Arakawa Hibari Giants,"
+  ]
+ ],
+ [
+  1093,
+  "E14_5_021",
+  31,
+  4797639,
+  4891131,
+  [
+   "a kids' baseball team."
+  ]
+ ],
+ [
+  1094,
+  "E14_5_021",
+  32,
+  4891131,
+  5093550,
+  [
+   "I was driving the restaurant's van, going nowhere."
+  ]
+ ],
+ [
+  1095,
+  "E14_5_021",
+  33,
+  5182191,
+  5241285,
+  [
+   "I should've killed you."
+  ]
+ ],
+ [
+  1096,
+  "E06_288",
+  1,
+  227556,
+  280035,
+  [
+   "I'm Nogami."
+  ]
+ ],
+ [
+  1097,
+  "E06_288",
+  2,
+  364707,
+  411453,
+  [
+   "Shiozaki."
+  ]
+ ],
+ [
+  1098,
+  "E06_288",
+  3,
+  636804,
+  818496,
+  [
+   "I didn't find out about the case until I turned eighteen."
+  ]
+ ],
+ [
+  1099,
+  "E06_288",
+  4,
+  1047375,
+  1263465,
+  [
+   "It took me a long time to accept",
+   "that my parents were dead."
+  ]
+ ],
+ [
+  1100,
+  "E06_288",
+  5,
+  1550115,
+  1670508,
+  [
+   "We just happened to be there."
+  ]
+ ],
+ [
+  1101,
+  "E06_288",
+  6,
+  1682856,
+  1759149,
+  [
+   "We were unlucky."
+  ]
+ ],
+ [
+  1102,
+  "E06_288",
+  7,
+  1852641,
+  2006991,
+  [
+   "That's what I forced myself to believe."
+  ]
+ ],
+ [
+  1103,
+  "E06_288",
+  8,
+  2344797,
+  2549862,
+  [
+   "But there's one thing I just can't get out of my head."
+  ]
+ ],
+ [
+  1104,
+  "E06_288",
+  9,
+  2817108,
+  2900016,
+  [
+   "Why did I survive?"
+  ]
+ ],
+ [
+  1105,
+  "E06_288",
+  10,
+  3261636,
+  3349836,
+  [
+   "Because you were a baby?"
+  ]
+ ],
+ [
+  1106,
+  "E06_288",
+  11,
+  3584889,
+  3678822,
+  [
+   "That's what everyone says."
+  ]
+ ],
+ [
+  1107,
+  "E06_288",
+  12,
+  3719835,
+  3802743,
+  [
+   "But if that's true,"
+  ]
+ ],
+ [
+  1108,
+  "E06_288",
+  13,
+  3829203,
+  3984435,
+  [
+   "why go out of your way to slash a baby's hand?"
+  ]
+ ],
+ [
+  1109,
+  "E06_288",
+  14,
+  4085424,
+  4157307,
+  [
+   "It makes no sense."
+  ]
+ ],
+ [
+  1110,
+  "E06_288",
+  15,
+  4207140,
+  4351347,
+  [
+   "My parents died. I'm the only one left."
+  ]
+ ],
+ [
+  1111,
+  "E06_288",
+  16,
+  4443957,
+  4537449,
+  [
+   "Why didn't he kill me?"
+  ]
+ ],
+ [
+  1112,
+  "E06_288",
+  17,
+  4603158,
+  4709880,
+  [
+   "There had to be a reason."
+  ]
+ ],
+ [
+  1113,
+  "E06_288",
+  18,
+  4777794,
+  4857615,
+  [
+   "Do you know anything?"
+  ]
+ ],
+ [
+  1114,
+  "E06_288",
+  19,
+  4882311,
+  5003586,
+  [
+   "Even the smallest detail would help."
+  ]
+ ],
+ [
+  1115,
+  "E06_288",
+  20,
+  5058711,
+  5141178,
+  [
+   "I don't know anything."
+  ]
+ ],
+ [
+  1116,
+  "E06_288",
+  21,
+  5214825,
+  5373585,
+  [
+   "I've forgotten what happened twenty years ago."
+  ]
+ ],
+ [
+  1117,
+  "E01_127",
+  1,
+  100548,
+  292824,
+  [
+   "In Tokyo's Arakawa Ward, a series of",
+   "kidnappings, murders and dumped bodies"
+  ]
+ ],
+ [
+  1118,
+  "E01_127",
+  2,
+  292824,
+  469224,
+  [
+   "has left police without a lead on a suspect for a month."
+  ]
+ ],
+ [
+  1119,
+  "E01_127",
+  3,
+  479367,
+  649593,
+  [
+   "The task force appealed to the public today."
+  ]
+ ],
+ [
+  1120,
+  "E01_127",
+  4,
+  649593,
+  856422,
+  [
+   "They fear the same person has",
+   "abducted a high school girl in Tokyo."
+  ]
+ ],
+ [
+  1121,
+  "E01_127",
+  5,
+  875385,
+  1095885,
+  [
+   "The missing girl lives in Arakawa and is the",
+   "eldest daughter of restaurant chain owner"
+  ]
+ ],
+ [
+  1122,
+  "E01_127",
+  6,
+  1095885,
+  1244943,
+  [
+   "Kohei Tachibana. Her name is",
+   "Yumi Tachibana. She's sixteen."
+  ]
+ ],
+ [
+  1123,
+  "E01_127",
+  7,
+  1244943,
+  1411641,
+  [
+   "Yumi disappeared on her way home",
+   "from school yesterday evening."
+  ]
+ ],
+ [
+  1124,
+  "E01_127",
+  8,
+  1411641,
+  1521891,
+  [
+   "Her family reported her missing."
+  ]
+ ],
+ [
+  1125,
+  "E01_127",
+  9,
+  1548351,
+  1647135,
+  [
+   "It began on the morning of the seventh last month,"
+  ]
+ ],
+ [
+  1126,
+  "E01_127",
+  10,
+  1647135,
+  1809423,
+  [
+   "in Nishi-Nippori, Arakawa Ward, at the",
+   "headquarters of kitchenware manufacturer"
+  ]
+ ],
+ [
+  1127,
+  "E01_127",
+  11,
+  1809423,
+  2027277,
+  [
+   "Iwata. The first victim was found in",
+   "the ground-floor display window..."
+  ]
+ ],
+ [
+  1128,
+  "E01_127",
+  12,
+  2094750,
+  2262771,
+  [
+   "Excuse me. Sorry. Kusakabe, Metropolitan Police."
+  ]
+ ],
+ [
+  1129,
+  "E01_127",
+  13,
+  3524031,
+  3595473,
+  [
+   "God, that's awful."
+  ]
+ ],
+ [
+  1130,
+  "E01_127",
+  14,
+  3624579,
+  3760407,
+  [
+   "The victim was Miyako Nakamura, age 44."
+  ]
+ ],
+ [
+  1131,
+  "E01_127",
+  15,
+  3805389,
+  3954447,
+  [
+   "Address, 9-16-24 Arakawa, Arakawa Ward."
+  ]
+ ],
+ [
+  1132,
+  "E01_127",
+  16,
+  3954447,
+  4074840,
+  [
+   "Occupation, restaurant owner."
+  ]
+ ],
+ [
+  1133,
+  "E01_127",
+  17,
+  4151133,
+  4294458,
+  [
+   "According to her husband, Yasutaka Nakamura,"
+  ]
+ ],
+ [
+  1134,
+  "E01_127",
+  18,
+  4299309,
+  4479237,
+  [
+   "on the morning of June 6, the",
+   "day before her body was found,"
+  ]
+ ],
+ [
+  1135,
+  "E01_127",
+  19,
+  4479237,
+  4589487,
+  [
+   "he returned from buying supplies"
+  ]
+ ],
+ [
+  1136,
+  "E01_127",
+  20,
+  4596543,
+  4719141,
+  [
+   "to find the restaurant half cleaned"
+  ]
+ ],
+ [
+  1137,
+  "E01_127",
+  21,
+  4753539,
+  4888485,
+  [
+   "and no sign of his wife, Miyako Nakamura."
+  ]
+ ],
+ [
+  1138,
+  "E01_127",
+  22,
+  4915386,
+  5093991,
+  [
+   "He looked everywhere he could",
+   "think of but couldn't find her."
+  ]
+ ],
+ [
+  1139,
+  "E01_127",
+  23,
+  5093991,
+  5232024,
+  [
+   "He knew of no reason for her to disappear."
+  ]
+ ],
+ [
+  1140,
+  "E01_127",
+  24,
+  5233788,
+  5415039,
+  [
+   "By five that evening, he'd filed",
+   "a missing persons report."
+  ]
+ ],
+ [
+  1141,
+  "E01_127",
+  25,
+  5415039,
+  5576886,
+  [
+   "There's no sign the perpetrator",
+   "tried to contact the victim's family."
+  ]
+ ],
+ [
+  1142,
+  "E01_127",
+  26,
+  5576886,
+  5690664,
+  [
+   "The motive remains unclear."
+  ]
+ ],
+ [
+  1143,
+  "E01_127",
+  27,
+  5781510,
+  5877648,
+  [
+   "In light of these circumstances,"
+  ]
+ ],
+ [
+  1144,
+  "E01_127",
+  28,
+  5877648,
+  6018768,
+  [
+   "we're treating this as a kidnapping and murder."
+  ]
+ ],
+ [
+  1145,
+  "E01_127",
+  29,
+  6018768,
+  6062868,
+  [
+   "The car?"
+  ]
+ ],
+ [
+  1146,
+  "E01_127",
+  30,
+  6145335,
+  6218100,
+  [
+   "It's ready."
+  ]
+ ],
+ [
+  1147,
+  "E01_127",
+  31,
+  6392736,
+  6495930,
+  [
+   "But what's going on at this hour?"
+  ]
+ ],
+ [
+  1148,
+  "E01_127",
+  32,
+  6495930,
+  6572223,
+  [
+   "What time is it?"
+  ]
+ ],
+ [
+  1149,
+  "E01_127",
+  33,
+  6575751,
+  6658659,
+  [
+   "Just before three."
+  ]
+ ],
+ [
+  1150,
+  "E01_127",
+  34,
+  6749946,
+  6860196,
+  [
+   "That's when the body was dumped."
+  ]
+ ],
+ [
+  1151,
+  "E01_127",
+  35,
+  6884451,
+  7075404,
+  [
+   "Seeing the scene at that hour might",
+   "tell us what the killer was thinking."
+  ]
+ ],
+ [
+  1152,
+  "E01_127",
+  36,
+  7075404,
+  7108038,
+  [
+   "I see."
+  ]
+ ],
+ [
+  1153,
+  "E01_127",
+  37,
+  7108038,
+  7145082,
+  [
+   "Let's go."
+  ]
+ ],
+ [
+  1154,
+  "E01_127",
+  38,
+  7145082,
+  7167132,
+  [
+   "Right."
+  ]
+ ],
+ [
+  1155,
+  "E01_127",
+  39,
+  7167132,
+  7216965,
+  [
+   "Thank you."
+  ]
+ ],
+ [
+  1156,
+  "E09M_079",
+  1,
+  11466,
+  241227,
+  [
+   "Speaking of which, a buddy of mine just moved."
+  ]
+ ],
+ [
+  1157,
+  "E09M_079",
+  2,
+  286209,
+  469665,
+  [
+   "Wooden apartment building. Rent's about 22,000 yen."
+  ]
+ ],
+ [
+  1158,
+  "E09M_079",
+  3,
+  520380,
+  730737,
+  [
+   "One night he came home drunk around three."
+  ]
+ ],
+ [
+  1159,
+  "E09M_079",
+  4,
+  775278,
+  1068543,
+  [
+   "After a while he heard someone talking next door."
+  ]
+ ],
+ [
+  1160,
+  "E09M_079",
+  5,
+  1143954,
+  1524537,
+  [
+   "A woman's voice, real low.",
+   "Muttering away to somebody."
+  ]
+ ],
+ [
+  1161,
+  "E09M_079",
+  6,
+  1524537,
+  1843821,
+  [
+   "He banged on the wall and yelled, \"Shut up!\""
+  ]
+ ],
+ [
+  1162,
+  "E09M_079",
+  7,
+  1843821,
+  2087253,
+  [
+   "The voice cut off just like that."
+  ]
+ ],
+ [
+  1163,
+  "E09M_079",
+  8,
+  2087253,
+  2212497,
+  [
+   "Dead silence."
+  ]
+ ],
+ [
+  1164,
+  "E09M_079",
+  9,
+  2282175,
+  2342151,
+  [
+   "Then he thought about it."
+  ]
+ ],
+ [
+  1165,
+  "E09M_079",
+  10,
+  2379195,
+  2531781,
+  [
+   "That place next door had been empty for ages."
+  ]
+ ],
+ [
+  1166,
+  "E09M_079",
+  11,
+  2531781,
+  2672019,
+  [
+   "Nobody should've been there."
+  ]
+ ],
+ [
+  1167,
+  "E09M_079",
+  12,
+  2672019,
+  2908836,
+  [
+   "He was wondering if somebody'd moved in"
+  ]
+ ],
+ [
+  1168,
+  "E09M_079",
+  13,
+  2989539,
+  3053043,
+  [
+   "when he heard that voice again."
+  ]
+ ],
+ [
+  1169,
+  "E09M_079",
+  14,
+  3113460,
+  3154914,
+  [
+   "A woman's voice."
+  ]
+ ],
+ [
+  1170,
+  "E09M_079",
+  15,
+  3219300,
+  3381147,
+  [
+   "Like she was arguing with someone."
+  ]
+ ],
+ [
+  1171,
+  "E09M_079",
+  16,
+  3381147,
+  3517416,
+  [
+   "Mutter, mutter, mutter."
+  ]
+ ],
+ [
+  1172,
+  "E09M_079",
+  17,
+  3578715,
+  3674853,
+  [
+   "He couldn't make out a single word."
+  ]
+ ],
+ [
+  1173,
+  "E09M_079",
+  18,
+  3752469,
+  3916962,
+  [
+   "So he went over to the door."
+  ]
+ ],
+ [
+  1174,
+  "E09M_079",
+  19,
+  3916962,
+  4226103,
+  [
+   "It was open a crack, maybe two centimeters."
+  ]
+ ],
+ [
+  1175,
+  "E09M_079",
+  20,
+  4294017,
+  4372074,
+  [
+   "That's where the voice was coming from."
+  ]
+ ],
+ [
+  1176,
+  "E09M_079",
+  21,
+  4436901,
+  4722669,
+  [
+   "He worked up the nerve to peek through."
+  ]
+ ],
+ [
+  1177,
+  "E09M_079",
+  22,
+  4767210,
+  4880988,
+  [
+   "Pitch black. Couldn't see a thing."
+  ]
+ ],
+ [
+  1178,
+  "E09M_079",
+  23,
+  4952871,
+  5018139,
+  [
+   "Then his eyes adjusted."
+  ]
+ ],
+ [
+  1179,
+  "E09M_079",
+  24,
+  5092668,
+  5272596,
+  [
+   "He looked closer, and there she was."
+  ]
+ ],
+ [
+  1180,
+  "E09M_079",
+  25,
+  5559687,
+  5729031,
+  [
+   "Sitting there, still as death."
+  ]
+ ],
+ [
+  1181,
+  "E09M_079",
+  26,
+  5729031,
+  6215895,
+  [
+   "His skin crawled. He couldn't move."
+  ]
+ ],
+ [
+  1182,
+  "E09M_079",
+  27,
+  6264405,
+  6519744,
+  [
+   "Then he noticed her mouth was moving."
+  ]
+ ],
+ [
+  1183,
+  "E09M_079",
+  28,
+  6581925,
+  6632199,
+  [
+   "She was eating something."
+  ]
+ ],
+ [
+  1184,
+  "E09M_079",
+  29,
+  6632199,
+  6823152,
+  [
+   "There were wings sticking out of her mouth,"
+  ]
+ ],
+ [
+  1185,
+  "E09M_079",
+  30,
+  6839028,
+  7020720,
+  [
+   "and the tail was twitching."
+  ]
+ ],
+ [
+  1186,
+  "E09M_079",
+  31,
+  7104510,
+  7189623,
+  [
+   "It was a moth."
+  ]
+ ],
+ [
+  1187,
+  "E09M_079",
+  32,
+  7192269,
+  7323687,
+  [
+   "It was still alive!"
+  ]
+ ],
+ [
+  1188,
+  "E09M_079",
+  33,
+  7444962,
+  7545069,
+  [
+   "Guess what happened next."
+  ]
+ ],
+ [
+  1189,
+  "E09M_079",
+  34,
+  7648704,
+  7690158,
+  [
+   "I don't know either!"
+  ]
+ ],
+ [
+  1190,
+  "E09M_079",
+  35,
+  7764246,
+  7803936,
+  [
+   "My buddy..."
+  ]
+ ],
+ [
+  1191,
+  "E09M_079",
+  36,
+  7823340,
+  7964019,
+  [
+   "He screamed and ran like hell!"
+  ]
+ ],
+ [
+  1192,
+  "E09M_079",
+  37,
+  7993125,
+  8094555,
+  [
+   "Scary, right? Isn't that scary as hell?"
+  ]
+ ],
+ [
+  1193,
+  "E09M_079",
+  38,
+  8126307,
+  8242731,
+  [
+   "So what are you, reporters for some weekly?"
+  ]
+ ],
+ [
+  1194,
+  "E09M_079",
+  39,
+  8266545,
+  8350776,
+  [
+   "You want to know which apartment building?"
+  ]
+ ],
+ [
+  1195,
+  "E09M_079",
+  40,
+  8353863,
+  8390025,
+  [
+   "Hang on."
+  ]
+ ],
+ [
+  1196,
+  "E09M_079",
+  41,
+  8395317,
+  8439417,
+  [
+   "It'll come to me."
+  ]
+ ],
+ [
+  1197,
+  "E09M_079",
+  42,
+  8466759,
+  8501157,
+  [
+   "Let's see..."
+  ]
+ ],
+ [
+  1198,
+  "E09M_079",
+  43,
+  8510859,
+  8545257,
+  [
+   "Oh!"
+  ]
+ ],
+ [
+  1199,
+  "E09M_079",
+  44,
+  8588034,
+  8622432,
+  [
+   "Where's my ramen?"
+  ]
+ ],
+ [
+  1200,
+  "E02A_169",
+  1,
+  504063,
+  538461,
+  [
+   "I'm sure of it."
+  ]
+ ],
+ [
+  1201,
+  "E02A_169",
+  2,
+  538461,
+  609021,
+  [
+   "A psychopath."
+  ]
+ ],
+ [
+  1202,
+  "E02A_169",
+  3,
+  1675359,
+  1871163,
+  [
+   "The killer's trying to recreate",
+   "what happened twenty years ago."
+  ]
+ ],
+ [
+  1203,
+  "E02A_169",
+  4,
+  1872486,
+  1935990,
+  [
+   "I'm sure of it."
+  ]
+ ],
+ [
+  1204,
+  "E02A_169",
+  5,
+  2089017,
+  2159136,
+  [
+   "Why recreate it?"
+  ]
+ ],
+ [
+  1205,
+  "E02A_169",
+  6,
+  2246895,
+  2382723,
+  [
+   "Why don't you catch him and ask him?"
+  ]
+ ],
+ [
+  1206,
+  "E02A_169",
+  7,
+  2435643,
+  2468718,
+  [
+   "Him?"
+  ]
+ ],
+ [
+  1207,
+  "E02A_169",
+  8,
+  2574558,
+  2749194,
+  [
+   "Kazuo Shiozaki. He vanished twenty years ago."
+  ]
+ ],
+ [
+  1208,
+  "E02A_169",
+  9,
+  2903544,
+  3019086,
+  [
+   "Does Kazuo Shiozaki have a motive?"
+  ]
+ ],
+ [
+  1209,
+  "E02A_169",
+  10,
+  3019086,
+  3109050,
+  [
+   "He doesn't need one."
+  ]
+ ],
+ [
+  1210,
+  "E02A_169",
+  11,
+  3240909,
+  3367917,
+  [
+   "Kazuo Shiozaki is a psychopath."
+  ]
+ ],
+ [
+  1211,
+  "E02A_169",
+  12,
+  3369681,
+  3442446,
+  [
+   "A psychopath?"
+  ]
+ ],
+ [
+  1212,
+  "E02A_169",
+  13,
+  3455676,
+  3552255,
+  [
+   "To get what they want,"
+  ]
+ ],
+ [
+  1213,
+  "E02A_169",
+  14,
+  3640896,
+  3714984,
+  [
+   "they'll break society's rules"
+  ]
+ ],
+ [
+  1214,
+  "E02A_169",
+  15,
+  3714984,
+  3852576,
+  [
+   "or betray people without a second thought."
+  ]
+ ],
+ [
+  1215,
+  "E02A_169",
+  16,
+  3908142,
+  4076163,
+  [
+   "Some will even kill just to suit themselves"
+  ]
+ ],
+ [
+  1216,
+  "E02A_169",
+  17,
+  4076604,
+  4180239,
+  [
+   "and feel nothing at all."
+  ]
+ ],
+ [
+  1217,
+  "E02A_169",
+  18,
+  4323123,
+  4476591,
+  [
+   "They have no conscience to trouble them."
+  ]
+ ],
+ [
+  1218,
+  "E02A_169",
+  19,
+  4640643,
+  4762359,
+  [
+   "In my experience, people like that"
+  ]
+ ],
+ [
+  1219,
+  "E02A_169",
+  20,
+  4762359,
+  4899069,
+  [
+   "don't usually go to such lengths to kill."
+  ]
+ ],
+ [
+  1220,
+  "E02A_169",
+  21,
+  4923324,
+  4995207,
+  [
+   "What do you think?"
+  ]
+ ],
+ [
+  1221,
+  "E02A_169",
+  22,
+  5124861,
+  5257161,
+  [
+   "There's something else you may not know."
+  ]
+ ],
+ [
+  1222,
+  "E02A_169",
+  23,
+  5288031,
+  5445909,
+  [
+   "The baby we rescued didn't have a scratch."
+  ]
+ ],
+ [
+  1223,
+  "E02A_169",
+  24,
+  5543811,
+  5755932,
+  [
+   "Twenty years ago, the baby",
+   "had a cut on the palm, right?"
+  ]
+ ],
+ [
+  1224,
+  "E02A_169",
+  25,
+  5826051,
+  6005097,
+  [
+   "We checked this baby all over. No cuts anywhere."
+  ]
+ ],
+ [
+  1225,
+  "E02A_169",
+  26,
+  6282927,
+  6390531,
+  [
+   "Maybe something got in the way."
+  ]
+ ],
+ [
+  1226,
+  "E02A_169",
+  27,
+  6497253,
+  6555024,
+  [
+   "You think so?"
+  ]
+ ],
+ [
+  1227,
+  "E02A_169",
+  28,
+  6648516,
+  6822270,
+  [
+   "If you compare this case with the one twenty years ago,"
+  ]
+ ],
+ [
+  1228,
+  "E02A_169",
+  29,
+  6867252,
+  7070994,
+  [
+   "wouldn't most people say the",
+   "killers are entirely different types?"
+  ]
+ ],
+ [
+  1229,
+  "E02A_169",
+  30,
+  7198884,
+  7256655,
+  [
+   "You're right."
+  ]
+ ],
+ [
+  1230,
+  "E02A_169",
+  31,
+  7341327,
+  7456869,
+  [
+   "I don't know what's wrong with me."
+  ]
+ ],
+ [
+  1231,
+  "E02A_169",
+  32,
+  7897428,
+  8011206,
+  [
+   "It's just a feeling I have."
+  ]
+ ],
+ [
+  1232,
+  "E02A_169",
+  33,
+  8158059,
+  8230824,
+  [
+   "Why?"
+  ]
+ ],
+ [
+  1233,
+  "E02A_169",
+  34,
+  8504244,
+  8640072,
+  [
+   "Why are you so fixated on that old case?"
+  ]
+ ],
+ [
+  1234,
+  "E02A_169",
+  35,
+  8948772,
+  9092979,
+  [
+   "Because I was the baby who survived."
+  ]
+ ],
+ [
+  1235,
+  "EMK0_000",
+  1,
+  859950,
+  948150,
+  [
+   "A fish!"
+  ]
+ ],
+ [
+  1236,
+  "EMK0_000",
+  2,
+  952560,
+  1058400,
+  [
+   "The fish ate it."
+  ]
+ ],
+ [
+  1237,
+  "EMK0_000",
+  3,
+  1296540,
+  1384740,
+  [
+   "Ready... Action!"
+  ]
+ ],
+ [
+  1238,
+  "EMK0_000",
+  4,
+  3713220,
+  3898440,
+  [
+   "What was it like playing Akiko Nogami?"
+  ]
+ ],
+ [
+  1239,
+  "EMK0_000",
+  5,
+  3911670,
+  4117176,
+  [
+   "From my first read-through,",
+   "I just couldn't get a handle on her."
+  ]
+ ],
+ [
+  1240,
+  "EMK0_000",
+  6,
+  4117176,
+  4256532,
+  [
+   "Especially what was weighing on Akiko so much."
+  ]
+ ],
+ [
+  1241,
+  "EMK0_000",
+  7,
+  4280346,
+  4385304,
+  [
+   "There's always so much going on in her head."
+  ]
+ ],
+ [
+  1242,
+  "EMK0_000",
+  8,
+  4410000,
+  4518486,
+  [
+   "So going from Yumiko Shaku to Akiko"
+  ]
+ ],
+ [
+  1243,
+  "EMK0_000",
+  9,
+  4518486,
+  4573170,
+  [
+   "was really hard."
+  ]
+ ],
+ [
+  1244,
+  "EMK0_000",
+  10,
+  4674600,
+  4868640,
+  [
+   "What were your co-stars like?"
+  ]
+ ],
+ [
+  1245,
+  "EMK0_000",
+  11,
+  4903920,
+  5058711,
+  [
+   "I learned a lot from Mr. Mikami."
+  ]
+ ],
+ [
+  1246,
+  "EMK0_000",
+  12,
+  5058711,
+  5209533,
+  [
+   "He's got such a presence.",
+   "I was always nervous around him."
+  ]
+ ],
+ [
+  1247,
+  "EMK0_000",
+  13,
+  5209533,
+  5324193,
+  [
+   "I wish we'd had more time to sit down and talk."
+  ]
+ ],
+ [
+  1248,
+  "EMK0_000",
+  14,
+  5365206,
+  5590116,
+  [
+   "And Mr. Hosokawa, who thought",
+   "he was Shiozaki's second son..."
+  ]
+ ],
+ [
+  1249,
+  "EMK0_000",
+  15,
+  5590116,
+  5768721,
+  [
+   "The two of us had some pretty kinky conversations."
+  ]
+ ],
+ [
+  1250,
+  "EMK0_000",
+  16,
+  5806647,
+  5879853,
+  [
+   "We spent so long waiting around"
+  ]
+ ],
+ [
+  1251,
+  "EMK0_000",
+  17,
+  5879853,
+  6030675,
+  [
+   "that I got to talk to a lot of the other actors."
+  ]
+ ],
+ [
+  1252,
+  "EMK0_000",
+  18,
+  6030675,
+  6104763,
+  [
+   "I learned so much."
+  ]
+ ],
+ [
+  1253,
+  "EMK0_000",
+  19,
+  6196050,
+  6420960,
+  [
+   "How did you approach the role?"
+  ]
+ ],
+ [
+  1254,
+  "EMK0_000",
+  20,
+  6456240,
+  6536943,
+  [
+   "As for Akiko's energy..."
+  ]
+ ],
+ [
+  1255,
+  "EMK0_000",
+  21,
+  6536943,
+  6655131,
+  [
+   "Well, she doesn't have big ups and downs."
+  ]
+ ],
+ [
+  1256,
+  "EMK0_000",
+  22,
+  6655131,
+  6738921,
+  [
+   "She hardly ever laughs."
+  ]
+ ],
+ [
+  1257,
+  "EMK0_000",
+  23,
+  6765381,
+  6903855,
+  [
+   "She's a quiet, serious girl."
+  ]
+ ],
+ [
+  1258,
+  "EMK0_000",
+  24,
+  6925905,
+  7082019,
+  [
+   "But little by little, Akiko"
+  ]
+ ],
+ [
+  1259,
+  "EMK0_000",
+  25,
+  7082019,
+  7189623,
+  [
+   "gets stronger."
+  ]
+ ],
+ [
+  1260,
+  "EMK0_000",
+  26,
+  7189623,
+  7250481,
+  [
+   "I hope that comes through."
+  ]
+ ],
+ [
+  1261,
+  "EMK0_000",
+  27,
+  7272531,
+  7434819,
+  [
+   "And that last exchange with Kiyotake..."
+  ]
+ ],
+ [
+  1262,
+  "EMK0_000",
+  28,
+  7434819,
+  7491267,
+  [
+   "The scene at Hibari-tei."
+  ]
+ ],
+ [
+  1263,
+  "EMK0_000",
+  29,
+  7530957,
+  7657083,
+  [
+   "It was the first time I'd actually felt sick while acting."
+  ]
+ ],
+ [
+  1264,
+  "EMK0_000",
+  30,
+  7657083,
+  7760277,
+  [
+   "That's how much I got into it."
+  ]
+ ],
+ [
+  1265,
+  "EMK0_000",
+  31,
+  7760277,
+  7845831,
+  [
+   "I'd like you to see that, too."
+  ]
+ ],
+ [
+  1266,
+  "EMK0_000",
+  32,
+  7938000,
+  8154090,
+  [
+   "What do you have in common with Akiko?"
+  ]
+ ],
+ [
+  1267,
+  "EMK0_000",
+  33,
+  8184960,
+  8244054,
+  [
+   "Right up to the very end,"
+  ]
+ ],
+ [
+  1268,
+  "EMK0_000",
+  34,
+  8283303,
+  8394435,
+  [
+   "Akiko can't find her own answers."
+  ]
+ ],
+ [
+  1269,
+  "EMK0_000",
+  35,
+  8435448,
+  8502480,
+  [
+   "Why am I alive?"
+  ]
+ ],
+ [
+  1270,
+  "EMK0_000",
+  36,
+  8533350,
+  8612730,
+  [
+   "Why was I the only one who survived?"
+  ]
+ ],
+ [
+  1271,
+  "EMK0_000",
+  37,
+  8612730,
+  8676234,
+  [
+   "She just can't make sense of it."
+  ]
+ ],
+ [
+  1272,
+  "EMK0_000",
+  38,
+  8703576,
+  8774136,
+  [
+   "But life..."
+  ]
+ ],
+ [
+  1273,
+  "EMK0_000",
+  39,
+  8774136,
+  8886150,
+  [
+   "It doesn't give you easy answers."
+  ]
+ ],
+ [
+  1274,
+  "EMK0_000",
+  40,
+  8908200,
+  8978760,
+  [
+   "I think about all sorts of things"
+  ]
+ ],
+ [
+  1275,
+  "EMK0_000",
+  41,
+  9012276,
+  9111942,
+  [
+   "as I go through each day, too."
+  ]
+ ],
+ [
+  1276,
+  "EMK0_000",
+  42,
+  9111942,
+  9193968,
+  [
+   "I think we're alike that way."
+  ]
+ ],
+ [
+  1277,
+  "EMK0_000",
+  43,
+  9261000,
+  9477090,
+  [
+   "What's next for you?"
+  ]
+ ],
+ [
+  1278,
+  "EMK0_000",
+  44,
+  9503550,
+  9593073,
+  [
+   "I learned so much working on es."
+  ]
+ ],
+ [
+  1279,
+  "EMK0_000",
+  45,
+  9660987,
+  9754479,
+  [
+   "It was my first acting job."
+  ]
+ ],
+ [
+  1280,
+  "EMK0_000",
+  46,
+  9754479,
+  9974979,
+  [
+   "It feels like the start of my career as an actress."
+  ]
+ ],
+ [
+  1281,
+  "EMK0_000",
+  47,
+  9974979,
+  10040247,
+  [
+   "It was great training."
+  ]
+ ],
+ [
+  1282,
+  "EMK0_000",
+  48,
+  10120068,
+  10220616,
+  [
+   "In my day, it was the Slit-Mouthed Woman."
+  ]
+ ],
+ [
+  1283,
+  "EMK0_000",
+  49,
+  10220616,
+  10255896,
+  [
+   "That's right."
+  ]
+ ],
+ [
+  1284,
+  "EMK0_000",
+  50,
+  10313226,
+  10425681,
+  [
+   "Back in grade school."
+  ]
+ ],
+ [
+  1285,
+  "EMK0_000",
+  51,
+  10425681,
+  10503297,
+  [
+   "And there was Mr. Meat Sauce."
+  ]
+ ],
+ [
+  1286,
+  "EMK0_000",
+  52,
+  10503297,
+  10572975,
+  [
+   "You didn't have him?"
+  ]
+ ],
+ [
+  1287,
+  "EMK0_000",
+  53,
+  10602081,
+  10672641,
+  [
+   "Must've been very local."
+  ]
+ ],
+ [
+  1288,
+  "EMK1_000",
+  1,
+  8820,
+  171990,
+  [
+   "How does it feel to make your acting debut?"
+  ]
+ ],
+ [
+  1289,
+  "EMK1_000",
+  2,
+  179487,
+  241227,
+  [
+   "When the pressure's on,"
+  ]
+ ],
+ [
+  1290,
+  "EMK1_000",
+  3,
+  315756,
+  376614,
+  [
+   "I think I can pull it off."
+  ]
+ ],
+ [
+  1291,
+  "EMK1_000",
+  4,
+  445410,
+  503622,
+  [
+   "I'm getting cocky."
+  ]
+ ],
+ [
+  1292,
+  "EMK1_000",
+  5,
+  668115,
+  751905,
+  [
+   "I've got some lines coming up"
+  ]
+ ],
+ [
+  1293,
+  "EMK1_000",
+  6,
+  751905,
+  853776,
+  [
+   "that are a bit longer."
+  ]
+ ],
+ [
+  1294,
+  "EMK1_000",
+  7,
+  911988,
+  938448,
+  [
+   "Scary."
+  ]
+ ],
+ [
+  1295,
+  "EMK1_000",
+  8,
+  1014300,
+  1234800,
+  [
+   "How did it go?"
+  ]
+ ],
+ [
+  1296,
+  "EMK1_000",
+  9,
+  1314180,
+  1418256,
+  [
+   "Acting really is hard work."
+  ]
+ ],
+ [
+  1297,
+  "EMK1_000",
+  10,
+  1535121,
+  1608327,
+  [
+   "I got a bit cocky at first."
+  ]
+ ],
+ [
+  1298,
+  "EMK1_000",
+  11,
+  1608327,
+  1853964,
+  [
+   "The way I imagine a line and",
+   "how it comes out are different."
+  ]
+ ],
+ [
+  1299,
+  "EMK1_000",
+  12,
+  1871604,
+  1934226,
+  [
+   "All sorts of things crop up"
+  ]
+ ],
+ [
+  1300,
+  "EMK1_000",
+  13,
+  1934226,
+  1976562,
+  [
+   "once you try it."
+  ]
+ ],
+ [
+  1301,
+  "EMK1_000",
+  14,
+  1976562,
+  2039184,
+  [
+   "It's different from sketch comedy."
+  ]
+ ],
+ [
+  1302,
+  "EMK1_000",
+  15,
+  2039184,
+  2095632,
+  [
+   "You ham it up in sketches."
+  ]
+ ],
+ [
+  1303,
+  "EMK1_000",
+  16,
+  2183832,
+  2227050,
+  [
+   "I'm learning."
+  ]
+ ],
+ [
+  1304,
+  "EMK1_000",
+  17,
+  2337300,
+  2425500,
+  [
+   "A cream bun."
+  ]
+ ],
+ [
+  1305,
+  "EMK1_000",
+  18,
+  2444022,
+  2531340,
+  [
+   "I did a rough count..."
+  ]
+ ],
+ [
+  1306,
+  "EMK1_000",
+  19,
+  2571030,
+  2668050,
+  [
+   "It didn't even come to a thousand."
+  ]
+ ],
+ [
+  1307,
+  "EMK1_000",
+  20,
+  2675547,
+  2757132,
+  [
+   "Did you send it?"
+  ]
+ ],
+ [
+  1308,
+  "EMK1_000",
+  21,
+  2780064,
+  2837394,
+  [
+   "Yeah, I sent mine."
+  ]
+ ],
+ [
+  1309,
+  "EMK1_000",
+  22,
+  2866500,
+  3080826,
+  [
+   "I want to send an email."
+  ]
+ ],
+ [
+  1310,
+  "EMK1_000",
+  23,
+  3201660,
+  3422160,
+  [
+   "How are you feeling?"
+  ]
+ ],
+ [
+  1311,
+  "EMK1_000",
+  24,
+  3483900,
+  3566367,
+  [
+   "It's my first day."
+  ]
+ ],
+ [
+  1312,
+  "EMK1_000",
+  25,
+  3566367,
+  3766581,
+  [
+   "And I'm shy, so my heart's pounding."
+  ]
+ ],
+ [
+  1313,
+  "EMK1_000",
+  26,
+  3809799,
+  3843315,
+  [
+   "Let's do it!"
+  ]
+ ],
+ [
+  1314,
+  "EMK1_000",
+  27,
+  3905055,
+  3943863,
+  [
+   "I'll do my best."
+  ]
+ ],
+ [
+  1315,
+  "EMK1_000",
+  28,
+  4057200,
+  4317390,
+  [
+   "What do you expect from a live-action game shoot?"
+  ]
+ ],
+ [
+  1316,
+  "EMK1_000",
+  29,
+  4365900,
+  4424994,
+  [
+   "Is this how it goes?"
+  ]
+ ],
+ [
+  1317,
+  "EMK1_000",
+  30,
+  4424994,
+  4554648,
+  [
+   "I feel like I'm in uncharted territory."
+  ]
+ ],
+ [
+  1318,
+  "EMK1_000",
+  31,
+  4630941,
+  4728843,
+  [
+   "The director seems nice, though."
+  ]
+ ],
+ [
+  1319,
+  "EMK1_000",
+  32,
+  4728843,
+  4773825,
+  [
+   "I'll do my best."
+  ]
+ ],
+ [
+  1320,
+  "EMK1_000",
+  33,
+  4773825,
+  4804695,
+  [
+   "Thank you."
+  ]
+ ],
+ [
+  1321,
+  "EMK1_000",
+  34,
+  4908330,
+  5097960,
+  [
+   "Tell us about your character."
+  ]
+ ],
+ [
+  1322,
+  "EMK1_000",
+  35,
+  5120010,
+  5235552,
+  [
+   "I play a police officer."
+  ]
+ ],
+ [
+  1323,
+  "EMK1_000",
+  36,
+  5397840,
+  5587470,
+  [
+   "She's struggling because a stalker's after her."
+  ]
+ ],
+ [
+  1324,
+  "EMK1_000",
+  37,
+  5587470,
+  5833548,
+  [
+   "But by nature she's a lively, cheerful girl."
+  ]
+ ],
+ [
+  1325,
+  "EMK1_000",
+  38,
+  5833548,
+  5996718,
+  [
+   "I tend to see the downside of things."
+  ]
+ ],
+ [
+  1326,
+  "EMK1_000",
+  39,
+  6019650,
+  6188112,
+  [
+   "Natsumi's pretty optimistic."
+  ]
+ ],
+ [
+  1327,
+  "EMK1_000",
+  40,
+  6242796,
+  6435954,
+  [
+   "That's a pretty fundamental difference between us,"
+  ]
+ ],
+ [
+  1328,
+  "EMK1_000",
+  41,
+  6472116,
+  6596478,
+  [
+   "so that's what I'll have to work on."
+  ]
+ ],
+ [
+  1329,
+  "EMK1_000",
+  42,
+  6734070,
+  6809040,
+  [
+   "Lunchtime."
+  ]
+ ],
+ [
+  1330,
+  "EMK1_000",
+  43,
+  6835500,
+  6906060,
+  [
+   "Time to eat."
+  ]
+ ],
+ [
+  1331,
+  "EMK1_000",
+  44,
+  6928110,
+  7025130,
+  [
+   "It's lunchtime."
+  ]
+ ],
+ [
+  1332,
+  "EMK1_000",
+  45,
+  7232400,
+  7466130,
+  [
+   "What's it like filming a live-action game?"
+  ]
+ ],
+ [
+  1333,
+  "EMK1_000",
+  46,
+  7497000,
+  7575057,
+  [
+   "I'm looking forward to playing the stalker."
+  ]
+ ],
+ [
+  1334,
+  "EMK1_000",
+  47,
+  7731171,
+  7898751,
+  [
+   "It's a new kind of acting for me,"
+  ]
+ ],
+ [
+  1335,
+  "EMK1_000",
+  48,
+  7927416,
+  8039430,
+  [
+   "so I'm excited."
+  ]
+ ],
+ [
+  1336,
+  "EMK1_000",
+  49,
+  8039430,
+  8113518,
+  [
+   "Look at this."
+  ]
+ ],
+ [
+  1337,
+  "EMK1_000",
+  50,
+  8113518,
+  8253756,
+  [
+   "This is sort of a script."
+  ]
+ ],
+ [
+  1338,
+  "EMK1_000",
+  51,
+  8253756,
+  8302266,
+  [
+   "My part today"
+  ]
+ ],
+ [
+  1339,
+  "EMK1_000",
+  52,
+  8302266,
+  8397522,
+  [
+   "is called Videotape C."
+  ]
+ ],
+ [
+  1340,
+  "EMK1_000",
+  53,
+  8397522,
+  8453970,
+  [
+   "Right here."
+  ]
+ ],
+ [
+  1341,
+  "EMK1_000",
+  54,
+  8654184,
+  8736210,
+  [
+   "There's very little to memorize,"
+  ]
+ ],
+ [
+  1342,
+  "EMK1_000",
+  55,
+  8738415,
+  8821323,
+  [
+   "so we work it out on set."
+  ]
+ ],
+ [
+  1343,
+  "EMK1_000",
+  56,
+  8854839,
+  8948331,
+  [
+   "I like how spontaneous that feels."
+  ]
+ ],
+ [
+  1344,
+  "EMK1_000",
+  57,
+  9009630,
+  9216900,
+  [
+   "What's it like playing a stalker?"
+  ]
+ ],
+ [
+  1345,
+  "EMK1_000",
+  58,
+  9247770,
+  9488997,
+  [
+   "I thought I'd get to feel her up a bit more."
+  ]
+ ],
+ [
+  1346,
+  "EMK1_000",
+  59,
+  9534420,
+  9711702,
+  [
+   "But I had to play a guy who can't",
+   "quite bring himself to touch her."
+  ]
+ ],
+ [
+  1347,
+  "EMK1_000",
+  60,
+  9711702,
+  9858114,
+  [
+   "It was a frustrating day."
+  ]
+ ],
+ [
+  1348,
+  "EMK1_000",
+  61,
+  9922500,
+  9992178,
+  [
+   "Did the victim have ties to the store?"
+  ]
+ ],
+ [
+  1349,
+  "EMK1_000",
+  62,
+  10006290,
+  10082142,
+  [
+   "No. Nobody knows her."
+  ]
+ ],
+ [
+  1350,
+  "EMK1_000",
+  63,
+  10111248,
+  10216206,
+  [
+   "They were changing the displays until late last night."
+  ]
+ ],
+ [
+  1351,
+  "EMK1_000",
+  64,
+  10216206,
+  10300878,
+  [
+   "Several contractors were coming and going."
+  ]
+ ],
+ [
+  1352,
+  "EMK1_000",
+  65,
+  10342773,
+  10393047,
+  [
+   "Was she there at closing?"
+  ]
+ ],
+ [
+  1353,
+  "EMK1_000",
+  66,
+  10464930,
+  10597671,
+  [
+   "Current and former faculty and staff,"
+  ]
+ ],
+ [
+  1354,
+  "EMK1_000",
+  67,
+  10612665,
+  10782009,
+  [
+   "suppliers, anyone involved in building the school..."
+  ]
+ ],
+ [
+  1355,
+  "EMK1_000",
+  68,
+  10782009,
+  10870209,
+  [
+   "Check them all out."
+  ]
+ ],
+ [
+  1356,
+  "EMK1_000",
+  69,
+  10875060,
+  10923570,
+  [
+   "Yes, sir."
+  ]
+ ],
+ [
+  1357,
+  "EMK2_000",
+  1,
+  4410,
+  158760,
+  [
+   "What did you think when you were offered the part?"
+  ]
+ ],
+ [
+  1358,
+  "EMK2_000",
+  2,
+  164052,
+  454671,
+  [
+   "My first thought was, what can",
+   "I do? What can I bring to this?"
+  ]
+ ],
+ [
+  1359,
+  "EMK2_000",
+  3,
+  583884,
+  949032,
+  [
+   "As I thought it over... Well, I don't",
+   "know how the game will turn out."
+  ]
+ ],
+ [
+  1360,
+  "EMK2_000",
+  4,
+  1015182,
+  1344609,
+  [
+   "The big difference is that the",
+   "player can see different scenes."
+  ]
+ ],
+ [
+  1361,
+  "EMK2_000",
+  5,
+  1428840,
+  1616706,
+  [
+   "I'd even like to change the framing.",
+   "Say, \"I want a close-up here.\""
+  ]
+ ],
+ [
+  1362,
+  "EMK2_000",
+  6,
+  1640520,
+  1800162,
+  [
+   "Or, \"Give me a wide shot.\" It'd",
+   "be fun to have that much control."
+  ]
+ ],
+ [
+  1363,
+  "EMK2_000",
+  7,
+  1800162,
+  1853964,
+  [
+   "We'll see."
+  ]
+ ],
+ [
+  1364,
+  "EMK2_000",
+  8,
+  1887480,
+  1935990,
+  [
+   "The same goes for acting."
+  ]
+ ],
+ [
+  1365,
+  "EMK2_000",
+  9,
+  2027277,
+  2194857,
+  [
+   "Take the same situation, the same scene in a script."
+  ]
+ ],
+ [
+  1366,
+  "EMK2_000",
+  10,
+  2252187,
+  2319219,
+  [
+   "You can react in so many ways."
+  ]
+ ],
+ [
+  1367,
+  "EMK2_000",
+  11,
+  2382723,
+  2500911,
+  [
+   "And the player gets to choose."
+  ]
+ ],
+ [
+  1368,
+  "EMK2_000",
+  12,
+  2500911,
+  2595285,
+  [
+   "If that were the kind of game we were making,"
+  ]
+ ],
+ [
+  1369,
+  "EMK2_000",
+  13,
+  2649969,
+  2842245,
+  [
+   "I couldn't imagine a better way to",
+   "put my skills as an actor to use."
+  ]
+ ],
+ [
+  1370,
+  "EMK2_000",
+  14,
+  2941470,
+  3131100,
+  [
+   "How did you plan your performance?"
+  ]
+ ],
+ [
+  1371,
+  "EMK2_000",
+  15,
+  3150945,
+  3265605,
+  [
+   "But a game does have its constraints."
+  ]
+ ],
+ [
+  1372,
+  "EMK2_000",
+  16,
+  3484782,
+  3558870,
+  [
+   "The sequences are short."
+  ]
+ ],
+ [
+  1373,
+  "EMK2_000",
+  17,
+  3654567,
+  3744531,
+  [
+   "That was a bit of a shame."
+  ]
+ ],
+ [
+  1374,
+  "EMK2_000",
+  18,
+  3744531,
+  3791277,
+  [
+   "It's so fragmented."
+  ]
+ ],
+ [
+  1375,
+  "EMK2_000",
+  19,
+  3836700,
+  3901086,
+  [
+   "In film or TV,"
+  ]
+ ],
+ [
+  1376,
+  "EMK2_000",
+  20,
+  3901086,
+  4012218,
+  [
+   "you finish one scene"
+  ]
+ ],
+ [
+  1377,
+  "EMK2_000",
+  21,
+  4012218,
+  4111884,
+  [
+   "knowing how the next one starts,"
+  ]
+ ],
+ [
+  1378,
+  "EMK2_000",
+  22,
+  4111884,
+  4230954,
+  [
+   "so you can plan where to take your emotions."
+  ]
+ ],
+ [
+  1379,
+  "EMK2_000",
+  23,
+  4268880,
+  4348260,
+  [
+   "Here, the scenes are scattered about."
+  ]
+ ],
+ [
+  1380,
+  "EMK2_000",
+  24,
+  4361490,
+  4410000,
+  [
+   "In a game,"
+  ]
+ ],
+ [
+  1381,
+  "EMK2_000",
+  25,
+  4430286,
+  4590369,
+  [
+   "wherever you pick up the story,"
+  ]
+ ],
+ [
+  1382,
+  "EMK2_000",
+  26,
+  4623885,
+  4720023,
+  [
+   "it has to make sense."
+  ]
+ ],
+ [
+  1383,
+  "EMK2_000",
+  27,
+  4720023,
+  4803813,
+  [
+   "You can't rely on the flow of the story."
+  ]
+ ],
+ [
+  1384,
+  "EMK2_000",
+  28,
+  4830273,
+  4916709,
+  [
+   "That was a bit tricky."
+  ]
+ ],
+ [
+  1385,
+  "EMK2_000",
+  29,
+  5009760,
+  5203800,
+  [
+   "What about your fellow actors?"
+  ]
+ ],
+ [
+  1386,
+  "EMK2_000",
+  30,
+  5228055,
+  5295969,
+  [
+   "Quite a mix of people."
+  ]
+ ],
+ [
+  1387,
+  "EMK2_000",
+  31,
+  5323311,
+  5450319,
+  [
+   "I got to work with people I'd rarely get to meet."
+  ]
+ ],
+ [
+  1388,
+  "EMK2_000",
+  32,
+  5468400,
+  5663763,
+  [
+   "That was fun."
+  ]
+ ],
+ [
+  1389,
+  "EMK2_000",
+  33,
+  5789007,
+  5952177,
+  [
+   "With a bit more time, we could've",
+   "gone into things in more depth."
+  ]
+ ],
+ [
+  1390,
+  "EMK2_000",
+  34,
+  5952177,
+  6064191,
+  [
+   "But that's filming for you. What can you do?"
+  ]
+ ],
+ [
+  1391,
+  "EMK2_000",
+  35,
+  6143130,
+  6359220,
+  [
+   "Are there hidden meanings in individual gestures?"
+  ]
+ ],
+ [
+  1392,
+  "EMK2_000",
+  36,
+  6373773,
+  6409053,
+  [
+   "Quite a few."
+  ]
+ ],
+ [
+  1393,
+  "EMK2_000",
+  37,
+  6434631,
+  6680268,
+  [
+   "The director and I talked through the details."
+  ]
+ ],
+ [
+  1394,
+  "EMK2_000",
+  38,
+  6725250,
+  6795810,
+  [
+   "\"Let's hold back this much.\""
+  ]
+ ],
+ [
+  1395,
+  "EMK2_000",
+  39,
+  6795810,
+  6926787,
+  [
+   "\"Let's shoot it this way.\""
+  ]
+ ],
+ [
+  1396,
+  "EMK2_000",
+  40,
+  6979707,
+  7153461,
+  [
+   "We tried to talk each one through carefully."
+  ]
+ ],
+ [
+  1397,
+  "EMK2_000",
+  41,
+  7245630,
+  7457310,
+  [
+   "Any words for your fans?"
+  ]
+ ],
+ [
+  1398,
+  "EMK2_000",
+  42,
+  7469217,
+  7579467,
+  [
+   "I've put my heart into every one of them."
+  ]
+ ],
+ [
+  1399,
+  "EMK2_000",
+  43,
+  7579467,
+  7920801,
+  [
+   "So please, don't give up on me or write me off."
+  ]
+ ],
+ [
+  1400,
+  "EMK2_000",
+  44,
+  8040753,
+  8219799,
+  [
+   "I take responsibility for anything",
+   "with my name in the credits."
+  ]
+ ],
+ [
+  1401,
+  "EMK2_000",
+  45,
+  8219799,
+  8361801,
+  [
+   "I hope you'll keep following my work."
+  ]
+ ],
+ [
+  1402,
+  "EMK2_000",
+  46,
+  8453970,
+  8559810,
+  [
+   "Here we go! Hurry!"
+  ]
+ ],
+ [
+  1403,
+  "EMK2_000",
+  47,
+  8564220,
+  8683290,
+  [
+   "We're rolling! We're rolling!"
+  ]
+ ],
+ [
+  1404,
+  "E00_000",
+  1,
+  414540,
+  489510,
+  [
+   "Sorry to call you in at such short notice."
+  ]
+ ],
+ [
+  1405,
+  "E00_000",
+  2,
+  489510,
+  612990,
+  [
+   "They haven't told me much either."
+  ]
+ ],
+ [
+  1406,
+  "E00_000",
+  3,
+  661500,
+  789390,
+  [
+   "The man whose mind you're about to enter"
+  ]
+ ],
+ [
+  1407,
+  "E00_000",
+  4,
+  793800,
+  926100,
+  [
+   "is a Tokyo detective. He was working a case."
+  ]
+ ],
+ [
+  1408,
+  "E00_000",
+  5,
+  970200,
+  1093680,
+  [
+   "Six people vanished one after another."
+  ]
+ ],
+ [
+  1409,
+  "E00_000",
+  6,
+  1102500,
+  1208340,
+  [
+   "Five of them turned up dead."
+  ]
+ ],
+ [
+  1410,
+  "E00_000",
+  7,
+  1208340,
+  1278900,
+  [
+   "You know the case."
+  ]
+ ],
+ [
+  1411,
+  "E00_000",
+  8,
+  1446480,
+  1543500,
+  [
+   "You know the risks."
+  ]
+ ],
+ [
+  1412,
+  "E00_000",
+  9,
+  1543500,
+  1631700,
+  [
+   "If you stir things up too much,"
+  ]
+ ],
+ [
+  1413,
+  "E00_000",
+  10,
+  1631700,
+  1808100,
+  [
+   "he might realize you're in there."
+  ]
+ ],
+ [
+  1414,
+  "E00_000",
+  11,
+  1861020,
+  1997730,
+  [
+   "If he does, there's nothing we can do."
+  ]
+ ],
+ [
+  1415,
+  "E00_000",
+  12,
+  2218230,
+  2297610,
+  [
+   "In the worst case,"
+  ]
+ ],
+ [
+  1416,
+  "E00_000",
+  13,
+  2297610,
+  2513700,
+  [
+   "his mind could swallow you up."
+  ]
+ ],
+ [
+  1417,
+  "E00_000",
+  14,
+  2769480,
+  2844450,
+  [
+   "Dr. Otsuki."
+  ]
+ ],
+ [
+  1418,
+  "E00_000",
+  15,
+  3095820,
+  3228120,
+  [
+   "It's time to put your gift to work."
+  ]
+ ],
+ [
+  1419,
+  "E00_000",
+  16,
+  3528000,
+  3607380,
+  [
+   "He's a detective."
+  ]
+ ],
+ [
+  1420,
+  "E00_000",
+  17,
+  3607380,
+  3867570,
+  [
+   "Kiyotake Kusakabe. Tokyo Metropolitan",
+   "Police, First Investigation Division."
+  ]
+ ],
+ [
+  1421,
+  "E00_000",
+  18,
+  3880800,
+  4070430,
+  [
+   "They found him collapsed on a",
+   "street in Tokyo this morning."
+  ]
+ ],
+ [
+  1422,
+  "E00_000",
+  19,
+  4110120,
+  4220370,
+  [
+   "He suffered a serious head injury."
+  ]
+ ],
+ [
+  1423,
+  "E00_000",
+  20,
+  4220370,
+  4339440,
+  [
+   "He's still unconscious."
+  ]
+ ],
+ [
+  1424,
+  "E00_000",
+  21,
+  4551120,
+  4740750,
+  [
+   "This is Director Nonin of the National",
+   "Police Agency's Security Bureau."
+  ]
+ ],
+ [
+  1425,
+  "E00_000",
+  22,
+  4740750,
+  4851000,
+  [
+   "He's here to observe."
+  ]
+ ],
+ [
+  1426,
+  "E00_000",
+  23,
+  4939200,
+  5106780,
+  [
+   "We're almost certain Kusakabe",
+   "made contact with the killer."
+  ]
+ ],
+ [
+  1427,
+  "E00_000",
+  24,
+  5106780,
+  5336100,
+  [
+   "But we're not asking you to catch the killer."
+  ]
+ ],
+ [
+  1428,
+  "E00_000",
+  25,
+  5336100,
+  5486040,
+  [
+   "We need you to find the seventh missing person."
+  ]
+ ],
+ [
+  1429,
+  "E00_000",
+  26,
+  5486040,
+  5755050,
+  [
+   "Until now, the victims' bodies have always",
+   "turned up on the morning of the second day."
+  ]
+ ],
+ [
+  1430,
+  "E00_000",
+  27,
+  5755050,
+  5922630,
+  [
+   "Today's the day, and there's still no sign of her."
+  ]
+ ],
+ [
+  1431,
+  "E00_000",
+  28,
+  5922630,
+  6125490,
+  [
+   "So there's a chance she's alive."
+  ]
+ ],
+ [
+  1432,
+  "E00_000",
+  29,
+  6319530,
+  6491520,
+  [
+   "He may not know where she is."
+  ]
+ ],
+ [
+  1433,
+  "E00_000",
+  30,
+  6491520,
+  6716430,
+  [
+   "But right now, his memories are our only lead."
+  ]
+ ],
+ [
+  1434,
+  "E00_000",
+  31,
+  6751710,
+  6932520,
+  [
+   "Dr. Otsuki, isn't it too soon for this?"
+  ]
+ ],
+ [
+  1435,
+  "E00_000",
+  32,
+  6967800,
+  7179480,
+  [
+   "We have no way to bring him back."
+  ]
+ ],
+ [
+  1436,
+  "E00_000",
+  33,
+  7364700,
+  7452900,
+  [
+   "True."
+  ]
+ ],
+ [
+  1437,
+  "E00_000",
+  34,
+  7523460,
+  7717500,
+  [
+   "But if he can use the subject's confusion",
+   "or resistance to his advantage,"
+  ]
+ ],
+ [
+  1438,
+  "E00_000",
+  35,
+  7717500,
+  7849800,
+  [
+   "he'll stand a better chance of getting out."
+  ]
+ ],
+ [
+  1439,
+  "E00_000",
+  36,
+  7871850,
+  8048250,
+  [
+   "All we can do is monitor the subject's",
+   "brain waves and relay them back!"
+  ]
+ ],
+ [
+  1440,
+  "E00_000",
+  37,
+  8074710,
+  8255520,
+  [
+   "If he picks up that signal, his chances are even better."
+  ]
+ ],
+ [
+  1441,
+  "E00_000",
+  38,
+  8277570,
+  8383410,
+  [
+   "You want us to gamble on those odds?"
+  ]
+ ],
+ [
+  1442,
+  "E00_000",
+  39,
+  9128700,
+  9388890,
+  [
+   "The seventh missing person is",
+   "Chairwoman Tachibana's granddaughter."
+  ]
+ ],
+ [
+  1443,
+  "E00_000",
+  40,
+  9666720,
+  9768150,
+  [
+   "Yumi Tachibana."
+  ]
+ ],
+ [
+  1444,
+  "E00_000",
+  41,
+  9860760,
+  10032750,
+  [
+   "We believe your granddaughter is safe."
+  ]
+ ],
+ [
+  1445,
+  "E00_000",
+  42,
+  10169460,
+  10407600,
+  [
+   "Maybe no human being should",
+   "have the power you possess."
+  ]
+ ],
+ [
+  1446,
+  "E00_000",
+  43,
+  10451700,
+  10747170,
+  [
+   "But right now, you're the only one who can save her."
+  ]
+ ],
+ [
+  1447,
+  "E00_000",
+  44,
+  10879470,
+  11064690,
+  [
+   "Please, take care of my granddaughter."
+  ]
+ ],
+ [
+  1448,
+  "E00_000",
+  45,
+  11708550,
+  11783520,
+  [
+   "Let's begin."
+  ]
+ ],
+ [
+  1449,
+  "E00_000",
+  46,
+  12211290,
+  12290670,
+  [
+   "Start the psycho-dive."
+  ]
+ ],
+ [
+  1450,
+  "E00_000",
+  47,
+  12321540,
+  12409740,
+  [
+   "Give his mind a push."
+  ]
+ ],
+ [
+  1451,
+  "E00_000",
+  48,
+  12440610,
+  12564090,
+  [
+   "Just a little nudge."
+  ]
+ ],
+ [
+  1452,
+  "E14_2_000",
+  1,
+  1058400,
+  1168650,
+  [
+   "It's time I told you everything."
+  ]
+ ],
+ [
+  1453,
+  "E14_2_000",
+  2,
+  1309770,
+  1439424,
+  [
+   "Why were you the only one who survived?"
+  ]
+ ],
+ [
+  1454,
+  "E14_2_000",
+  3,
+  1693440,
+  1786932,
+  [
+   "Because I didn't kill you."
+  ]
+ ],
+ [
+  1455,
+  "E14_2_000",
+  4,
+  2425500,
+  2529135,
+  [
+   "You didn't make a sound."
+  ]
+ ],
+ [
+  1456,
+  "E14_2_000",
+  5,
+  2729790,
+  2907954,
+  [
+   "You even smiled and reached out for the blade."
+  ]
+ ],
+ [
+  1457,
+  "E14_2_000",
+  6,
+  4762800,
+  4907889,
+  [
+   "I still don't know why I didn't kill you."
+  ]
+ ],
+ [
+  1458,
+  "E14_2_000",
+  7,
+  4987710,
+  5051214,
+  [
+   "You don't know?"
+  ]
+ ],
+ [
+  1459,
+  "E14_2_000",
+  8,
+  5089140,
+  5262894,
+  [
+   "When I finally found my real father after twenty years,"
+  ]
+ ],
+ [
+  1460,
+  "E14_2_000",
+  9,
+  5265540,
+  5365206,
+  [
+   "I wanted to know the answer."
+  ]
+ ],
+ [
+  1461,
+  "E14_2_000",
+  10,
+  5441940,
+  5546898,
+  [
+   "That's why I brought you here."
+  ]
+ ],
+ [
+  1462,
+  "E14_2_000",
+  11,
+  5547780,
+  5635980,
+  [
+   "You didn't bring me here."
+  ]
+ ],
+ [
+  1463,
+  "E14_2_000",
+  12,
+  5635980,
+  5722416,
+  [
+   "I came on my own..."
+  ]
+ ],
+ [
+  1464,
+  "E14_2_000",
+  13,
+  6275430,
+  6460209,
+  [
+   "You killed all those people just to draw me out?"
+  ]
+ ],
+ [
+  1465,
+  "E14_2_000",
+  14,
+  6879600,
+  7064379,
+  [
+   "Was it you who reported the",
+   "case twenty years ago, too?"
+  ]
+ ],
+ [
+  1466,
+  "E14_2_000",
+  15,
+  7069230,
+  7273413,
+  [
+   "Once I was assigned to the case,",
+   "I could steer it any way I liked."
+  ]
+ ],
+ [
+  1467,
+  "E14_2_000",
+  16,
+  7545510,
+  7641207,
+  [
+   "When you came to see me,"
+  ]
+ ],
+ [
+  1468,
+  "E14_2_000",
+  17,
+  7717500,
+  7844508,
+  [
+   "you wanted the very same answer I did."
+  ]
+ ],
+ [
+  1469,
+  "E14_2_000",
+  18,
+  8339310,
+  8454852,
+  [
+   "We'd lived with the same question."
+  ]
+ ],
+ [
+  1470,
+  "E14_2_000",
+  19,
+  8705340,
+  8796186,
+  [
+   "What are you going to do?"
+  ]
+ ],
+ [
+  1471,
+  "E14_2_000",
+  20,
+  8991990,
+  9081954,
+  [
+   "Finish what I started."
+  ]
+ ],
+ [
+  1472,
+  "E14_2_000",
+  21,
+  9150750,
+  9315243,
+  [
+   "I'll kill Yumi Tachibana tomorrow evening."
+  ]
+ ],
+ [
+  1473,
+  "E14_2_000",
+  22,
+  9428580,
+  9492084,
+  [
+   "Yumi Tachibana?"
+  ]
+ ],
+ [
+  1474,
+  "E14_2_000",
+  23,
+  9534420,
+  9605862,
+  [
+   "She's still alive?"
+  ]
+ ],
+ [
+  1475,
+  "E14_2_000",
+  24,
+  9613800,
+  9773883,
+  [
+   "Then I'll take care of the father I couldn't kill,"
+  ]
+ ],
+ [
+  1476,
+  "E14_2_000",
+  25,
+  9834300,
+  10021725,
+  [
+   "and only the baby, the one who",
+   "stands for you, will be left."
+  ]
+ ],
+ [
+  1477,
+  "E14_2_000",
+  26,
+  10151820,
+  10347183,
+  [
+   "When I turn the blade on that baby just as I did then,"
+  ]
+ ],
+ [
+  1478,
+  "E14_2_000",
+  27,
+  10438470,
+  10590174,
+  [
+   "I'll finally have my answer after twenty years."
+  ]
+ ],
+ [
+  1479,
+  "E14_2_000",
+  28,
+  10628100,
+  10826550,
+  [
+   "The baby's with an uncle and aunt, just as you were."
+  ]
+ ],
+ [
+  1480,
+  "E14_2_000",
+  29,
+  11007360,
+  11103939,
+  [
+   "I can see the baby anytime."
+  ]
+ ],
+ [
+  1481,
+  "E14_2_000",
+  30,
+  11611530,
+  11735010,
+  [
+   "How can you say that like it's perfectly normal?"
+  ]
+ ],
+ [
+  1482,
+  "E14_2_000",
+  31,
+  11735010,
+  11831589,
+  [
+   "Because for me, it is."
+  ]
+ ],
+ [
+  1483,
+  "E14_2_000",
+  32,
+  12806640,
+  12908511,
+  [
+   "Do you really not understand?"
+  ]
+ ],
+ [
+  1484,
+  "E14_2_000",
+  33,
+  13723920,
+  13918842,
+  [
+   "The one I spared was Akiko Nogami twenty years ago."
+  ]
+ ],
+ [
+  1485,
+  "E14_2_000",
+  34,
+  14050260,
+  14160510,
+  [
+   "Not the woman you are now."
+  ]
+ ],
+ [
+  1486,
+  "E14_2_000",
+  35,
+  14328090,
+  14441868,
+  [
+   "Maybe no one can ever know."
+  ]
+ ],
+ [
+  1487,
+  "E14_2_000",
+  36,
+  14553000,
+  14625765,
+  [
+   "I want to know."
+  ]
+ ],
+ [
+  1488,
+  "E14_2_000",
+  37,
+  14645610,
+  14706468,
+  [
+   "Why do I kill?"
+  ]
+ ],
+ [
+  1489,
+  "E14_2_000",
+  38,
+  14711760,
+  14797314,
+  [
+   "Why do I spare someone?"
+  ]
+ ]
+]

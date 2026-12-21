@@ -1,0 +1,694 @@
+{
+  "language": "en",
+  "policy": "English given name first. Use the surname alone where a given name has no confirmed reading. Null indicates unavailable evidence. Character notes contain spoilers. Personality notes are editorial readings of the cited scenes.",
+  "sources": {
+    "cast": "https://raido.moe/staff/dc/dc_es.html",
+    "story": "https://w.atwiki.jp/storytellermirror/pages/709.html",
+    "press": "https://game.watch.impress.co.jp/docs/20010125/es.htm",
+    "map": "https://xneo.jp/es-dreamcast/",
+    "route": "https://sesesega.blog.fc2.com/blog-entry-588.html",
+    "EOR": "Prologue, EOR_000 through EOR_047",
+    "news": "Newspaper collection beginning at E02A_023",
+    "lab": "Opening film E00_000 and reports EBA_003, EBA_014, EBA_020, E15_049",
+    "memory": "In-game keyword strips, ADX recordings and movies. Asset IDs identify scenes."
+  },
+  "characters": [
+    {
+      "ja": "少年",
+      "en": "the boy",
+      "gender": "M",
+      "role": "Player character who can enter another mind",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "press",
+        "EOR",
+        "lab"
+      ]
+    },
+    {
+      "ja": "日下部清竹",
+      "en": "Kiyotake Kusakabe",
+      "gender": "M",
+      "role": "Metropolitan Police detective in a coma",
+      "personality": "Reserved, methodical",
+      "nickname": "Kiyotake Shiozaki",
+      "sources": [
+        "story",
+        "cast",
+        "E00_000"
+      ]
+    },
+    {
+      "ja": "日下部篤",
+      "en": "Atsushi Kusakabe",
+      "gender": "M",
+      "role": "Kiyotake's adoptive father, a retired detective",
+      "personality": "Persistent about the old case",
+      "nickname": "Dad",
+      "sources": [
+        "cast",
+        "E11_065"
+      ]
+    },
+    {
+      "ja": "橘由美",
+      "en": "Yumi Tachibana",
+      "gender": "F",
+      "role": "Missing high school student and Setsu's granddaughter",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "press",
+        "E00_000"
+      ]
+    },
+    {
+      "ja": "橘せつ",
+      "en": "Setsu Tachibana",
+      "gender": "F",
+      "role": "Tachibana Foundation chair",
+      "personality": "Decisive, protective",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "EOR",
+        "lab"
+      ]
+    },
+    {
+      "ja": "橘兵衛",
+      "en": "Hyoe Tachibana",
+      "gender": "M",
+      "role": "Setsu's late husband, industrialist",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "EOR"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "橘公平",
+      "en": "Kohei Tachibana",
+      "gender": "M",
+      "role": "Yumi's father, restaurant chain owner",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "lab",
+        "memory"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "大槻東陽",
+      "en": "Toyo Otsuki",
+      "gender": "M",
+      "role": "Director of the Institute of Brain Physiology",
+      "personality": "Ambitious, clinical",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "lab",
+        "EOR"
+      ]
+    },
+    {
+      "ja": "波多野景子",
+      "en": "Keiko Hatano",
+      "gender": "F",
+      "role": "The boy's attending physician",
+      "personality": "Protective, firm about medical ethics",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "lab",
+        "EOR"
+      ]
+    },
+    {
+      "ja": "濃人秀樹",
+      "en": "Hideki Nonin",
+      "gender": "M",
+      "role": "Security Bureau director",
+      "personality": "Formal",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "E00_000"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "野上亜希子",
+      "en": "Akiko Nogami",
+      "gender": "F",
+      "role": "Psychology student who survived the massacre as a baby",
+      "personality": "Quiet, serious, increasingly resolute",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "story",
+        "EMK0_000",
+        "news"
+      ]
+    },
+    {
+      "ja": "野上洋次",
+      "en": "Yoji Nogami",
+      "gender": "M",
+      "role": "Akiko's father, bank employee",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "news",
+        "cast"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "野上靖子",
+      "en": "Yasuko Nogami",
+      "gender": "F",
+      "role": "Akiko's mother",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "news",
+        "cast"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "塩崎和郎",
+      "en": "Kazuo Shiozaki",
+      "gender": "M",
+      "role": "Missing owner of Hibari-tei, wanted in the 1981 case",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "story",
+        "news"
+      ]
+    },
+    {
+      "ja": "塩崎秀子",
+      "en": "Hideko Shiozaki",
+      "gender": "F",
+      "role": "Kazuo's wife",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "news"
+      ]
+    },
+    {
+      "ja": "塩崎和秀",
+      "en": "Kazuhide Shiozaki",
+      "gender": "M",
+      "role": "Kazuo's older son",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "news"
+      ]
+    },
+    {
+      "ja": "塩崎めぐみ",
+      "en": "Megumi Shiozaki",
+      "gender": "F",
+      "role": "Kazuo's daughter, high school student",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "news"
+      ]
+    },
+    {
+      "ja": "塩崎清竹",
+      "en": "Kiyotake Shiozaki",
+      "gender": "M",
+      "role": "Kazuo's younger son",
+      "personality": null,
+      "nickname": "Kiyotake Kusakabe",
+      "sources": [
+        "cast",
+        "story",
+        "news"
+      ]
+    },
+    {
+      "ja": "津田直子",
+      "en": "Naoko Tsuda",
+      "gender": "F",
+      "role": "Megumi's classmate",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "news"
+      ]
+    },
+    {
+      "ja": "板倉誠",
+      "en": "Makoto Itakura",
+      "gender": "M",
+      "role": "Chief at Machiya Police Station",
+      "personality": "Stern, committed to the community",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "E02M_005"
+      ]
+    },
+    {
+      "ja": "向井敬一",
+      "en": "Keiichi Mukai",
+      "gender": "M",
+      "role": "Junior detective at Machiya",
+      "personality": "Chatty, enthusiastic about collectibles",
+      "nickname": "Det. Mukai",
+      "sources": [
+        "cast",
+        "memory",
+        "E02M"
+      ]
+    },
+    {
+      "ja": "加藤奈津美",
+      "en": "Natsumi Kato",
+      "gender": "F",
+      "role": "Traffic officer being stalked",
+      "personality": "Friendly, optimistic",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "EMK1_000"
+      ]
+    },
+    {
+      "ja": "ゲンさん",
+      "en": "Gen",
+      "gender": "M",
+      "role": "Delivery worker",
+      "personality": null,
+      "nickname": "Gen",
+      "sources": [
+        "cast",
+        "memory"
+      ]
+    },
+    {
+      "ja": "石森勉",
+      "en": "Tsutomu Ishimori",
+      "gender": "M",
+      "role": "Developmental psychology professor at Jonan University",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory",
+        "E05M"
+      ]
+    },
+    {
+      "ja": "ジロー",
+      "en": "Jiro",
+      "gender": null,
+      "role": "Ishimori's “son”",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "memory",
+        "E05M"
+      ]
+    },
+    {
+      "ja": "西倉隆一",
+      "en": "Ryuichi Nishikura",
+      "gender": "M",
+      "role": "Teacher at Daiju Minami Elementary",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory",
+        "E04M"
+      ]
+    },
+    {
+      "ja": "桃山久嘉",
+      "en": "Hisayoshi Momoyama",
+      "gender": "M",
+      "role": "School custodian",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory",
+        "E04M"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "松本ゆり子",
+      "en": "Yuriko Matsumoto",
+      "gender": "F",
+      "role": "Pupil at Daiju Minami",
+      "personality": "Frightened, initially evasive",
+      "nickname": null,
+      "sources": [
+        "cast",
+        "E04M_122",
+        "E04M_168"
+      ]
+    },
+    {
+      "ja": "ボブ",
+      "en": "Bob",
+      "gender": null,
+      "role": "Figure in a school legend",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "E04M_147"
+      ]
+    },
+    {
+      "ja": "吉村智徳",
+      "en": "Yoshimura",
+      "gender": "M",
+      "role": "Interviewee known by a nickname",
+      "personality": null,
+      "nickname": "Nabe",
+      "sources": [
+        "cast",
+        "E09M_168"
+      ],
+      "status": "surname only"
+    },
+    {
+      "ja": "矢部一",
+      "en": "Yabe",
+      "gender": "M",
+      "role": "Interviewee",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "E09M_044"
+      ],
+      "status": "surname only"
+    },
+    {
+      "ja": "佐々木重太郎",
+      "en": "Shigetaro Sasaki",
+      "gender": "M",
+      "role": "Night cleaner who used the name Shiozaki",
+      "personality": null,
+      "nickname": "Shige, old Shiozaki",
+      "sources": [
+        "E09M_112",
+        "E09M_129",
+        "E09M_139"
+      ]
+    },
+    {
+      "ja": "中村みやこ",
+      "en": "Miyako Nakamura",
+      "gender": "F",
+      "role": "First victim in the current series",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory"
+      ]
+    },
+    {
+      "ja": "田代正子",
+      "en": "Masako Tashiro",
+      "gender": "F",
+      "role": "Victim in the current case",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory"
+      ]
+    },
+    {
+      "ja": "樫井尚之",
+      "en": "Naoyuki Kashii",
+      "gender": "M",
+      "role": "Medical student found at the shrine",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "E06M_012"
+      ]
+    },
+    {
+      "ja": "三好光子",
+      "en": "Mitsuko Miyoshi",
+      "gender": null,
+      "role": "Case reference",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "memory"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "中西圭吾",
+      "en": "Keigo Nakanishi",
+      "gender": null,
+      "role": "Character played by Shigeki Hosokawa",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast",
+        "EMK0_000"
+      ],
+      "status": "provisional"
+    },
+    {
+      "ja": "宮坂",
+      "en": "Miyasaka",
+      "gender": null,
+      "role": "Task force chief",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast"
+      ],
+      "status": "surname only"
+    },
+    {
+      "ja": "佐竹",
+      "en": "Satake",
+      "gender": null,
+      "role": "Researcher",
+      "personality": null,
+      "nickname": null,
+      "sources": [
+        "cast"
+      ],
+      "status": "surname only"
+    }
+  ],
+  "locations": [
+    {
+      "ja": "ひばり亭",
+      "en": "Hibari-tei",
+      "sources": [
+        "news",
+        "story"
+      ]
+    },
+    {
+      "ja": "大衆食堂ニコセ",
+      "en": "Nikose Cafeteria",
+      "sources": [
+        "map",
+        "memory"
+      ]
+    },
+    {
+      "ja": "荒川区",
+      "en": "Arakawa Ward",
+      "sources": [
+        "news"
+      ]
+    },
+    {
+      "ja": "西日暮里",
+      "en": "Nishi-Nippori",
+      "sources": [
+        "memory"
+      ]
+    },
+    {
+      "ja": "プール",
+      "en": "Swimming Pool",
+      "sources": [
+        "map"
+      ]
+    },
+    {
+      "ja": "空きビル",
+      "en": "Vacant Building",
+      "sources": [
+        "map"
+      ]
+    },
+    {
+      "ja": "清竹の部屋",
+      "en": "Kiyotake's Room",
+      "sources": [
+        "map"
+      ]
+    },
+    {
+      "ja": "篤の書斎",
+      "en": "Atsushi's Study",
+      "sources": [
+        "map"
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "ja": "橘財団",
+      "en": "Tachibana Foundation",
+      "sources": [
+        "EOR"
+      ]
+    },
+    {
+      "ja": "脳生理学研究所",
+      "en": "Institute of Brain Physiology",
+      "sources": [
+        "lab"
+      ]
+    },
+    {
+      "ja": "町谷署",
+      "en": "Machiya Police Station",
+      "sources": [
+        "E02M_005",
+        "map"
+      ]
+    },
+    {
+      "ja": "警視庁",
+      "en": "Tokyo Metropolitan Police",
+      "sources": [
+        "lab"
+      ]
+    },
+    {
+      "ja": "捜査一課",
+      "en": "First Investigation Division",
+      "sources": [
+        "memory"
+      ]
+    },
+    {
+      "ja": "第十南小学校",
+      "en": "Daiju Minami Elementary",
+      "sources": [
+        "E04M_136",
+        "map"
+      ]
+    },
+    {
+      "ja": "城南大学",
+      "en": "Jonan University",
+      "sources": [
+        "map"
+      ]
+    },
+    {
+      "ja": "心理学研究室",
+      "en": "Psychology Lab",
+      "sources": [
+        "map"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "ja": "ラボ",
+      "en": "the Lab",
+      "sources": [
+        "EOR"
+      ]
+    },
+    {
+      "ja": "サイコダイブ",
+      "en": "psycho-dive",
+      "sources": [
+        "press"
+      ]
+    },
+    {
+      "ja": "記憶",
+      "en": "memory",
+      "sources": [
+        "EOR"
+      ]
+    },
+    {
+      "ja": "被験者",
+      "en": "subject",
+      "sources": [
+        "lab"
+      ]
+    },
+    {
+      "ja": "拒絶反応",
+      "en": "rejection response",
+      "sources": [
+        "lab"
+      ]
+    },
+    {
+      "ja": "メロンパン",
+      "en": "melon bun",
+      "sources": [
+        "memory"
+      ]
+    },
+    {
+      "ja": "終了",
+      "en": "Exit",
+      "sources": [
+        "memory"
+      ]
+    },
+    {
+      "ja": "捜査状況",
+      "en": "Case status",
+      "sources": [
+        "memory"
+      ]
+    },
+    {
+      "ja": "ストーカー",
+      "en": "stalker",
+      "sources": [
+        "EMK1_000"
+      ]
+    }
+  ]
+}

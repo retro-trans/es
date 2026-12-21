@@ -1,0 +1,208 @@
+{
+ "1": [
+  "Loading file...",
+  "File loaded successfully.",
+  "",
+  "Could not load the file.",
+  "",
+  "The file is corrupt.",
+  "Unable to load it."
+ ],
+ "2": [
+  "Saving requires a card",
+  "with 10 free blocks.",
+  "Insert the card into",
+  "slot 1 on controller A.",
+  "Continue without saving?",
+  ""
+ ],
+ "3": [
+  "You can visit the secret es",
+  "website on the Internet.",
+  "Save this address to visit",
+  "the secret site using",
+  "Dream Passport."
+ ],
+ "6": [
+  "Insert Disc 1",
+  "Insert Disc 2",
+  "Insert Disc 3",
+  "to continue.",
+  "Yes / No",
+  "Yes / No",
+  "This will overwrite",
+  "your file.",
+  "Continue?"
+ ],
+ "7": [
+  "Load this",
+  "file?",
+  "Insert the memory card",
+  "with your save file into",
+  "slot 1 on controller A.",
+  "Do not remove the card",
+  "while loading."
+ ],
+ "8": [
+  "Wrong Dreamcast disc.",
+  "Insert Disc 1",
+  "Wrong Dreamcast disc.",
+  "Insert Disc 2",
+  "Wrong Dreamcast disc.",
+  "Insert Disc 3",
+  "and try again."
+ ],
+ "9": [
+  "To save this address,",
+  "you need 2 free blocks on",
+  "a memory card. Insert it in",
+  "expansion slot 1 on",
+  "controller A."
+ ],
+ "11": [
+  "Wrong disc.",
+  "Please insert Disc 1",
+  "Wrong disc.",
+  "Please insert Disc 2",
+  "Wrong disc.",
+  "Please insert Disc 3",
+  "and try again."
+ ],
+ "12": [
+  "Memory card removed.",
+  "Insert it in slot 1",
+  "on controller A."
+ ],
+ "13": [
+  "Save failed. Insert the",
+  "same card as before into",
+  "slot 1 on controller A.",
+  "Your progress won't be saved.",
+  "Continue playing?"
+ ],
+ "14": [
+  "Insert the memory card",
+  "with your save file into",
+  "slot 1 on controller A.",
+  "Leave it in while loading."
+ ],
+ "15": [
+  "Save this",
+  "address?",
+  "Address saved",
+  "successfully.",
+  "Could not save",
+  "the address."
+ ],
+ "16": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "This will erase",
+  "your file.",
+  "Continue?"
+ ],
+ "17": [
+  "Insert a memory card",
+  "in slot 1 on controller A.",
+  "Are you ready?",
+  "",
+  "",
+  "Save failed."
+ ],
+ "19": [
+  "Created an es save",
+  "on the card in",
+  "slot 1 on controller A."
+ ],
+ "20": [
+  "No es save file found.",
+  "Select NEW GAME",
+  "to start."
+ ],
+ "22": [
+  "Kiyotake's Room",
+  "Machiya PD • Detectives",
+  "Swimming Pool",
+  ""
+ ],
+ "23": [
+  "Daiju Minami Elementary",
+  "Jonan University",
+  "Psychology Lab",
+  "Atsushi's Study"
+ ],
+ "24": [
+  "Cafeteria",
+  "“Nikose”",
+  "Vacant Bldg.",
+  "Hibari-tei"
+ ],
+ "25": [
+  "Kiyotake's Room 2",
+  "Kiyotake's Room 3",
+  "Machiya PD 2",
+  ""
+ ],
+ "26": [
+  "Machiya PD 3",
+  "    Atsushi's Study 2",
+  "",
+  "(Clear Data)"
+ ],
+ "27": [
+  "Who Are You?",
+  "In the Ambulance",
+  "Memory Collapse",
+  "(Clear Data)"
+ ],
+ "28": [
+  "Epilogue 1",
+  "Epilogue 2",
+  "Epilogue 3",
+  "(Clear Data)"
+ ],
+ "29": [
+  "Load",
+  "Exit",
+  "Start"
+ ],
+ "33": [
+  "Start of Disc 1",
+  "Start of Disc 2",
+  "Start of Disc 3",
+  "Final Scene"
+ ],
+ "38": [
+  "01  Opening",
+  "02  Ambulance",
+  "03  Main Theme",
+  "04  Prologue",
+  "05  Kiyotake's Room 1",
+  "06  Machiya PD"
+ ],
+ "39": [
+  "07  Swimming Pool",
+  "08  Daiju Minami",
+  "Jonan Psychology Lab",
+  "10  Atsushi's Study",
+  "11  Nikose Cafeteria",
+  "09"
+ ],
+ "40": [
+  "12  Vacant Building",
+  "13  Kiyotake's Room 2",
+  "14  Hibari-tei",
+  "15  Epilogue",
+  "16  Ending",
+  "17  Bad End"
+ ],
+ "43": [
+  "Web Address",
+  "Making Of",
+  "Exit"
+ ]
+}
