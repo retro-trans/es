@@ -1,4 +1,4 @@
-"""Isolated Flycast controller and raw guest framebuffer reader."""
+"""Isolated Flycast controller, window capture and guest framebuffer reader."""
 from disc import *
 import argparse, os, time, subprocess, shutil, uuid
 import numpy as np
@@ -16,18 +16,19 @@ def instance():
     import psutil
     for p in psutil.process_iter(['exe']):
         if p.info['exe'] and Path(p.info['exe'])==EXE:return p
-def start(folder,n,gdb=False):
+def start(folder,n,gdb=False,framebuffer=False):
     if instance():raise ValueError('Project Flycast already active')
     disc=gdi(folder,n)
     (EMU/'emu.cfg').write_text(f"""[audio]
 volume = 0
+VmuSound = no
 [config]
 Debug.GDBEnabled = {'yes' if gdb else 'no'}
 Debug.GDBPort = {PORT}
 Debug.GDBWaitForConnection = no
 UseReios = yes
 rend.Resolution = 480
-rend.EmulateFramebuffer = yes
+rend.EmulateFramebuffer = {'yes' if framebuffer else 'no'}
 Dreamcast.SavestatePath = {WORK / 'emulator/states'}
 [window]
 fullscreen = no
@@ -59,6 +60,45 @@ def request(cmd,arg=0,length=0):
             return id
         time.sleep(.05)
     raise TimeoutError('No vblank response. See frame, boot.log and error.log.')
+def capture_window():
+    """Capture the final PowerVR output with the default graphics settings."""
+    import ctypes, ctypes.wintypes, sys, threading
+    proc=instance()
+    if not proc:raise ValueError('Project Flycast is not running')
+    sys.path.append(str(WORK/'cache/capture'))
+    try:
+        from windows_capture import WindowsCapture
+    except ImportError as exc:
+        raise RuntimeError('Install the optional window capture dependencies in docs/debug_tools.md') from exc
+    user=ctypes.windll.user32
+    handles=[]
+    @ctypes.WINFUNCTYPE(ctypes.c_bool,ctypes.c_void_p,ctypes.c_void_p)
+    def find(hwnd,_):
+        pid=ctypes.wintypes.DWORD()
+        user.GetWindowThreadProcessId(hwnd,ctypes.byref(pid))
+        if pid.value==proc.pid and user.IsWindowVisible(hwnd):
+            rect=ctypes.wintypes.RECT()
+            user.GetClientRect(hwnd,ctypes.byref(rect))
+            if rect.right>=320 and rect.bottom>=240:handles.append(hwnd)
+        return True
+    user.EnumWindows(find,0)
+    if len(handles)!=1:raise RuntimeError('Expected one visible project Flycast window')
+    capture=WindowsCapture(window_hwnd=handles[0],cursor_capture=False)
+    done=threading.Event()
+    path=WORK/'ui'/('window-'+uuid.uuid4().hex[:10]+'.png')
+    @capture.event
+    def on_frame_arrived(frame,capture_control):
+        if not done.is_set():
+            frame.save_as_image(str(path))
+            done.set()
+    @capture.event
+    def on_closed():done.set()
+    control=capture.start_free_threaded()
+    try:done.wait(8)
+    finally:control.stop()
+    if not path.is_file():raise TimeoutError('No Flycast window frame received')
+    print(path)
+
 def capture():
     id=request('shot')
     frame,base,ctrl,size=map(int,(EMU/(id+'.txt')).read_text().split())
@@ -72,21 +112,23 @@ def capture():
     print(path)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('cmd',choices=['start','stop','shot','press','snapshot','dump','status','axis','watch'])
+    p.add_argument('cmd',choices=['start','stop','shot','window','press','snapshot','dump','status','axis','watch'])
     p.add_argument('arg',nargs='?',default='1')
     p.add_argument('length',nargs='?',type=int,default=5)
     p.add_argument('--original',action='store_true')
     p.add_argument('--gdb',action='store_true')
+    p.add_argument('--framebuffer',action='store_true',help='Use full framebuffer emulation for raw VRAM captures')
     p.add_argument('--write',action='store_true')
     a=p.parse_args()
     if a.cmd=='start':
         from build import BUILD
         folder=(SOURCE if a.original else BUILD)/('disc'+a.arg)
         if not a.write:print('Would start muted',EXE,folder)
-        else:start(folder,a.arg,a.gdb)
+        else:start(folder,a.arg,a.gdb,a.framebuffer)
     elif a.cmd=='status':print(instance(),(EMU/'frame').read_text() if (EMU/'frame').exists() else '-')
     elif a.cmd=='stop':request('quit')
     elif a.cmd=='shot':capture()
+    elif a.cmd=='window':capture_window()
     elif a.cmd=='watch':
         addr=int(a.arg,0)
         if addr%4 or not 0x8c000000<=addr<=0x8cfffffc or not 1<=a.length<=36000:raise ValueError('Use aligned RAM and 1..36000 frames')

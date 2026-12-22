@@ -8,33 +8,31 @@ Join the [Retro translation Discord](https://discord.gg/nZBZfTDfCP) to help proo
 
 ## Play it
 
-[Download es English v0.5.0](https://github.com/retro-trans/es/releases/tag/v0.5.0) for the three Japanese Dreamcast discs. It includes English menus, investigation text, native subtitles and two minigame prompts. Supply your own copy of the game.
+[Download es English v0.5.1](https://github.com/retro-trans/es/releases/tag/v0.5.1) for the three Japanese Dreamcast discs. Supply your own game. Full patches use the original Japanese CUE and three BIN tracks. Upgrades use the exact English v0.5.0 GDI sets produced by Retro Trans.
+
+**Flycast** · Leave Full Framebuffer Emulation off. Movies, investigation dialogue and button prompts use [PowerVR textured polygons](docs/native_subtitles.md). Boot the new disc fresh. An old emulator save state can retain the previous renderer.
 
 ### Apply
 
-Extract each original **CUE and three BIN tracks** into its own folder. Keep the filenames referenced by the CUE. Use separate output folders and keep all three patched discs on the same version.
+1. Open **Automatic** in [Retro Trans for Windows v0.5.29](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.29). Choose the original Disc 1 CUE or the v0.5.0 `disc.gdi`. Keep the companion tracks beside the descriptor.
+2. Select **Latest**, confirm the disc number and v0.5.1, choose **GDI** and patch to a new folder. Allow at least 12 GB of free working space. Repeat for Discs 2 and 3 with separate output folders.
+3. Back up your VMU. Start Disc 1's new `disc.gdi` and change discs when prompted. Compatibility with every existing save is unverified.
 
-**Automatic** · In [Retro Trans for Windows v0.5.28](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.28), open **Automatic** and choose Disc 1's original CUE. Select **Latest**, confirm the disc and version, choose **GDI** and a new folder, then click **Patch**. Repeat for Discs 2 and 3. Allow at least 12 GB of free working space.
+**Manual** · Open the **DCP** tab, select the input and matching patch below, choose **GDI** and a new output folder, then click **Apply DCP**. Use one patch per disc.
 
-**Manual** · In the **DCP** tab, choose the original CUE and the matching patch below. For example, pair `Es (Japan) (Disc 1).cue` with the Disc 1 patch. Choose **GDI** and a new folder, then click **Apply DCP**.
+| Disc | Japanese T45501M V1.001 CUE/BIN | English v0.5.0 GDI |
+| --- | --- | --- |
+| 1 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc1.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc1-from-v0.5.0.dcp) |
+| 2 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc2.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc2-from-v0.5.0.dcp) |
+| 3 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc3.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc3-from-v0.5.0.dcp) |
 
-| Japanese CUE/BIN set | Full patch |
-| --- | --- |
-| Disc 1 of 3 | [es-English-v0.5.0-Disc1.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc1.dcp) |
-| Disc 2 of 3 | [es-English-v0.5.0-Disc2.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc2.dcp) |
-| Disc 3 of 3 | [es-English-v0.5.0-Disc3.dcp](https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc3.dcp) |
-
-Compare your BIN track sizes and SHA-256 hashes with [DCP-AUTOMATIC.json](https://github.com/retro-trans/es/releases/download/v0.5.0/DCP-AUTOMATIC.json). Check the release files with [SHA256SUMS.txt](https://github.com/retro-trans/es/releases/download/v0.5.0/SHA256SUMS.txt) and the rebuilt GDI files with [VALIDATION.json](https://github.com/retro-trans/es/releases/download/v0.5.0/VALIDATION.json).
-
-Start with the resulting Disc 1 `disc.gdi` and change discs when prompted. The verified route uses original CUE/BIN input and GDI output.
-
-Back up your VMU and boot the patched disc fresh. An emulator save state can retain the old executable. Compatibility with every existing save has not been verified.
+Compare your track sizes and SHA-256 hashes with [DCP-AUTOMATIC.json](https://github.com/retro-trans/es/releases/download/v0.5.1/DCP-AUTOMATIC.json). Check downloads against [SHA256SUMS.txt](https://github.com/retro-trans/es/releases/download/v0.5.1/SHA256SUMS.txt) and rebuilt GDI files against [VALIDATION.json](https://github.com/retro-trans/es/releases/download/v0.5.1/VALIDATION.json).
 
 **Controls** · When the yellow **X** appears in the upper right, press Dreamcast X to open the controls guide. In Kiyotake's Room, press X again for D-pad controls and a third time to close it. In Dive Tuning, tap Dreamcast **A** when **Press A** appears. On a standard PS4 layout these buttons are Square and Cross respectively.
 
 ## Check the translation
 
-Download [Scenes.html](https://github.com/retro-trans/es/releases/download/v0.5.0/Scenes.html) and open it locally, or run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,480 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
+Download [Scenes.html](https://github.com/retro-trans/es/releases/download/v0.5.1/Scenes.html) and open it locally, or run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,480 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
 
 ## Translate it
 
@@ -70,4 +68,4 @@ This is a free fan translation. Please do not sell the patch or distribute patch
 
 English covers 58 movie recordings, 154 investigation voice recordings, and 559 distinct texture entries. These figures describe the identified assets. They do not establish a completion percentage. Original credits, VMU metadata, writing embedded in video and some background text remain Japanese or unverified.
 
-The native renderer passed 3,822 simulated page draws. Flycast checks covered the opening, investigation dialogue, save prompts and both guide pages in Kiyotake's Room. All routes, disc changes, endings, bonus content and real hardware still need testing. See the [changelog](CHANGELOG.md).
+The native renderer passed 3,822 simulated page draws. Flycast checks covered the opening, investigation dialogue, save prompts, Dive Tuning and both guide pages in Kiyotake's Room. All routes, disc changes, endings, bonus content and real hardware still need testing. See the [changelog](CHANGELOG.md).

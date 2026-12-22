@@ -19,8 +19,8 @@ def glyphs():
     # Each pixel uses one coverage bit and three bits of gray. OR-ing a
     # neighboring letter's black edge (1) leaves every ink shade intact.
     def rgb(n):
-        gray=(n>>1)*255//7
-        return (gray>>3)*0x801 | (gray>>2)<<5
+        # ARGB4444. Zero is transparent, one is opaque black.
+        return 0xf000 | (((n>>1)*15+3)//7)*0x111 if n else 0
     palette=[rgb(i&15) | (rgb(i>>4)<<16) for i in range(256)]
     bits=[]
     for i in range(32,127):
@@ -69,10 +69,10 @@ def button_prompt(guide=False):
                      (x+radius)*scale-1,(y+radius)*scale-1),color)
     label(x,y,'X' if guide else 'A',20 if guide else 30,'black',0)
     img=img.resize((w,h),Image.Resampling.LANCZOS)
-    # 0x0001 is reserved for a skipped pixel. Opaque black is 0x0000.
-    pixels=[1 if a<128 else ((r>>3)<<11)|((g>>2)<<5)|(b>>3)
+    # ARGB4444, with zero alpha outside the icon.
+    pixels=[0 if a<128 else 0xf000|((r>>4)<<8)|((g>>4)<<4)|(b>>4)
             for r,g,b,a in struct.iter_unpack('4B',img.tobytes())]
-    assert pixels.count(1)==sum(a<128 for a in img.getchannel('A').tobytes())
+    assert pixels.count(0)==sum(a<128 for a in img.getchannel('A').tobytes())
     name='guide_icon' if guide else 'prompt'
     return f'#define {name.upper()}_W {w}\n#define {name.upper()}_H {h}\n'+table(name,'u16',pixels)
 
@@ -140,7 +140,7 @@ def generate():
                     for line in page:
                         text=(' '+line+' ').encode('ascii')
                         w=sum(font[c][1] for c in text)
-                        assert 0<w<=290
+                        assert 0<w<=288
                         desc.append((len(strings),w))
                         strings+=text+b'\0'
                     if len(desc)==1:desc.append((0,0))
@@ -195,8 +195,16 @@ def executable(original):
     # Partition the SDK heap before it is initialized. Leave the BSS end unchanged.
     word(0x27e00,0x8c10898c,0x8c0fc414)
     word(0xfc414,0x00090009,BASE+0x20000-32)
-    # Return from the original framebuffer service via the subtitle renderer.
-    patch(0xfc408,bytes.fromhex('f66af66bf66cf66d0b00f66e'),struct.pack('<HHHHI',0xd001,0x402b,9,9,BASE))
+    # Both SDK end-of-scene callers share this literal. Preserve the flip service.
+    word(0xc8750,0x8c0e4d00,BASE)
+    # Preserve the 4 MiB bank boundary and the second bank start. Shorten
+    # allocator lengths before the SDK creates its two free lists. Branch
+    # via padding at the end of the 8 MiB allocator initialization routine.
+    # bra f9aec / mov.l r4,@r8 / nop
+    patch(0xf9a7a,bytes.fromhex('422d4228422a'),struct.pack('<3H',0xa037,0x2842,9))
+    # mov.l len0,r2 / mov.l r2,@r13 / mov.l len1,r2 / bra f9a80 / mov.l r2,@r10
+    patch(0xf9aec,b'\x09\x00'*10,struct.pack('<6H2I',
+          0xd202,0x2d22,0xd202,0xafc5,0x2a22,9,0x3e0000,0x3f4000))
     # All callers of the retail guide use these SH-4 literal pool entries.
     # Keep its input handling, page selection and drawing intact.
     for address in (0x111f4,0x1134c,0x144cc,0x15898,0x1a978,0x1aab0,0x1ae8c,0x1b20c,

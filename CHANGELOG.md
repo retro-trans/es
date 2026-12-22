@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.1 · 2026-12-22 · PowerVR subtitles and button prompts
+
+- Added full patches for all three Japanese discs and upgrades from the corresponding v0.5.0 GDI sets.
+- Moved movie captions, investigation dialogue, the controls guide X and the Dive Tuning A prompt to the game's translucent PowerVR list. This addresses [missing captions in Flycast](https://github.com/retro-trans/es/issues/1) with Full Framebuffer Emulation off.
+- Preserved subtitle timing, outlined proportional text, controller logic and all original media. The SDK now reserves 176 KiB of texture memory. Console performance and full-route memory use still need testing.
+- Added packet and texture replay tests, a Windows Flycast window capture command and an optional full framebuffer setting for raw captures.
+- Fixed analog stick scaling in the Flycast debug tool so it can exercise Dive Tuning.
+- Booted all three discs with default Flycast rendering. On Disc 1, verified the opening captions, standalone hospital dialogue, both guide pages and the Dive Tuning confirmation window.
+- Applied all three local DCP patches to original Japanese CUE/BIN sets and checked the rebuilt game files, boot code and CD audio. See the [renderer tests and limitations](docs/native_subtitles.md#verification).
+
 ## 0.5.0 · 2026-12-21 · English translation for all three discs
 
 - Published the [first full Dreamcast patches](https://github.com/retro-trans/es/releases/tag/v0.5.0) for the Japanese T45501M v1.001 CUE/BIN sets. The English build uses the game files tested in 0.2.3.

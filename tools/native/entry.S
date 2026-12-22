@@ -1,13 +1,8 @@
 ! Entry is copied with its data to 8cfc9700 before the game's BSS clear.
-! The original flip function saved r10..r14. Its normal exit jumps here.
+! The game's end-of-scene call lands here before the SDK closes the TA lists.
 .section .entry,"ax"
 .global entry
 entry:
-    mov.l @r15+,r10
-    mov.l @r15+,r11
-    mov.l @r15+,r12
-    mov.l @r15+,r13
-    mov.l @r15+,r14
     sts.l pr,@-r15
     sts.l mach,@-r15
     sts.l macl,@-r15
@@ -17,10 +12,12 @@ entry:
     lds.l @r15+,macl
     lds.l @r15+,mach
     lds.l @r15+,pr
-    rts
+    mov.l .Lfinish,r0
+    jmp @r0
     nop
 .balign 4
 .Lrender: .long render
+.Lfinish: .long 0x8c0e4d00
 
 ! Each stock call to the X guide comes here with its original arguments.
 ! Record this frame's poll, then tail-call the unchanged game routine.

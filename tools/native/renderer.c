@@ -1,4 +1,4 @@
-/* Runs at the return of the game's display-buffer swap. No allocation or IO. */
+/* Submit overlays immediately before the game closes the PowerVR scene. */
 typedef unsigned int u32;
 typedef unsigned short u16;
 typedef unsigned char u8;
@@ -13,10 +13,11 @@ typedef struct { u16 pos, width; } Glyph;
 #define LEN(a) (sizeof(a)/sizeof((a)[0]))
 typedef struct { u32 total, pos, clip, age; } Channel;
 typedef struct {
-    u32 magic, calls, frames, painted, lastfb, channel, sample, cue;
+    u32 magic, calls, frames, painted, lastptr, channel, sample, cue;
     Channel streams[5];
+    u32 prompts, slot, loaded, uploads, icons, rejected;
 } State;
-static State s __attribute__((section(".state"))) = {.magic=0x53554232, .lastfb=~0U};
+static State s __attribute__((section(".state"))) = {.magic=0x53554232};
 static int valid(u32 p) {
     return !(p&3) && p>=0x8c000000 && p<=0x8cffff00;
 }
@@ -97,20 +98,20 @@ static u32 current(u32 channel) {
     }
     return 0;
 }
-/* Use an aligned halfword write at a silhouette edge, leaving its neighbor
-   untouched. The 32-bit aperture is little endian on Dreamcast. */
-typedef u16 Pixel __attribute__((__may_alias__));
-static inline void pair(volatile u32 *dst,u32 mask) {
-    if(!mask) return;
-    u32 color=palette[mask];
-    if(!(mask&15)) ((volatile Pixel *)dst)[1]=(u16)(color>>16);
-    else if(!(mask&240)) ((volatile Pixel *)dst)[0]=(u16)color;
-    else *dst=color;
-}
-static void line(volatile u32 *fb,u32 off,u32 width) {
+/* The 64-bit VRAM aperture is linear for textures. All writes are aligned
+   pairs. Two slots hold a 512x64 texture and a 64x64 overflow for wide
+   lines. Both prompts share one persistent 256x64 texture. */
+#define MAIN(slot) (0x3e0000u + (slot)*0x10000u)
+#define TAIL(slot) (0x7f4000u + (slot)*0x2000u)
+#define ICONS 0x7f8000u
+#define TEX(offset) RAM(0xa4000000u+(offset))
+#define TR_PTR 0x8cf88508u
+
+static void line(u32 off,u32 width,u32 y0) {
     const u8 *src=strings+off;
     const Glyph *prev=font;
-    fb+=(320-width)>>1;
+    u32 x=(320-width)>>1;
+    u32 origin=x;
     while(*src) {
         const Glyph *g=font+*src++;
         const Glyph *next=font+*src;
@@ -118,22 +119,74 @@ static void line(volatile u32 *fb,u32 off,u32 width) {
         const u8 *right=bits+next->pos;
         const u8 *p=bits+g->pos;
         u32 w=g->width;
-        volatile u32 *dst=fb;
         for(u32 y=0;y<HEIGHT;y++) {
-            /* Outer pairs hold only black contours. Merge them with the
-               adjacent cell before writing, so strokes never erase ink. */
-            pair(dst,p[1] | left[prev->width+1]);
-            for(u32 x=1;x+1<w;x++) pair(dst+x,p[x+1]);
-            pair(dst+w-1,p[w] | *right);
+            u32 col=x-origin;
+            for(u32 i=0;i<w;i++,col++) {
+                u32 mask=p[i+1];
+                if(!i) mask|=left[prev->width+1];
+                if(i+1==w) mask|=right[0];
+                u32 at=col<256 ? MAIN(s.slot)+((y0+y)*256+col)*4
+                               : TAIL(s.slot)+((y0+y)*32+col-256)*4;
+                *TEX(at)=palette[mask];
+            }
             p+=w+2;
             left+=prev->width+2;
             right+=next->width+2;
-            dst+=320;
         }
         prev=g;
-        fb+=w;
+        x+=w;
     }
 }
+
+static void upload_icon(const u16 *pixels,u32 x,u32 w,u32 h) {
+    for(u32 y=0;y<h;y++) {
+        volatile u32 *dst=TEX(ICONS+512*y+2*x);
+        for(u32 i=0;i<w;i+=2,pixels+=2)
+            *dst++=pixels[0]|((u32)pixels[1]<<16);
+    }
+}
+
+/* Exact IEEE-754 bits for small unsigned coordinates and power-of-two
+   fractions. No dependence on the game's FPU register bank or FPSCR. */
+static u32 coord(u32 value,u32 shift) {
+    if(!value) return 0;
+    u32 exponent=127+10-shift;
+    while(value<1024) { value<<=1; exponent--; }
+    return (exponent<<23)|((value&1023)<<13);
+}
+
+#ifndef HOST_TEST
+/* The game streams translucent packets through both SH-4 store queues
+   directly into the TA. Mirror that path, including the moving pointer
+   used by the SDK to decide whether the list contains any primitives. */
+static void packet(u32 *cursor,u32 a,u32 b,u32 c,u32 d,u32 e,u32 f,u32 g) {
+    volatile u32 *q=RAM(0xe0000000u|(*cursor&0x03ffffffu));
+    q[0]=a; q[1]=b; q[2]=c; q[3]=d;
+    q[4]=e; q[5]=f; q[6]=g; q[7]=0;
+    __asm__ volatile("pref @%0" : : "r"(q) : "memory");
+    *cursor+=32;
+}
+#endif
+
+/* Translucent textured strip, packed color, depth always, no Z writes,
+   source alpha, no fog, clamped nearest sampling, ARGB4444 linear layout. */
+static void quad(u32 *cursor,u32 base,u32 logw,u32 x,u32 y,u32 u,u32 v,u32 w,u32 h) {
+    u32 l=coord(x,0),r=coord(x+w,0),t=coord(y,0),b=coord(y+h,0);
+    u32 u0=coord(u,logw),u1=coord(u+w,logw),v0=coord(v,6),v1=coord(v+h,6);
+    const u32 z=0x47800000;
+    packet(cursor,0x8284000a,0xe4800000,0x94918403|((logw-3)<<3),
+           0x14000000|(base>>3),0,0,0);
+    packet(cursor,0xe0000000,l,t,z,u0,v0,~0u);
+    packet(cursor,0xe0000000,l,b,z,u0,v1,~0u);
+    packet(cursor,0xe0000000,r,t,z,u1,v0,~0u);
+    packet(cursor,0xf0000000,r,b,z,u1,v1,~0u);
+}
+static void caption(u32 *cursor,u32 width,u32 y,u32 v) {
+    u32 x=((320-width)>>1)*2,w=width*2;
+    quad(cursor,MAIN(s.slot),9,x,y,0,v,w>512?512:w,HEIGHT);
+    if(w>512) quad(cursor,TAIL(s.slot),6,x+512,y,0,v,w-512,HEIGHT);
+}
+
 /* The Dive Tuning update at 8c01a660 dispatches case 8 to 8c01a9bc.
    This is the only case polling the scene transition (8c01cd86).
    The scene's condition 5 reads the new A press at 8c0387bc. */
@@ -148,45 +201,50 @@ static int dive_ready(void) {
     return update==0x8c01e8b4 || update==0x8c01e98e || update==0x8c022754;
 }
 extern volatile u32 guide_seen;
-static void draw_icon(volatile u32 *fb,u32 offset,const u16 *src,u32 w,u32 h) {
-    volatile Pixel *dst=(volatile Pixel *)fb+offset;
-    for(u32 y=0;y<h;y++) {
-        for(u32 x=0;x<w;x++) {
-            u16 pixel=*src++;
-            if(pixel!=1) dst[x]=pixel;
-        }
-        dst+=640;
-    }
-}
 void render(void) {
     s.calls++;
-    u32 base=REG(0xa05f8050);
-    if(base==s.lastfb || (base!=0x200000 && base!=0x600000)) return;
-    s.lastfb=base;
     u32 polled=guide_seen;
     guide_seen=0;
-    if((REG(0xa05f8044)&13)!=5 || (REG(0xa05f805c)&0xfffff)!=0x3b93f) return;
-    s.frames++;
     s.cue=0;
-    volatile u32 *fb=RAM(0xa5000000+base);
-    /* 8c73794c blocks X when paused. Open pages already have an X. */
-    if(polled && !REG(0x8c73794c) && !REG(0x8c70f9ac))
-        draw_icon(fb,32*640+580,guide_icon,GUIDE_ICON_W,GUIDE_ICON_H);
-    if(dive_ready()) draw_icon(fb,340*640+(640-PROMPT_W)/2,prompt,PROMPT_W,PROMPT_H);
-    for(u32 i=0;i<5;i++) {
-        u32 id=current(i);
-        if(!id) continue;
-        const Cue *cue=cues+id-1;
-        volatile u32 *bottom=RAM(0xa5000000+base+1280*(448-HEIGHT));
-        if(id==DATE_PAGE) {
-            /* The original film includes a date at the bottom of the frame. */
-            line(RAM(0xa5000000+base+1280*362),cue->a,cue->wa);
-        } else if(cue->wb) {
-            line(bottom-320*HEIGHT,cue->a,cue->wa);
-            line(bottom,cue->b,cue->wb);
-        } else line(bottom,cue->a,cue->wa);
-        s.cue=id;
-        s.painted++;
-        break;
+    s.prompts=0;
+    u32 cursor=REG(TR_PTR);
+    if(REG(0x8c10f274)!=0x3e0000 || REG(0x8c10f278)!=0x400000 ||
+       REG(0x8c10f27c)!=0x3f4000 || REG(0x8cf5bedc)!=0x8cf88500 ||
+       cursor<0x10000000 || cursor>0x107ffc00 || (cursor&31)) {
+        s.rejected++;
+        return;
     }
+    s.frames++;
+    if(polled && !REG(0x8c73794c) && !REG(0x8c70f9ac)) s.prompts|=1;
+    if(dive_ready()) s.prompts|=2;
+    for(u32 i=0;i<5;i++) {
+        s.cue=current(i);
+        if(s.cue) break;
+    }
+    if(!s.cue && !s.prompts) return;
+    if(s.prompts && !s.icons) {
+        upload_icon(guide_icon,0,GUIDE_ICON_W,GUIDE_ICON_H);
+        upload_icon(prompt,32,PROMPT_W,PROMPT_H);
+        s.icons=1;
+    }
+    const Cue *cue=s.cue ? cues+s.cue-1 : (const Cue *)0;
+    if(cue && s.loaded!=s.cue) {
+        s.slot^=1;
+        line(cue->a,cue->wa,0);
+        if(cue->wb) line(cue->b,cue->wb,HEIGHT);
+        s.loaded=s.cue;
+        s.uploads++;
+    }
+    REG(0xff000038)=16;
+    REG(0xff00003c)=16;
+    if(s.prompts&1) quad(&cursor,ICONS,8,580,32,0,0,GUIDE_ICON_W,GUIDE_ICON_H);
+    if(s.prompts&2) quad(&cursor,ICONS,8,(640-PROMPT_W)/2,340,32,0,PROMPT_W,PROMPT_H);
+    if(cue) {
+        u32 y=s.cue==DATE_PAGE ? 362 : 448-(cue->wb?2:1)*HEIGHT;
+        caption(&cursor,cue->wa,y,0);
+        if(cue->wb) caption(&cursor,cue->wb,y+HEIGHT,HEIGHT);
+        s.painted++;
+    }
+    s.lastptr=cursor;
+    REG(TR_PTR)=cursor;
 }

@@ -58,7 +58,8 @@ local function request()
         local result=replace_tile(tonumber(arg))
         local f=assert(io.open(id..'.result','w'));f:write(result);f:close()
     elseif cmd=='axis' then
-        flycast.input.setAxis(1,tonumber(arg),tonumber(len)-128)
+        -- Flycast takes a signed 16-bit axis. The Dreamcast reads its high byte.
+        flycast.input.setAxis(1,tonumber(arg),(tonumber(len)-128)*256)
     elseif cmd=='watch' then
         local addr=tonumber(arg)
         assert(addr%4==0 and addr>=0x8c000000 and addr<=0x8cfffffc)

@@ -1,14 +1,28 @@
-# Native subtitles · 0.5.0
+# Native subtitles · 0.5.1
 
 Start the patched Disc 1 GDI in a Dreamcast emulator, or use the workspace launcher for muted Flycast. The game draws subtitles itself. Remove the previous version's optional caption pair from any separate test profile before switching versions. Keep VMU backups. Disc changes should use this same version on all three discs.
 
 ## What is on disc
 
-The original 1ST_READ.BIN is identical on all three source discs. The local source builder checks its SHA-256, every patched instruction and the empty sector range before placing an expanded executable at LBA 46000. It changes only the boot file's ISO directory extent and length in both byte orders. The old executable remains at its retail location as unused bytes. AFS directories, movie packets, encoded audio, the IP boot sector and both low-density tracks remain untouched by the renderer. UI replacement tiles are applied separately.
+The original 1ST_READ.BIN is identical on all three source discs. The local source builder checks its SHA-256, every patched instruction and the empty sector range before placing an expanded executable at LBA 46000. It changes only the boot file's ISO directory extent and length in both byte orders. The old executable remains at its retail location as unused bytes. AFS directories, movie packets, encoded audio, the IP boot sector and both low-density tracks remain untouched by the renderer. UI replacement tiles are applied separately. Sector numbers describe local builds. The DCP patcher can repack the filesystem.
 
-The new entry point copies a 122,968-byte payload with the program, font, subtitle table and prompts to 0x8cfc9700 through the uncached alias before the original BSS clear. Startup resumes at 0x8c0bd2c0. The heap initializer's reference at 0x8c027e00 now points to a dedicated bound in alignment padding at 0x8c0fc414. This reserves 128 KiB for the hook plus a small alignment gap within 16 MiB of main RAM. The remaining SDK heap starts at 0x8cfe9700.
+The new entry point copies a 124,112-byte payload with the program, font, subtitle table and prompts to 0x8cfc9700 through the uncached alias before the original BSS clear. Startup resumes at 0x8c0bd2c0. The heap initializer's reference at 0x8c027e00 now points to a dedicated bound in alignment padding at 0x8c0fc414. This reserves 128 KiB for the hook plus a small alignment gap within 16 MiB of main RAM. The remaining SDK heap starts at 0x8cfe9700.
 
-The exit at 0x8c0fc408 of the display-buffer service branches to entry.S. It restores r10 through r14 and saves PR, MACH and MACL around the integer-only C routine. The routine checks the observed 640 × 480 RGB565 configuration and the two framebuffer offsets 0x200000 and 0x600000. It skips transparent pixels. When both pixels of an aligned RGB565 pair are covered, one 32-bit store paints them together. At single-pixel edges it issues a 16-bit store so the adjacent image pixel stays intact. It skips repeat calls for the same displayed buffer. The game redraws the buffer on subsequent swaps.
+## PowerVR overlays
+
+The 0.5.1 build leaves the stock display-buffer service intact. The two scene submission paths use the function pointer at 0x8c0c8750. The replacement saves PR, MACH and MACL, appends overlay polygons, restores the registers and tail-calls the original routine at 0x8c0e4d00. This puts the overlays in the same scene as the game graphics, before the SDK closes the lists. Flycast can render them with Full Framebuffer Emulation off.
+
+The SH-4 sends a translucent textured strip with four vertices per rectangle. It submits 32-byte packets through the store queues, with both QACRs set to 16 as in the SDK. The renderer checks the active list table and the aligned TA cursor at 0x8cf88508 before appending at most six strips (960 bytes). It advances the SDK cursor so even a frame that originally had an empty translucent list gets a proper list terminator. The renderer uses nearest sampling, source alpha, no depth writes and an always-pass depth test. It encodes positions and UVs with integer instructions to preserve the game's FPU state.
+
+The SDK's 8 MiB allocator initialization at 0x8c0f9a7a now reserves the top of each heap before it creates free lists. The boundary between banks remains 0x400000. The renderer checks both heap sizes and the second bank base at runtime. The following addresses are offsets in the linear texture aperture at 0xa4000000.
+
+| VRAM offset range | Use |
+| --- | --- |
+| 0x3e0000–0x3fffff | Two 512 × 64 ARGB4444 caption textures |
+| 0x7f4000–0x7f7fff | Two 64 × 64 extensions for lines wider than 512 pixels |
+| 0x7f8000–0x7fffff | One 256 × 64 texture containing the X and Press A prompts |
+
+The renderer uploads a caption only when the selected page changes. It alternates slots so the previous scene can finish sampling the old page. It submits fresh geometry on every scene where a cue or button is active. Opaque black is 0xf000. Transparent pixels use zero. The compiler rejects a line exceeding 576 pixels including padding. The longest line in this build is 572 pixels.
 
 ## Timing and layout
 
@@ -22,7 +36,7 @@ The table holds 212 recordings and 1,480 visible source cues. Long cues flow acr
 
 A small yellow **X** in the upper right means the controls guide is available. Tap Dreamcast X (Square on the project PS4 mapping) to open it. In Kiyotake's Room the next press switches from analog to D-pad instructions, and a third closes the guide. Scenes with one page close on the second press. The guide already displays its own X.
 
-The 16 address literals for the original guide handler at 0x8c02551e point to a short SH-4 routine at 0x8cfc9724. It sets a flag at 0x8cfc9738 and jumps to the original handler with its arguments and return address intact. On each new framebuffer the renderer consumes the flag once. It draws a 28 × 28 RGB565 icon at (580, 32) only when the game polled the guide, X input is enabled (0x8c73794c is zero), and the guide is closed (0x8c70f9ac is zero). The game still controls opening and closing the guide. The extra call path and video memory writes need console testing.
+The 16 address literals for the original guide handler at 0x8c02551e point to a short SH-4 routine at 0x8cfc9724. It sets a flag at 0x8cfc9738 and jumps to the original handler with its arguments and return address intact. On each scene submission the renderer consumes the flag once. It draws a 28 × 28 ARGB4444 icon at (580, 32) only when the game polled the guide, X input is enabled (0x8c73794c is zero), and the guide is closed (0x8c70f9ac is zero). The game still controls opening and closing the guide. The extra call path and texture uploads need console testing.
 
 Muted Flycast verification on Disc 1 covered Kiyotake's Room and the photo. All 616 opaque pixels matched the generated icon before and after opening the guide. The corner icon was absent on both stick and D-pad pages.
 
@@ -30,11 +44,9 @@ Muted Flycast verification on Disc 1 covered Kiyotake's Room and the photo. All 
 
 Tap Dreamcast **A** when the yellow button appears. The prompt stays visible throughout the game's confirmation stage, including when the image wobbles. The original timing and scoring still apply. No controller input is generated.
 
-The renderer checks gameplay mode, the active scene record and its update callback before reading the stage. The three callbacks at 0x8c01e8b4, 0x8c01e98e and 0x8c022754 call the shared routine at 0x8c01a660. Stage 8 polls the transition at 0x8c01aa06. In the opening scene, condition 5 at 0x8c0387bc checks the new A press. Retry stage 7 and accepted stage 9 both hide the prompt. The 140 × 48 RGB565 graphic starts at (250, 340), above the normal subtitle rows. Its transparent pixels skip writes.
+The renderer checks gameplay mode, the active scene record and its update callback before reading the stage. The three callbacks at 0x8c01e8b4, 0x8c01e98e and 0x8c022754 call the shared routine at 0x8c01a660. Stage 8 polls the transition at 0x8c01aa06. In the opening scene, condition 5 at 0x8c0387bc checks the new A press. Retry stage 7 and accepted stage 9 both hide the prompt. The 140 × 48 ARGB4444 graphic starts at (250, 340), above the normal subtitle rows. It uses the same transparent texture format as the captions.
 
-The prompt preview is a host replay using a captured Flycast frame and RAM with the stage changed to 8 offline. Host tests check every pixel for all 11 stages, the three callbacks, an unrelated scene, inactive gameplay and invalid pointers. The A prompt still needs live timing and hardware checks. Its 16-bit video writes are confined to the confirmation window.
-
-The DCP patcher can repack the filesystem. Sector numbers here describe the local development images.
+Host tests check all 11 stages, the three callbacks, an unrelated scene, inactive gameplay and invalid pointers. The game still owns every input and transition.
 
 ## Rebuild and test
 
@@ -54,7 +66,15 @@ The compiler rejects stale tables. The host replay maps the renderer's hardware 
 
 ## Verification
 
-Each disc boots the same 1,201,760-byte executable with SHA-256 `ea2ac991b393f3b508207ec9980802e84de22ab238470913954f95b4a44b6ad9`. Host replay builds an independent pixel mask from the padded glyphs and checks white, black, gray and transparent pixels against the renderer for all 3,822 cases.
+Each disc boots the same 1,202,912-byte executable with SHA-256 `c615c9aea2a537cf90a433b2da770d728bca3d66ef28c67f1b7be410fa2e0f33`. Host replay decodes the polygon packets, samples the uploaded textures and checks their pixels against an independent mask for all 3,822 decoder and page combinations. Each case also repeats with the same sample position, verifying that geometry is redrawn without a redundant upload.
+
+On Windows, muted Flycast v2.7-1-g44e4c7b50 booted all three local GDIs with default rendering and Full Framebuffer Emulation off. Discs 2 and 3 reached the Continue menu. The following gameplay checks used Disc 1 at 640 × 480 and captured the displayed window.
+
+- The opening date and all 48 pages of E00_000 appeared. Across 265 samples from that movie, all 1,643,211 opaque text and outline pixels matched the expected RGB values, including the part of long lines beyond 512 pixels.
+- After about 30 seconds idle at the hospital bed, the game played E00_003 as standalone investigation audio on channel 4. The two captions appeared in order and cleared. All 27,690 opaque pixels across nine samples matched. One disposable Flycast process stalled during shutdown after this test and was stopped with its VMU idle.
+- In Kiyotake's Room, the X prompt disappeared on both guide pages and returned when the guide closed. In Dive Tuning, X and Press A appeared together. All 616 opaque pixels of X and 3,285 of Press A matched the icon textures. The first window timed out, then pressing A in the next window advanced the game.
+
+### Earlier framebuffer tests
 
 Muted Flycast captures from Disc 1 of 0.2.1 show the date above the original lettering, a bright scene and two lines on a darker scene. Across all three discs, 126 SFD and 251 ADX entries including duplicates matched the original recordings byte for byte.
 
@@ -64,4 +84,4 @@ The [raw xdelta comparison](patch_sizes.json) covers the historical builds 0.1.0
 
 ## Limits
 
-Real hardware has not been tested. The smaller heap, video-memory writes in the display service, cache behavior at boot and relocation of the boot file need console validation. Unsupported framebuffer modes intentionally skip drawing. Long recording sequences, preloaded clips, overlapping voices, disc swaps and skip behavior need wider gameplay testing. Full-route timing and English editorial review are still open. The original recordings retain their Japanese voices and any writing baked into the video.
+Real hardware has not been tested. The SDK has 128 KiB less main memory and 176 KiB less texture space. Verify allocation under heavy texture loads, boot relocation, store-queue timing, translucent ordering and texture upload costs on a console. Observed free texture space can fall to 8 KiB in the first bank. If the heap layout or TA pointer checks fail, the overlay skips that scene. Long sequences, overlapping voices, disc swaps, skips, full routes and editorial review still need broader testing. The original recordings retain their Japanese voices and writing baked into the video.

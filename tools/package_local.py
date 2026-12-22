@@ -12,7 +12,8 @@ def package(write):
     (BUILD/'Readme.txt').write_text(f"""es | English test build {VERSION}
 Open Play Disc 1.cmd in this workspace for the muted Flycast setup.
 Keep the three disc directories intact. Use the emulator's change-disc command at swaps.
-The game draws both movie and investigation subtitles on the Dreamcast framebuffer.
+The game draws both movie and investigation subtitles as PowerVR textured polygons.
+Full Framebuffer Emulation can stay off. Boot the new GDI without an old save state.
 During Dive Tuning, tap Dreamcast A when the yellow A prompt appears.
 The small yellow X in the upper right means you can press Dreamcast X for controls.
 The GDI images work without any subtitle plug-in. Disable the old 0.1.0 Lua subtitle

@@ -33,6 +33,6 @@ After each edit run the following commands in order. Stop if any command fails. 
     py -3.11 tools/check_disc.py
     py -3.11 tools/package_local.py --write
 
-The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.0`. The disc test checks sectors, parity and original media. No codec or movie encoder is required.
+The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.1`. The disc test checks sectors, parity and original media. No codec or movie encoder is required.
 
 Boot the new GDI in each disc folder. The [debug launcher](debug_tools.md) requires a separate local Flycast installation. Local builds preserve original sector positions for comparison. The distributed DCP patches rebuild the filesystem, so compare the game file hashes when checking a local build against a DCP result. See [renderer limitations](native_subtitles.md#limits) before testing on hardware.
