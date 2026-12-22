@@ -177,11 +177,64 @@ class Renderer:
                     self.bounds.append([key,0,y,160,64,t,160,64])
                 r,g,b=np.array(img,'uint16').transpose(2,0,1)>>4
                 u[y:y+64,:160]=0xf000|(r<<8)|(g<<4)|b
-    def exit_button(self,k,x,y):
+            group,index=key.split('_')
+            start=int(index)+1
+            # The banner occupies the first 64 rows of a 480px-wide window.
+            page=np.hstack([self.get(f'{group}_{i:03}') for i in (start,start+1)])
+            mask=Image.new('L',(512,192))
+            font=ImageFont.truetype(FONT,20)
+            for i,t in enumerate(read('homepage')):
+                y=20+25*i
+                box=ImageDraw.Draw(mask).textbbox((240,y),t,font=font,anchor='mm')
+                l,top,r,b=box
+                assert 0<=l<r<=480 and 0<=top<b<=mask.height
+                ImageDraw.Draw(mask).text((240,y),t,255,font=font,anchor='mm')
+                self.bounds.append([f'{group}_{start:03}',l,64+top,r-l,b-top,t,r-l,b-top])
+            page[64:]=(((np.asarray(mask,'uint16')+8)//17)<<12)|0xfff
+            self.split(page,group,start,2)
+            self.exit_button(f'{group}_{start-6:03}',44,164,0xf488)
+            self.exit_button(f'{group}_{start-3:03}',34,1,0xf155)
+    def exit_button(self,k,x,y,bg=0xf199):
         u=self.get(k)
         mask=Image.new('L',(54,23))
         ImageDraw.Draw(mask).text((27,11),'Exit',255,font=ImageFont.truetype(FONT,20),anchor='mm')
-        u[y:y+23,x:x+54]=np.where(np.asarray(mask)>100,0xfd00,0xf199)
+        u[y:y+23,x:x+54]=np.where(np.asarray(mask)>100,0xfd00,bg)
+    def newsprint(self,img,key,box,text,size,columns=1,dark=False):
+        # A zoomed view shows roughly 230 texels across. The game also
+        # stretches the paper horizontally, so keep the vertical resolution.
+        x,y,w,h=box
+        gutter=16
+        width=min(188,(w-8-gutter*(columns-1))//columns)
+        short=len(text)<20
+        ratio=.9 if short else .8
+        for z in range(min(size,24),min(15,size)-1,-1):
+            f=ImageFont.truetype(FONT,z)
+            wrap=lines(text,f,int((width-2)/ratio))
+            step=round(z*1.18)
+            rows=(len(wrap)+columns-1)//columns
+            if rows*step<=h-8:break
+        else:raise ValueError((key,text[:18],rows*step,h))
+        start=x+(w-columns*width-(columns-1)*gutter)//2
+        top=y+4 if h>170 else y+(h-rows*step)//2
+        pen=ImageDraw.Draw(img)
+        for i in range(1,columns):
+            cx=start+i*(width+gutter)-gutter//2
+            pen.line((cx,top,cx,top+rows*step-1),fill=126)
+        for i,t in enumerate(wrap):
+            col,row=divmod(i,rows)
+            left=start+col*(width+gutter)
+            ty=top+row*step
+            l,a,r,b=f.getbbox(t,anchor='ls')
+            mask=Image.new('L',(r-l,step))
+            baseline=round(.9*z)
+            assert 0<=baseline+a and baseline+b<=step,(key,t,z,a,b)
+            ImageDraw.Draw(mask).text((-l,baseline),t,255,font=f,anchor='ls')
+            ink=round(mask.width*ratio)
+            assert ink<=width
+            if short or size>20:left+=(width-ink)//2
+            img.paste(225 if dark else 27,(left,ty,left+ink,ty+step),
+                      mask.resize((ink,step),Image.Resampling.LANCZOS))
+            self.bounds.append([key,left,ty,ink,step,t,ink,z])
     def newspapers(self):
         for page,blocks in enumerate(read('papers')):
             base=23+page*20
@@ -190,25 +243,22 @@ class Renderer:
             src=Image.fromarray((u>>8).astype('uint8'))
             img=Image.new('L',src.size,171)
             draw=ImageDraw.Draw(img)
-            sheets=[[(126,141,851,1114)],[(27,130,1012,1194)],
-                    [(245,90,738,621),(135,691,738,1169)],
+            sheets=[[(126,141,851,1114)],[(27,130,1012,1060)],
+                    [(245,90,738,554),(135,691,738,1125)],
                     [(247,142,751,995)],[(238,261,477,511),(166,512,389,753),(587,256,755,749),(400,889,875,1141)],
-                    [(32,304,428,1000),(568,403,877,899)]]
+                    [(32,304,268,1000),(580,403,822,899)]]
             photos=[[(151,156,510,287),(151,321,510,458),(151,494,510,629)],
                     [(47,303,539,652)],[(471,107,608,251)],[(603,841,730,949)],[],[]]
             for rect in sheets[page]:
                 draw.rectangle(rect,fill=218,outline=75,width=2)
             for rect in photos[page]:
                 img.paste(src.crop(rect),rect)
-            for j,(x,y,w,h,size,s) in enumerate(blocks):
-                if page==4 and j==0:x,y,w,h=485,274,90,232
-                if page==4 and j==1:w=205
-                if page==4 and j==5:x,y,w,h=475,830,355,52
+            for j,(x,y,w,h,size,s,*columns) in enumerate(blocks):
                 dark=(page==1 and j==1)
                 date='198' in s[-4:] or s.endswith('1996')
                 shade=26 if dark else 171 if date else 218
                 img.paste(shade,(x,y,x+w,y+h))
-                self.paragraph(img,f'paper{page+1}',(x+4,y+4,w-8,h-8),s,size,225 if dark else 27)
+                self.newsprint(img,f'paper{page+1}',(x,y,w,h),s,size,*columns,dark=dark)
             new=(np.asarray(img,'uint16')<<8)|128
             for group,idx in [('E02A',23),('E06',19),('E12',19)]:
                 self.split(new,group,idx+page*20,4)

@@ -5,11 +5,11 @@
     "data": 2827,
     "tile": 974
   },
-  "tiles": 559,
-  "regions": 864,
+  "tiles": 571,
+  "regions": 955,
   "fullNameOccurrences": {
     "the boy": 7,
-    "Kiyotake Kusakabe": 16,
+    "Kiyotake Kusakabe": 18,
     "Atsushi Kusakabe": 7,
     "Yumi Tachibana": 11,
     "Setsu Tachibana": 2,
@@ -51,9 +51,9 @@
   "limits": "Automated checks only. Batches are review assignments. No editorial sign-off implied.",
   "movies": {
     "sourceIDs": 124,
-    "captionedIDs": 58,
-    "rows": 645,
-    "visible": 645,
+    "captionedIDs": 60,
+    "rows": 647,
+    "visible": 647,
     "ignoredRecognition": [],
     "reviewOver25CharsPerSecond": [],
     "reviewOver9Seconds": [],
@@ -85,23 +85,23 @@
       },
       {
         "first": "E14_2_000.034",
-        "last": "EMK0_000.005",
+        "last": "EMK0_000.003",
         "checked": 80
       },
       {
-        "first": "EMK0_000.006",
-        "last": "EMK1_000.032",
+        "first": "EMK0_000.004",
+        "last": "EMK1_000.030",
         "checked": 80
       },
       {
-        "first": "EMK1_000.033",
-        "last": "EMK2_000.043",
+        "first": "EMK1_000.031",
+        "last": "EMK2_000.041",
         "checked": 80
       },
       {
-        "first": "EMK2_000.044",
+        "first": "EMK2_000.042",
         "last": "ET1_040.001",
-        "checked": 5
+        "checked": 7
       }
     ],
     "withoutCues": [
@@ -166,8 +166,6 @@
       "E14_5_002",
       "E15_043",
       "E15_047",
-      "E15_048",
-      "EBA_000",
       "EBA_002",
       "EEP_000",
       "ET1_041"
@@ -338,5 +336,5 @@
       "ET2_037"
     ]
   },
-  "nativePages": 1489
+  "nativePages": 1490
 }

@@ -30,9 +30,12 @@ After each edit run the following commands in order. Stop if any command fails. 
     py -3.11 tools/qa.py --write
     py -3.11 tools/build.py --write
     py -3.11 tools/build.py --verify
+    py -3.11 tools/test_issue3.py
     py -3.11 tools/check_disc.py
     py -3.11 tools/package_local.py --write
 
-The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.1`. The disc test checks sectors, parity and original media. No codec or movie encoder is required.
+The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.2`. The disc test checks sectors, parity and original media. No codec or movie encoder is required.
+
+Run `py -3.11 tools/test_issue3.py --write` to save office, keyword and newspaper texture previews in `work/ui`. The newspaper preview approximates the zoom in the report. Check animation, panning and CRT legibility in the game. Newspaper blocks store x, y, width, height, font size, text and an optional column count. Read down each column before moving right.
 
 Boot the new GDI in each disc folder. The [debug launcher](debug_tools.md) requires a separate local Flycast installation. Local builds preserve original sector positions for comparison. The distributed DCP patches rebuild the filesystem, so compare the game file hashes when checking a local build against a DCP result. See [renderer limitations](native_subtitles.md#limits) before testing on hardware.

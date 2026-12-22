@@ -2,7 +2,15 @@
 
 See the [editing guide](editing.md) for current build instructions. The English script was prepared with AI assistance and speech recognition. Human review is incomplete.
 
-[Coverage](coverage.json) records 80-row batches, IDs without captions, unusually long cues and exclusions. Automated checks examined 645/645 movie rows and 837/837 voice rows. The two ignored tail rows E04M_168.020 and E09M_162.005 contain likely recognition noise. They retain their source position as a dash. Neither appears onscreen.
+[Coverage](coverage.json) records 80-row batches, IDs without captions, unusually long cues and exclusions. Automated checks examined 647/647 movie rows and 837/837 voice rows. The two ignored tail rows E04M_168.020 and E09M_162.005 contain likely recognition noise. They retain their source position as a dash. Neither appears onscreen.
+
+## Issue 3 review
+
+- Compared the original homepage text in E02A_196–197, E06_410–411 and E12_319–320. The new copy keeps the first-person voice and repeats the final line as in the original. Checked both Exit states and the banner boundary in the rendered textures.
+- Compared the heading in EBA_000 and E15_048 with the later monitor report. The heading introduces the emergency dive. The later text describes its outcome. The two-line summary retains the date, police request, subject, rank and age. Both variants cut away around six seconds. The caption runs from 0.50 to 5.95 seconds.
+- Checked the complete words in E02_139 and E02_140 against the two sprite records. Reviewed the reflow of all six clippings and compared the words in reading order. In-game movement, selection and CRT legibility remain open checks.
+
+## Script review
 
 | Stage | Work and remaining review |
 | --- | --- |

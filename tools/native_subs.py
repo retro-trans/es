@@ -118,7 +118,11 @@ def generate():
         for k,(tag,signature) in group.items():
             if k not in data:continue
             known.add(k)
-            if len(set(str(data.get(key)) for key in group))==1:tag=0
+            if all(data.get(key)==data[k] for key in group):
+                # Some endings share the same report, duration and file size.
+                # The decoder can only select the first of these identical cues.
+                if movie and k!=next(iter(group)):continue
+                tag=0
             else:
                 assert tag and sum(g[0]==tag for g in group.values())==1
                 if not movie:assert sum(g[1]==signature for g in group.values())==1
@@ -197,6 +201,14 @@ def executable(original):
     word(0xfc414,0x00090009,BASE+0x20000-32)
     # Both SDK end-of-scene callers share this literal. Preserve the flip service.
     word(0xc8750,0x8c0e4d00,BASE)
+    # The B005 and B023 keyword effects move individual kana independently.
+    # Use the stock single-sprite and sharp/blur pair modes for English.
+    # Sprite records are (x, y, width - 1, height - 1). Keep the same slots.
+    patch(0x83bf2,bytes([4,5]),bytes([3,1]))  # Melon bun
+    patch(0x83614,bytes([0,80,39,39]),bytes([0,80,159,39]))
+    patch(0x83cee,bytes([5,4]),bytes([0,2]))  # Killer
+    patch(0x836fc,bytes([0,160,39,39,40,160,39,39]),
+                  bytes([0,160,79,39,80,160,79,39]))
     # Preserve the 4 MiB bank boundary and the second bank start. Shorten
     # allocator lengths before the SDK creates its two free lists. Branch
     # via padding at the end of the 8 MiB allocator initialization routine.

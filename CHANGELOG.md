@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.2 · 2026-12-22 · Office computer, keywords and newspaper layout
+
+Includes full patches for all three Japanese discs and upgrades from the corresponding English v0.5.1 GDIs. Addressed the four reports in [issue #3](https://github.com/retro-trans/es/issues/3).
+
+- Translated the office computer homepage and both Exit button states on all three discs.
+- Changed the two affected keyword animations to draw “Killer” and “Melon bun” as whole words. Their positions and event IDs stay the same.
+- Reflowed all six newspaper pages into columns with a maximum line width of 188 texture pixels. The English wording and photographs are unchanged.
+- Added a two-line native caption for the emergency dive report at the start of two movie variants. The original audio and video are unchanged.
+- Added disc readback tests and optional texture previews. The affected scenes still need in-game review, including a CRT readability check.
+
 ## 0.5.1 · 2026-12-22 · PowerVR subtitles and button prompts
 
 - Added full patches for all three Japanese discs and upgrades from the corresponding v0.5.0 GDI sets.
