@@ -4,6 +4,14 @@ See the [editing guide](editing.md) for current build instructions. The English 
 
 [Coverage](coverage.json) records 80-row batches, IDs without captions, unusually long cues and exclusions. Automated checks examined 647/647 movie rows and 837/837 voice rows. The two ignored tail rows E04M_168.020 and E09M_162.005 contain likely recognition noise. They retain their source position as a dash. Neither appears onscreen.
 
+## VMU dialogue · v0.5.4
+
+The [28 new lines](../work/translation/en/vmu.en.json) are numbered by conversation and position, from 1.1 to 9.2. The monitor operator reports the subject's condition to Dr. Otsuki. The doctor's replies assess how the dive is going.
+
+- **Accuracy, 28/28.** Compared each line with its original bitmap in event order. The opening identifies the subject as Kusakabe. Report EBA_014 clarifies the direction of rejection in 7.2. The subject rejects the diver. In 7.4 the target is right but the method is wrong. The text leaves the specific target unnamed. In 8.2 and 9.2 the diver is approaching or reaching a layer of the subject's mind, consistent with E15_049.
+- **Editorial review, 28/28.** Used “EEG” for the brain-wave readings in 3.2, 4.2, 7.3 and the repeated alarm in 9.1. Kept “brain waves” in 5.1. The doctor's brief questions in 1.2, 2.2, 3.2 and 4.2 echo the operator's reports. Kept the interrupted temperature report in 8.1 and the urgent repetition in 9.1.
+- **Proofreading, 28/28.** Checked phrasing, punctuation, arrows and rendered endings. The repeated lines belong to separate events. The original image widths and sequence are unchanged.
+
 ## Issue 3 review
 
 - Compared the original homepage text in E02A_196–197, E06_410–411 and E12_319–320. The new copy keeps the first-person voice and repeats the final line as in the original. Checked both Exit states and the banner boundary in the rendered textures.

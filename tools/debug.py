@@ -6,6 +6,7 @@ from PIL import Image
 EMU=WORK/'emulator/flycast'
 EXE=EMU/'flycast.exe'
 PORT=int(os.environ.get('ES_GDB_PORT','32763'))
+CABLES={'vga':0,'rgb':2,'tv':3}
 BUTTONS={'a':4,'b':2,'x':1024,'y':512,'start':8,'up':16,'down':32,'left':64,'right':128}
 def gdi(folder,n):
     names=[next(folder.glob(f'*{i}).bin')).name for i in range(1,4)]
@@ -16,7 +17,7 @@ def instance():
     import psutil
     for p in psutil.process_iter(['exe']):
         if p.info['exe'] and Path(p.info['exe'])==EXE:return p
-def start(folder,n,gdb=False,framebuffer=False):
+def start(folder,n,gdb=False,framebuffer=False,cable='tv'):
     if instance():raise ValueError('Project Flycast already active')
     disc=gdi(folder,n)
     (EMU/'emu.cfg').write_text(f"""[audio]
@@ -27,6 +28,7 @@ Debug.GDBEnabled = {'yes' if gdb else 'no'}
 Debug.GDBPort = {PORT}
 Debug.GDBWaitForConnection = no
 UseReios = yes
+Dreamcast.Cable = {CABLES[cable]}
 rend.Resolution = 480
 rend.EmulateFramebuffer = {'yes' if framebuffer else 'no'}
 Dreamcast.SavestatePath = {WORK / 'emulator/states'}
@@ -39,7 +41,7 @@ height = 480
     for name in ['command','frame']:(EMU/name).unlink(missing_ok=True)
     with (EMU/'boot.log').open('ab') as out:
         proc=subprocess.Popen([str(EXE),str(disc)],cwd=EMU,stdout=out,stderr=out,creationflags=subprocess.CREATE_NO_WINDOW)
-    print('Muted project Flycast',proc.pid,disc)
+    print('Muted project Flycast',proc.pid,cable,disc)
 def request(cmd,arg=0,length=0):
     p=instance()
     if not p:raise ValueError('Project Flycast is not running')
@@ -99,6 +101,24 @@ def capture_window():
     if not path.is_file():raise TimeoutError('No Flycast window frame received')
     print(path)
 
+def video_mode():
+    id=request('video')
+    ctrl,size,sync,load,blank=map(int,(EMU/(id+'.txt')).read_text().split())
+    interlaced=bool(sync&0x10)
+    vga_clock=bool(ctrl&0x800000)
+    print('FB_R_CTRL',hex(ctrl),'FB_R_SIZE',hex(size),'SPG_CONTROL',hex(sync),
+          'SPG_LOAD',hex(load),'SPG_VBLANK',hex(blank))
+    if not ctrl&1:
+        return 'display disabled'
+    # Scan timing comes from the sync generator. The SDK's FB_R_SIZE
+    # encodes the read window, which can be shorter than the active signal.
+    active=(blank&1023)-((blank>>16)&1023)
+    if vga_clock and not interlaced and load==0x020c0359 and active==480:
+        return 'VGA 480p'
+    if not vga_clock and interlaced:
+        return 'TV interlaced'
+    return 'other video timing'
+
 def capture():
     id=request('shot')
     frame,base,ctrl,size=map(int,(EMU/(id+'.txt')).read_text().split())
@@ -112,19 +132,21 @@ def capture():
     print(path)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('cmd',choices=['start','stop','shot','window','press','snapshot','dump','status','axis','watch'])
+    p.add_argument('cmd',choices=['start','stop','shot','window','press','snapshot','dump','status','axis','watch','video'])
     p.add_argument('arg',nargs='?',default='1')
     p.add_argument('length',nargs='?',type=int,default=5)
     p.add_argument('--original',action='store_true')
     p.add_argument('--gdb',action='store_true')
+    p.add_argument('--cable',choices=CABLES,default='tv',help='Flycast cable at boot')
     p.add_argument('--framebuffer',action='store_true',help='Use full framebuffer emulation for raw VRAM captures')
     p.add_argument('--write',action='store_true')
     a=p.parse_args()
     if a.cmd=='start':
         from build import BUILD
         folder=(SOURCE if a.original else BUILD)/('disc'+a.arg)
-        if not a.write:print('Would start muted',EXE,folder)
-        else:start(folder,a.arg,a.gdb,a.framebuffer)
+        if not a.write:print('Would start muted',EXE,folder,a.cable)
+        else:start(folder,a.arg,a.gdb,a.framebuffer,a.cable)
+    elif a.cmd=='video':print(video_mode())
     elif a.cmd=='status':print(instance(),(EMU/'frame').read_text() if (EMU/'frame').exists() else '-')
     elif a.cmd=='stop':request('quit')
     elif a.cmd=='shot':capture()

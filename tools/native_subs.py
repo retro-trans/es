@@ -3,6 +3,7 @@ from vwf import read, FONT, WORK, ROOT, Disc, inventory, u32, Image, ImageDraw, 
 import argparse,collections,struct,json,subprocess,hashlib,functools
 from pathlib import Path
 from PIL import ImageFilter
+import vmu
 
 OUT=WORK/'cache/native'
 ORIGINAL='87f8a7012dde9f315692d557ff88247fec89f3627174670872d29718d4e1b750'
@@ -169,7 +170,7 @@ def generate():
 def source_id(header):
     h=hashlib.sha256(header.encode())
     for p in sorted((ROOT/'tools/native').glob('*')):
-        if p.name in ('entry.S','renderer.c','link.ld','build.sh'):h.update(p.read_bytes())
+        if p.name in ('entry.S','renderer.c','link.ld','build.sh','vga.S'):h.update(p.read_bytes())
     return h.hexdigest()
 def compile_native(write):
     header,trace=generate()
@@ -188,6 +189,7 @@ def executable(original):
     header,_=generate()
     if (OUT/'source.sha').read_text()!=source_id(header):raise ValueError('Rebuild native_subs.py --write first')
     raw=bytearray(original)
+    vmu.patch(raw)
     payload=(OUT/'sub.bin').read_bytes()
     payload+=bytes(-len(payload)%32)
     assert len(payload)<=0x20000 and u32(payload,64)==0x53554232
@@ -196,6 +198,18 @@ def executable(original):
         assert len(old)==len(new) and raw[off:off+len(old)]==old
         raw[off:off+len(old)]=new
     def word(addr,a,b):patch(addr,struct.pack('<I',a),struct.pack('<I',b))
+    # VGA/NTSC Patch Beta Release 1. Only the video changes from the
+    # supplied older build belong here. Keep the current scene hooks.
+    # Exclude the assembler's final alignment NOP.
+    video=(OUT/'vga.bin').read_bytes()[:0x1f6]
+    if hashlib.sha256(video).hexdigest()!='a432ade14376a1326300a22b68b8da271167e814f01619e8b020b22903f09265':
+        raise ValueError('Unexpected VGA code. Rebuild native_subs.py --write')
+    patch(0xc7e78,bytes.fromhex('1994'),bytes.fromhex('00e4'))
+    word(0xdcd08,0xb0064f22,0xe003000b)
+    patch(0xe30a0,bytes.fromhex('e62f224f29d328de32650b4e68e428d2'),
+          struct.pack('<4HI2H',0xd001,0x402b,9,9,0x8c0ff12a,0x000b,0xe003))
+    word(0xe33f0,0x8c0ff3c4,0x8c0ff080)
+    patch(0xff080,original[0xef080:0xef276],video)
     # Partition the SDK heap before it is initialized. Leave the BSS end unchanged.
     word(0x27e00,0x8c10898c,0x8c0fc414)
     word(0xfc414,0x00090009,BASE+0x20000-32)
@@ -231,6 +245,14 @@ def executable(original):
                      0xd004,0x402b,9,9,0x8c117600,BASE|0x20000000,(BASE|0x20000000)+len(payload),0x8c0bd2c0)
     return bytes(raw).ljust(0x1075c0,b'\0')+stub.ljust(64,b'\0')+payload
 
+def vga_header(d):
+    # The BIOS and Flycast check the VGA capability before loading 1ST_READ.
+    ip=bytearray(d.read(45000,2048))
+    if ip[0x38:0x50]!=b'0619A00 T45501M   V1.001':
+        raise ValueError('Unsupported Dreamcast boot header')
+    ip[0x3d]=ord('1')
+    return bytes(ip)
+
 def extents(d,exe):
     # Move only the expanded boot file into verified unused sectors near the ISO directory.
     lba=46000
@@ -243,7 +265,7 @@ def extents(d,exe):
     assert p==68 and d.files['1ST_READ.BIN']==(u32(sector,p+2),u32(sector,p+10))
     for i,v in [(p+2,lba),(p+10,len(exe))]:
         sector[i:i+8]=struct.pack('<I',v)+struct.pack('>I',v)
-    return [('iso.root',root,bytes(sector)),('1ST_READ.BIN',lba,padded)]
+    return [('iso.root',root,bytes(sector)),('1ST_READ.BIN',lba,padded),('ip.vga',45000,vga_header(d))]
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--write',action='store_true')

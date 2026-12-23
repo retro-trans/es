@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.4 · 2026-12-23 · English VMU messages and VGA support
+
+Includes full patches for all three Japanese Dreamcast discs and upgrades from the corresponding public v0.5.2 GDIs. This release includes the local v0.5.3 video changes described below.
+
+- Added 480p VGA support on all three discs. Choose the VGA cable before booting. The same images still support TV output.
+- Translated all 28 scrolling VMU messages across nine conversations on all three discs. The English strips use a proportional pixel font with the original arrows, scroll widths and timing.
+- Preserved the 18 VMU animation images, including the logo and pulse traces. No additional runtime memory is required.
+- Added [disc readback checks and a preview](docs/editing.md#vmu-dialogue). Verified one display sample per message on each disc in muted Flycast. Physical VMU readability and story triggers still need playtesting.
+
+## 0.5.3 · 2026-12-23 · Local VGA test build
+
+- Added 480p VGA output to all three Dreamcast discs using the supplied VGA/NTSC Patch Beta Release 1. The same discs retain standard TV output.
+- Added separate muted VGA launchers and a Flycast video timing check. Start with `Play Disc 1 VGA.cmd` and boot fresh after changing cables.
+- Verified the video changes against the supplied executable and preserved the v0.5.2 PowerVR renderer, text, keyword fixes and original recordings. Tested all three VGA boots, the opening subtitle and Disc 1 TV output in Flycast. [Hardware checks remain pending](docs/vga.md).
+
 ## 0.5.2 · 2026-12-22 · Office computer, keywords and newspaper layout
 
 Includes full patches for all three Japanese discs and upgrades from the corresponding English v0.5.1 GDIs. Addressed the four reports in [issue #3](https://github.com/retro-trans/es/issues/3).

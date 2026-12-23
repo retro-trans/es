@@ -6,6 +6,10 @@ def check(n):
     program=executable(src['1ST_READ.BIN'])
     assert dest.files=={**src.files,'1ST_READ.BIN':(46000,len(program))}
     assert dest['1ST_READ.BIN']==program
+    ip=bytearray(src.read(45000,32768))
+    assert ip[0x3d]==ord('0')
+    ip[0x3d]=ord('1')
+    assert dest.read(45000,32768)==ip
     for p in src.dir.glob('*.bin'):
         if p!=src.path:assert (dest.dir/p.name).read_bytes()==p.read_bytes()
     rows=json.loads((dest.dir/'manifest.json').read_text())

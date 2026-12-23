@@ -68,6 +68,11 @@ local function request()
         dump(id..'.ram',0x8c000000,16777216)
         dump(id..'.vram',0xa5000000,8388608)
     elseif cmd=='dump' then dump(id..'.bin',tonumber(arg),tonumber(len))
+    elseif cmd=='video' then
+        local meta=assert(io.open(id..'.txt','w'))
+        meta:write(string.format('%d %d %d %d %d',m.read32(0xa05f8044),m.read32(0xa05f805c),
+                                 m.read32(0xa05f80d0),m.read32(0xa05f80d8),m.read32(0xa05f80dc)))
+        meta:close()
     elseif cmd=='shot' then
         local base=m.read32(0xa05f8050)
         local ctrl=m.read32(0xa05f8044)

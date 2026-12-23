@@ -6,6 +6,8 @@ Place the executable at `work/emulator/flycast/flycast.exe` and create `work/emu
 
 ## Boot and capture
 
+For [VGA output](vga.md), boot with `py -3.11 tools/debug.py start 1 --cable vga --write`. The standard launcher uses `--cable tv`. After startup run `py -3.11 tools/debug.py video` to read the active scan timing. Use a fresh boot when changing cables.
+
     py -3.11 tools/debug.py start 1
     py -3.11 tools/debug.py start 1 --write
     py -3.11 tools/debug.py status

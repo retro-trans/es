@@ -1,0 +1,48 @@
+[
+  [
+    "Doctor, his temperature's up.",
+    "His heart rate?",
+    "It's normal.",
+    "He's fine. There's no problem..."
+  ],
+  [
+    "Doctor, his temperature's up.",
+    "His heart rate?",
+    "His heart rate's up a little.",
+    "That's nothing to worry about yet..."
+  ],
+  [
+    "Doctor, his heart rate is rising.",
+    "His EEG?",
+    "It's nearly normal.",
+    "That's a bit too much stimulation..."
+  ],
+  [
+    "His temperature and heart rate are both rising!",
+    "His EEG?",
+    "It's just above normal now.",
+    "I hope he eases up on the stimulation..."
+  ],
+  [
+    "Doctor, his brain waves are erratic!",
+    "No! Any more stimulation would be dangerous!..."
+  ],
+  [
+    "Doctor, the waveform's changed.",
+    "Good. The subject is responding..."
+  ],
+  [
+    "Doctor, his temperature's up.",
+    "It looks like the subject's rejecting him...",
+    "His EEG is normal.",
+    "He's got the right target but the wrong approach..."
+  ],
+  [
+    "Doctor, his temperature...",
+    "Good. He's nearing the deeper layers."
+  ],
+  [
+    "Doctor, abnormal EEG! Abnormal EEG!",
+    "Almost there! He's in the deepest layer!"
+  ]
+]

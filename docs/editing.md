@@ -31,11 +31,23 @@ After each edit run the following commands in order. Stop if any command fails. 
     py -3.11 tools/build.py --write
     py -3.11 tools/build.py --verify
     py -3.11 tools/test_issue3.py
+    py -3.11 tools/test_vmu.py
+    py -3.11 tools/test_vga.py
     py -3.11 tools/check_disc.py
     py -3.11 tools/package_local.py --write
 
-The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.2`. The disc test checks sectors, parity and original media. No codec or movie encoder is required.
+The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.4`. The disc test checks sectors, parity and original media. See [VGA support](vga.md) for boot metadata and video tests. No codec or movie encoder is required.
 
 Run `py -3.11 tools/test_issue3.py --write` to save office, keyword and newspaper texture previews in `work/ui`. The newspaper preview approximates the zoom in the report. Check animation, panning and CRT legibility in the game. Newspaper blocks store x, y, width, height, font size, text and an optional column count. Read down each column before moving right.
 
 Boot the new GDI in each disc folder. The [debug launcher](debug_tools.md) requires a separate local Flycast installation. Local builds preserve original sector positions for comparison. The distributed DCP patches rebuild the filesystem, so compare the game file hashes when checking a local build against a DCP result. See [renderer limitations](native_subtitles.md#limits) before testing on hardware.
+
+## VMU dialogue
+
+Edit [the nine VMU conversations](../work/translation/en/vmu.en.json) in event order. Each string corresponds to one 16-pixel-high scrolling strip. Keep the group sizes and order. The game alternates the two halves of the 48×32 display. The first two lines of each conversation carry the original arrow.
+
+[The bitmap builder](../tools/vmu.py) reads the event table at file offset `0x3ed4c` in the original `1ST_READ.BIN`. It moves each CLMV descriptor before its pixels and updates the event pointer. All 28 allocations stay inside `[0x44eec, 0x5a7ac)`. Widths, pulse graphics and the game's VMU routines stay intact. A line that exceeds its width fails the build. Add any missing glyphs to the pixel alphabet before rebuilding.
+
+Run `py -3.11 tools/test_vmu.py --write` after building to check all three GDIs and save a numbered preview in `work/ui/vmu-en.png`. The preview shows complete strips. On hardware, check the scrolling text and transitions with a display-equipped VMU in A1. LCD contrast and ghosting may affect readability.
+
+For v0.5.4, a separate muted Flycast session for each GDI temporarily pointed the idle logo display at each dialogue descriptor in guest RAM. All 84 sampled text windows matched the expected pixels in the game's VMU buffer. This exercises the bitmap drawing path independently of the story events. The test changes no GDI data.

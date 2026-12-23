@@ -5,7 +5,7 @@ from native_subs import executable,extents
 from debug import gdi,instance
 from mode1_sector import regenerate
 import hashlib, shutil
-VERSION='0.5.2'
+VERSION='0.5.4'
 BUILD=WORK/'output'/VERSION
 def sha(b):
     return hashlib.sha256(b).hexdigest()
