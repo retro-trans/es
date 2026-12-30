@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.5-test.1 · 2026-12-30 · Disc 1 console layout test
+
+- A console tester reported missing intro music followed by a freeze before the title menu with v0.5.4. The original works on their console. This [diagnostic prerelease](docs/disc1-intro.md) keeps the English v0.5.4 game files and restores the original archive and sound driver locations.
+- Choose one manual xdelta patch for the Japanese Disc 1 Track 3 or the published English v0.5.4 Track 3. Both produce the same test image. Discs 2 and 3 and the stable Automatic release remain at v0.5.4. The cause and hardware result are still open.
+
 ## 0.5.4 · 2026-12-23 · English VMU messages and VGA support
 
 Includes full patches for all three Japanese Dreamcast discs and upgrades from the corresponding public v0.5.2 GDIs. This release includes the local v0.5.3 video changes described below.
