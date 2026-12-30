@@ -36,7 +36,7 @@ After each edit run the following commands in order. Stop if any command fails. 
     py -3.11 tools/check_disc.py
     py -3.11 tools/package_local.py --write
 
-The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.4`. The disc test checks sectors, parity and original media. See [VGA support](vga.md) for boot metadata and video tests. No codec or movie encoder is required.
+The compiler produces the [page map](../work/ui/native_pages.json). The proportional typesetter records [layout rectangles](../work/ui/regions.json) in pixels. Check the [coverage report](coverage.json) and review changes to generated files. The builder replaces local output under `work/output/0.5.5`. The disc test checks sectors, parity and original media. See [VGA support](vga.md) for boot metadata and video tests. No codec or movie encoder is required.
 
 Run `py -3.11 tools/test_issue3.py --write` to save office, keyword and newspaper texture previews in `work/ui`. The newspaper preview approximates the zoom in the report. Check animation, panning and CRT legibility in the game. Newspaper blocks store x, y, width, height, font size, text and an optional column count. Read down each column before moving right.
 

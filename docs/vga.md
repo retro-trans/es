@@ -1,6 +1,6 @@
 # VGA and TV output
 
-Each disc supports both cable types. Open `work/output/0.5.4/Play Disc 1 VGA.cmd` for muted Flycast in VGA mode or `Play Disc 1.cmd` for TV. In a separate Flycast installation choose the VGA cable before starting the new GDI. Leave Full Framebuffer Emulation off. Use a fresh boot because emulator states can restore older code and video registers.
+Each disc supports both cable types. Open `work/output/0.5.5/Play Disc 1 VGA.cmd` for muted Flycast in VGA mode or `Play Disc 1.cmd` for TV. In a separate Flycast installation choose the VGA cable before starting the new GDI. Leave Full Framebuffer Emulation off. Use a fresh boot because emulator states can restore older code and video registers.
 
 ## Build
 

@@ -1,4 +1,4 @@
-# Disc 1 intro investigation · v0.5.5-test.1
+# Disc 1 intro fix · v0.5.5
 
 One console report describes missing music during the intro and a freeze before the menu. The Japanese original works on that setup. Loader model, firmware, image format, cable and results with earlier English patches are unknown.
 
@@ -15,11 +15,11 @@ The v0.5.4 DCP rebuild and the local v0.5.4 development image have identical gam
 
 The reconstructed v0.5.4 GDI matches the published validation hashes. MANATEE.DRV, SE.ACX and the ADX data in ET1 entries 39, 42, 52 and 54 match the original byte for byte. ET1.AFS also contains translated graphics. The whole archive therefore differs.
 
-The [diagnostic prerelease](https://github.com/retro-trans/es/releases/tag/v0.5.5-test.1) uses xdelta3 directly on Disc 1 MODE1/2352 Track 3. Select the patch by the input SHA-256 below. A matching clean GDI track works without a CUE. The upgrade patch accepts the exact GDI output of the v0.5.4 DCP. Both patches decode to the same track. This is a test of a possible cause. There is no confirmed hardware fix.
+The [diagnostic prerelease](https://github.com/retro-trans/es/releases/tag/v0.5.5-test.1) uses xdelta3 directly on Disc 1 MODE1/2352 Track 3. Select the patch by the input SHA-256 below. A matching clean GDI track works without a CUE. The upgrade patch accepts the exact GDI output of the v0.5.4 DCP. Both patches decode to the same track. The tester confirmed that the layout fix worked on their console. The exact cause of the original failure remains unconfirmed.
 
 Copy the entire GDI folder to a new location and keep a VMU backup. Decode the chosen patch to a new file. Verify the output hash and replace only the copied third track, keeping its filename as listed in the GDI descriptor. Use a standalone third track with zero file offset. Keep the original descriptor and companion tracks together. For a clean CUE/BIN set, replace only Track 3 in a copy of that set. Avoid converting or repacking the result because that can change the layout being tested.
 
-Retro Trans Automatic still installs the [stable v0.5.4 release](https://github.com/retro-trans/es/releases/tag/v0.5.4). Its DCP rebuild rearranges files. Use the manual test only on Disc 1 and keep v0.5.4 for Discs 2 and 3.
+The [stable v0.5.5 release](https://github.com/retro-trans/es/releases/tag/v0.5.5) produces this exact Disc 1 track and preserves the retail archive positions on Discs 2 and 3. Select each Track 3 BIN directly in Automatic. Selecting a descriptor can offer the previous DCP release. See [installation instructions](../README.md#apply).
 
 | Track 3, 1,185,760,800 bytes each | SHA-256 |
 | --- | --- |
@@ -37,4 +37,4 @@ Decoded the xdelta from the test ZIP against the verified Japanese Track 3, pair
 
 ## Retest
 
-Cold boot with the same VMU, loader and video settings. Let the full intro run. Record when sound starts, the last visible screen and whether Start opens the menu. Then repeat with an intro skip. If the layout test alone works, investigate disc rebuild compatibility. If both fail, compare v0.5.2 with the same equipment before attributing the failure to VGA or VMU changes.
+Cold boot with the same VMU, loader and video settings. Let the full intro run. Record when sound starts, the last visible screen and whether Start opens the menu. Then repeat with an intro skip. Please include the loader, firmware, cable, disc and Track 3 hash when reporting results. Disc changes and console playback on Discs 2 and 3 still need testing.

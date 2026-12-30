@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5 · 2026-12-30 · Dreamcast intro fix
+
+- A console tester confirmed the [Disc 1 layout fix](docs/disc1-intro.md) worked after reporting missing intro music and a freeze before the menu. Disc 1 matches the test build exactly. Discs 2 and 3 use the same layout approach and still need console testing.
+- All three discs keep the original archive and sound driver positions. The English files, VGA support, VMU messages and recordings are unchanged from v0.5.4.
+- In Retro Trans Automatic, select the standalone Track 3 BIN for each disc. Use the Japanese original or the exact v0.5.4 GDI track. A matching GDI needs no CUE. Manual xdelta patches are also available.
+
 ## 0.5.5-test.1 · 2026-12-30 · Disc 1 console layout test
 
 - A console tester reported missing intro music followed by a freeze before the title menu with v0.5.4. The original works on their console. This [diagnostic prerelease](docs/disc1-intro.md) keeps the English v0.5.4 game files and restores the original archive and sound driver locations.

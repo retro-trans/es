@@ -8,7 +8,7 @@ Join the [Retro translation Discord](https://discord.gg/nZBZfTDfCP) to help proo
 
 ## Play it
 
-[Download es English v0.5.4](https://github.com/retro-trans/es/releases/tag/v0.5.4) for the three Japanese Dreamcast discs. Supply your own game. Full patches use the original Japanese CUE and three BIN tracks. Upgrades use the exact English v0.5.2 GDI sets produced by Retro Trans.
+[Download es English v0.5.5](https://github.com/retro-trans/es/releases/tag/v0.5.5) for all three Japanese Dreamcast discs. This release addresses [missing intro music and a freeze before the menu](docs/disc1-intro.md) on a Dreamcast. The console tester confirmed the Disc 1 fix worked. If you already have the working Disc 1 layout test, keep it and patch Discs 2 and 3.
 
 All three discs now support 480p VGA output and display 28 scrolling VMU messages in English. To play in VGA mode, choose the VGA cable before booting. TV output remains available on the same discs. Use a VGA-compatible display on a console. See [VGA support](docs/vga.md) for testing limits.
 
@@ -16,25 +16,26 @@ All three discs now support 480p VGA output and display 28 scrolling VMU message
 
 ### Apply
 
-1. Open **Automatic** in [Retro Trans for Windows v0.5.29](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.29). Choose the original Disc 1 CUE or the v0.5.2 `disc.gdi`. Keep the companion tracks beside the descriptor.
-2. Select **Latest**, confirm the disc number and v0.5.4, choose **GDI** and patch to a new folder. Allow at least 12 GB of free working space. Repeat for Discs 2 and 3 with separate output folders.
-3. Back up your VMU. Start Disc 1's new `disc.gdi` and change discs when prompted. Compatibility with every existing save is unverified.
+**GDI users need no CUE.** Supply your own game. Use one patch per disc. Each requires a standalone MODE1/2352 Track 3 BIN of 1,185,760,800 bytes at file offset zero. Check the source and output SHA-256 values in [BUILD-MANIFEST.json](https://github.com/retro-trans/es/releases/download/v0.5.5/BUILD-MANIFEST.json). CHD, CDI and 2048-byte tracks are unsupported as direct inputs.
 
-**Manual** · Open the **DCP** tab, select the input and matching patch below, choose **GDI** and a new output folder, then click **Apply DCP**. Use one patch per disc.
+1. Back up your VMU and copy each complete disc folder. Keep the originals.
+2. Open **Automatic** in [Retro Trans for Windows](https://github.com/retro-trans/retro-trans-tools/releases/latest). Select **Track 3 itself** from the original folder, usually `track03.bin` for GDI or `(Track 3).bin` for CUE/BIN. Selecting a descriptor or using the DCP tab can lead to the older release.
+3. Choose **Latest** and confirm the disc number and **0.5.5**. Patch to a new BIN. Replace only Track 3 in the copied folder, keeping the exact filename listed in the descriptor. Leave the descriptor and first two tracks alone. Repeat for each disc.
+4. Boot the copied Disc 1 GDI or CUE fresh and switch discs when prompted. Compatibility with every existing save is unverified.
 
-| Disc | Japanese T45501M V1.001 CUE/BIN | English v0.5.2 GDI |
+**Manual installation** uses xdelta3. Choose the full patch for a clean Japanese track or the upgrade for the matching English v0.5.4 GDI track produced by Retro Trans. Check [download hashes](https://github.com/retro-trans/es/releases/download/v0.5.5/SHA256SUMS.txt). For a clean Disc 1, run `xdelta3 -d -s track03.bin es-English-v0.5.5-Disc1-Track03.xdelta patched.bin`, then install the resulting BIN as in step 3.
+
+| Disc | Japanese T45501M V1.001 Track 3 | English v0.5.4 GDI Track 3 |
 | --- | --- | --- |
-| 1 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc1.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc1-from-v0.5.2.dcp) |
-| 2 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc2.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc2-from-v0.5.2.dcp) |
-| 3 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc3.dcp) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.4/es-English-v0.5.4-Disc3-from-v0.5.2.dcp) |
-
-Compare your track sizes and SHA-256 hashes with [DCP-AUTOMATIC.json](https://github.com/retro-trans/es/releases/download/v0.5.4/DCP-AUTOMATIC.json). Check downloads against [SHA256SUMS.txt](https://github.com/retro-trans/es/releases/download/v0.5.4/SHA256SUMS.txt) and rebuilt GDI files against [VALIDATION.json](https://github.com/retro-trans/es/releases/download/v0.5.4/VALIDATION.json).
+| 1 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc1-Track03.xdelta) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc1-Track03-from-v0.5.4.xdelta) |
+| 2 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc2-Track03.xdelta) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc2-Track03-from-v0.5.4.xdelta) |
+| 3 | [Full patch](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03.xdelta) | [Upgrade](https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta) |
 
 **Controls** · When the yellow **X** appears in the upper right, press Dreamcast X to open the controls guide. In Kiyotake's Room, press X again for D-pad controls and a third time to close it. In Dive Tuning, tap Dreamcast **A** when **Press A** appears. On a standard PS4 layout these buttons are Square and Cross respectively.
 
 ## Check the translation
 
-Download [Scenes.html](https://github.com/retro-trans/es/releases/download/v0.5.4/Scenes.html) and open it locally, or run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,482 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
+Download [Scenes.zip](https://github.com/retro-trans/es/releases/download/v0.5.5/Scenes.zip), extract it and open `Scenes.html` locally, or run `py -3.11 tools/review.py` from the repository root and open `work/output/Scenes.html`. Search 1,482 English captions by text or recording ID, or choose a recording to read its lines in order. Times are relative to the start of that recording. The index contains spoilers and needs no game files.
 
 ## Translate it
 
@@ -64,10 +65,10 @@ This is a free fan translation. Please do not sell the patch or distribute patch
 - **pow** leads the project.
 - Codex assisted with English translation, editing, reverse engineering, tooling and testing. Speech recognition supported transcription. Independent human review is incomplete.
 - The subtitle renderer uses glyphs generated from Arial Bold. The VMU uses a custom pixel font. VGA support adapts VGA/NTSC Patch Beta Release 1. Its author is unconfirmed. The font file is not included. Development used Python, NumPy, Pillow, GNU tools and Flycast.
-- [Retro Trans](https://github.com/retro-trans/retro-trans-tools) and its Universal Dreamcast Patcher 2.1.8 engine build and apply the DCP packages. The [glossary](work/glossary/es.json) lists the sources used to check names and locations.
+- [Retro Trans](https://github.com/retro-trans/retro-trans-tools) and xdelta3 apply the Track 3 patches. Universal Dreamcast Patcher 2.1.8 produced the earlier GDI sets used for upgrade tests. The [glossary](work/glossary/es.json) lists the sources used to check names and locations.
 
 ## Status
 
 English covers 60 movie recordings, 154 investigation voice recordings, 571 distinct texture entries and 28 scrolling VMU messages. These figures describe the identified assets. They do not establish a completion percentage. Original credits, VMU metadata, writing embedded in video and some background text remain Japanese or unverified.
 
-The native renderer passed 3,824 simulated page draws. All three v0.5.4 discs booted in Flycast in VGA mode with Full Framebuffer Emulation off. A display test sampled all 28 VMU messages on each disc. Story triggers and physical LCD readability still need testing. The office computer, keyword animations, newspaper scrolling and emergency dive report still need in-game review. All routes, disc changes, endings, bonus content and real hardware still need testing. See the [changelog](CHANGELOG.md).
+The native renderer passed 3,824 simulated page draws. All three v0.5.4 discs booted in Flycast in VGA mode with Full Framebuffer Emulation off. A display test sampled all 28 VMU messages on each disc. Story triggers and physical LCD readability still need testing. The office computer, keyword animations, newspaper scrolling and emergency dive report still need in-game review. Full routes, disc changes, endings, bonus content and hardware beyond the Disc 1 retest still need testing. See the [changelog](CHANGELOG.md).
